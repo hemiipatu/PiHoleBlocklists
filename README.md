@@ -8,10 +8,19 @@
 [![Maintenance](https://img.shields.io/badge/maintained%3f-yes-green.svg?style=for-the-badge)](https://github.com/hemiipatu/piholeblocklists/graphs/commit-activity)
 ![GitHub contributors](https://img.shields.io/github/contributors/hemiipatu/piholeblocklists?style=for-the-badge)
 ![GitHub commit activity](https://img.shields.io/github/commit-activity/m/hemiipatu/piholeblocklists?style=for-the-badge)
+[![CI](https://img.shields.io/github/actions/workflow/status/hemiipatu/piholeblocklists/ci.yml?branch=master&label=ci&style=for-the-badge)](https://github.com/hemiipatu/PiHoleBlocklists/actions/workflows/ci.yml)
+[![Release](https://img.shields.io/github/v/release/hemiipatu/piholeblocklists?style=for-the-badge)](https://github.com/hemiipatu/PiHoleBlocklists/releases/latest)
 
 ## 📋 Overview
 
 PiHoleBlocklists is a curated collection of upstream adblock lists, deduplicated and refactored specifically for Pi-hole. It provides a single, clean source to block ads, malware, phishing, and online tracker junk.
+
+### What It Does
+
+1. **Combines upstream lists** from well-maintained sources into protection tiers (basic, balanced, ultimate) and categories
+2. **Deduplicates and cleans** entries, removing invalid records and whitelisted domains
+3. **Publishes versioned releases** daily with SHA-256 checksums
+4. **Installs with one script** on Pi-hole or AdGuard Home, verifying the checksum before use
 
 ## ⚙️ Requirements
 
@@ -30,7 +39,7 @@ For detailed platform-specific installation steps, see the [Installation Guide](
 Run the automated interactive setup script on your Pi-hole or AdGuard Home host:
 
 ```bash
-curl -sSLf https://raw.githubusercontent.com/hemiipatu/piholeblocklists/main/setup.sh | sudo bash
+curl -sSLf https://raw.githubusercontent.com/hemiipatu/piholeblocklists/master/setup.sh | sudo bash
 ```
 
 ### Manual Inspect & Run (Security-Minded)
@@ -39,7 +48,7 @@ If you prefer to review script contents locally before executing with root privi
 
 1. **Download setup script**
    ```bash
-   curl -sSLf -o setup.sh https://raw.githubusercontent.com/hemiipatu/piholeblocklists/main/setup.sh
+   curl -sSLf -o setup.sh https://raw.githubusercontent.com/hemiipatu/piholeblocklists/master/setup.sh
    ```
 
 2. **Inspect script contents**
@@ -202,11 +211,21 @@ For detailed configuration options, refer to the project documentation in each r
 
 ## 🔒 Security
 
-- Lists are built from well-maintained, reputable upstream sources
-- All sources are credited and tracked in this repository
-- The build process deduplicates entries and removes invalid records
-- Consider your threat model when selecting protection tiers
-- Regularly review false positives and adjust your whitelist
+- **Reputable sources:** Lists are built from well-maintained, reputable upstream sources
+- **Transparent:** All sources are credited and tracked in this repository
+- **Clean output:** The build process deduplicates entries and removes invalid records
+- **Integrity:** The setup script verifies each list against the release's SHA-256 checksums
+- **Threat model:** Consider your threat model when selecting protection tiers
+- **False positives:** Regularly review false positives and adjust your whitelist
+
+### Automated Checks
+
+- CI validates `sources.json`, runs the unit tests, and lints the Python code (Ruff) and shell scripts (ShellCheck) on pushes and pull requests.
+- CodeQL scans the code and the GitHub Actions workflows on pushes, pull requests, and weekly. Alerts appear in the repository's Security tab; code scanning must be enabled for the repository, and CodeQL default setup disabled when using this advanced workflow.
+- A daily update rebuilds the lists and publishes a versioned release with checksums.
+- A weekly health check confirms the upstream sources are reachable, and opens an issue when one fails.
+- False-positive reports are triaged automatically and turned into whitelist pull requests.
+- Dependabot keeps the GitHub Actions up to date.
 
 ## 📚 File Reference
 
@@ -219,6 +238,13 @@ For detailed configuration options, refer to the project documentation in each r
 | `sources.json` | Configuration of upstream blocklist sources |
 | `whitelist.txt` | Manually maintained whitelist of false positives |
 | `tests/` | Automated tests for list integrity and overlap |
+| `.github/ISSUE_TEMPLATE/` | Issue forms for false positives and source requests |
+| `.github/workflows/ci.yml` | Tests and linting |
+| `.github/workflows/codeql.yml` | CodeQL security analysis |
+| `.github/workflows/update.yml` | Daily list build and versioned release |
+| `.github/workflows/source_health.yml` | Weekly upstream source health check |
+| `.github/workflows/issue_triage.yml` | False-positive triage and whitelist pull requests |
+| `.github/dependabot.yml` | Weekly dependency updates |
 
 ## 📄 License
 
