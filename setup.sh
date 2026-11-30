@@ -73,7 +73,7 @@ main() {
   RELEASE_BASE_URL="https://github.com/${GITHUB_USER}/${REPO_NAME}/releases/download/${RELEASE_TAG}"
   BLOCKLIST_URL="${RELEASE_BASE_URL}/${FILE}"
   CHECKSUM_URL="${RELEASE_BASE_URL}/sha256sums.txt"
-  WHITELIST_URL="https://raw.githubusercontent.com/${GITHUB_USER}/${REPO_NAME}/main/whitelist.txt"
+  WHITELIST_URL="https://raw.githubusercontent.com/${GITHUB_USER}/${REPO_NAME}/master/whitelist.txt"
 
   # --- SHA256 INTEGRITY VERIFICATION ---
   # This detects mismatches against the release manifest; it is not a signed publisher identity check.

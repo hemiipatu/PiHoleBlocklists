@@ -26,7 +26,7 @@ The script requires root privileges for both platform choices. The AdGuard Home 
 Run this on the Pi-hole or AdGuard Home host:
 
 ```bash
-curl -sSLf https://raw.githubusercontent.com/hemiipatu/piholeblocklists/main/setup.sh | sudo bash
+curl -sSLf https://raw.githubusercontent.com/hemiipatu/piholeblocklists/master/setup.sh | sudo bash
 ```
 
 The script prompts you to select:
@@ -42,7 +42,7 @@ If you prefer to inspect the script before running it with root privileges:
 
 1. **Download the setup script**
    ```bash
-   curl -sSLf -o setup.sh https://raw.githubusercontent.com/hemiipatu/piholeblocklists/main/setup.sh
+   curl -sSLf -o setup.sh https://raw.githubusercontent.com/hemiipatu/piholeblocklists/master/setup.sh
    ```
 
 2. **Inspect the script**
