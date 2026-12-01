@@ -295,19 +295,43 @@ def generate_checksums():
     print(f"[+] Generated SHA256 checksums -> {checksum_file}\n")
 
 
+def read_checksums() -> dict[str, str]:
+    """Reads sha256sums.txt (written by generate_checksums) as {file name: digest}."""
+    checksums: dict[str, str] = {}
+    checksum_file = os.path.join(OUTPUT_DIR, "sha256sums.txt")
+    if os.path.exists(checksum_file):
+        with open(checksum_file, "r", encoding="utf-8") as f:
+            for line in f:
+                parts = line.split()
+                if len(parts) == 2:
+                    checksums[parts[1]] = parts[0]
+    return checksums
+
+
 def generate_summary(counts: dict[str, int]):
-    """Generates a concise release summary table."""
+    """
+    Writes the release notes' header in the same layout as the other projects' releases: title,
+    how to use the release, then the files with their domain counts and SHA-256. The workflow
+    appends the changes since the previous release.
+    """
     version = get_version()
+    checksums = read_checksums()
+    tiers = [("Basic", "basic.txt"), ("Balanced", "balanced.txt"), ("Ultimate", "ultimate.txt")]
     with open(SUMMARY_FILE, "w", encoding="utf-8") as f:
-        f.write(f"### Release {version}\n")
-        f.write("Automated build of network protection tiers compiled from verified threat feeds.\n\n")
-        f.write("| Protection Tier | File | Total Domains |\n")
-        f.write("| :--- | :--- | :--- |\n")
-        f.write(f"| **Basic** | `basic.txt` | `{counts.get('Basic', 0):,}` |\n")
-        f.write(f"| **Balanced** | `balanced.txt` | `{counts.get('Balanced', 0):,}` |\n")
-        f.write(f"| **Ultimate** | `ultimate.txt` | `{counts.get('Ultimate', 0):,}` |\n\n")
-        f.write("--- \n")
-        f.write("*Filtered against built-in false-positive whitelist rules. SHA256 checksums available in release assets.*")
+        f.write(f"## Pi-hole Blocklists {version}\n\n")
+        f.write(
+            "Automated build of network protection tiers compiled from verified threat feeds and filtered "
+            "against the built-in false-positive whitelist. Install or switch tiers with `setup.sh`, which "
+            "verifies the download against `sha256sums.txt`. See the "
+            "[installation guide](https://github.com/hemiipatu/PiHoleBlocklists/blob/master/docs/INSTALLATION_GUIDE.md).\n\n"
+        )
+        f.write("### Files\n\n")
+        f.write("| Protection Tier | File | Total Domains | SHA-256 |\n")
+        f.write("| :--- | :--- | :--- | :--- |\n")
+        for tier, file_name in tiers:
+            digest = checksums.get(file_name, "")
+            f.write(f"| **{tier}** | `{file_name}` | `{counts.get(tier, 0):,}` | `{digest}` |\n")
+        f.write("\n")
 
 
 def main():
