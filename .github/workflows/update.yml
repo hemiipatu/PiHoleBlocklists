@@ -61,22 +61,63 @@ jobs:
             echo "CHANGED=true" >> $GITHUB_OUTPUT
           fi
 
+      - name: Write Release Notes
+        if: steps.git_commit.outputs.CHANGED == 'true' || github.event_name == 'workflow_dispatch'
+        run: |
+          # build.py wrote the header and files table; add the changes since the previous release,
+          # grouped by Conventional Commit type like the other projects' releases. The daily
+          # automated list commits are left out: the files table already shows what they changed.
+          PREVIOUS=$(git tag --list 'v*' --sort=-v:refname | head -n 1)
+          RANGE=${PREVIOUS:+$PREVIOUS..}HEAD
+          TYPES="feat|fix|perf|style|docs|build|ci|chore|refactor"
+          changes() {
+            git log "$RANGE" --format='- %s (%h)' | grep -v '\[skip ci\]' || true
+          }
+          section() {
+            local title="$1" pattern="$2" lines
+            lines=$(changes | grep -E "^- ($pattern)(\(|:)" || true)
+            if [ -n "$lines" ]; then printf '### %s\n\n%s\n\n' "$title" "$lines"; fi
+          }
+          other() {
+            local lines
+            lines=$(changes | grep -vE "^- ($TYPES)(\(|:)" || true)
+            if [ -n "$lines" ]; then printf '### %s\n\n%s\n\n' "📦 Other changes" "$lines"; fi
+          }
+          {
+            section "✨ Features" "feat"
+            section "🐛 Fixes" "fix"
+            section "⚡ Performance" "perf"
+            section "🎨 Style" "style"
+            section "📝 Docs" "docs"
+            section "🛠️ Build & CI" "build|ci|chore|refactor"
+            other
+          } >> build_summary.md
+          cat build_summary.md
+
       - name: Create Versioned GitHub Release
         if: steps.git_commit.outputs.CHANGED == 'true' || github.event_name == 'workflow_dispatch'
-        uses: ncipollo/release-action@v1
+        uses: ncipollo/release-action@339a81892b84b4eeb0f6e744e4574d79d0d9b8dd # v1.21.0
         with:
           tag: ${{ steps.versioning.outputs.TAG_NAME }}
           name: "Release ${{ steps.versioning.outputs.TAG_NAME }}"
           bodyFile: "build_summary.md"
           artifacts: "blocklists/basic.txt,blocklists/balanced.txt,blocklists/ultimate.txt,blocklists/sha256sums.txt,whitelist.txt"
+          # Created as a draft, the files uploaded, then published, so this also works if
+          # immutable releases are turned on. Re-running a failed run reuses its run number,
+          # so an existing release for it is updated rather than failing.
+          immutableCreate: true
           allowUpdates: true
           replacesArtifacts: true
           makeLatest: true
           token: ${{ secrets.GITHUB_TOKEN }}
 
+      # KEEP THIS STEP: setup.sh from 2026-09-13 to 2026-10-28 configured Pi-hole with
+      # releases/download/latest/<tier>.txt, and those installs still update from this alias.
+      # It replaces the alias's files on every run, so it needs immutable releases to stay OFF
+      # for this repository (an immutable release's files can't be replaced).
       - name: Update 'latest' Alias Release
         if: steps.git_commit.outputs.CHANGED == 'true' || github.event_name == 'workflow_dispatch'
-        uses: ncipollo/release-action@v1
+        uses: ncipollo/release-action@339a81892b84b4eeb0f6e744e4574d79d0d9b8dd # v1.21.0
         with:
           tag: "latest"
           name: "Latest Release (${{ steps.versioning.outputs.TAG_NAME }})"
