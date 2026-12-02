@@ -218,6 +218,8 @@ For detailed configuration options, refer to the project documentation in each r
 - **Threat model:** Consider your threat model when selecting protection tiers
 - **False positives:** Regularly review false positives and adjust your whitelist
 
+To report a vulnerability privately, see the [Security Policy](SECURITY.md).
+
 ### Automated Checks
 
 - CI validates `sources.json`, runs the unit tests, and lints the Python code (Ruff) and shell scripts (ShellCheck) on pushes and pull requests.
@@ -245,6 +247,9 @@ For detailed configuration options, refer to the project documentation in each r
 | `.github/workflows/source_health.yml` | Weekly upstream source health check |
 | `.github/workflows/issue_triage.yml` | False-positive triage and whitelist pull requests |
 | `.github/dependabot.yml` | Weekly dependency updates |
+| `CONTRIBUTING.md` | Commit message conventions and checks to run |
+| `SECURITY.md` | How to report a vulnerability privately |
+| `.editorconfig` | Line endings, indentation and encoding for editors |
 
 ## 📄 License
 
@@ -279,4 +284,4 @@ We appreciate contributions to improve PiHoleBlocklists! Here's how you can help
 
 ---
 
-**Last Updated:** November 2026
+**Last Updated:** December 2026
