@@ -1,5 +1,5 @@
 # Category: fraudulent
-# Total Unique Entries: 18,857
+# Total Unique Entries: 18,822
 0.0.0.0 001www.com
 0.0.0.0 01crypto.com
 0.0.0.0 0daygameparadise.com
@@ -74,6 +74,7 @@
 0.0.0.0 2f-kanzlei.com
 0.0.0.0 2in1pill.com
 0.0.0.0 2mydns.net
+0.0.0.0 2pl2gu6gottr6nd.shop
 0.0.0.0 2shocking4you.com
 0.0.0.0 2smart4me.de
 0.0.0.0 2wheelshero.com
@@ -294,6 +295,7 @@
 0.0.0.0 aetiducri.com
 0.0.0.0 aetios.shop
 0.0.0.0 aetos-deutschland.de
+0.0.0.0 aewr4rshrrn490l.shop
 0.0.0.0 aeydeschuhe.de
 0.0.0.0 affen-kaufen.com
 0.0.0.0 affen-park.de
@@ -317,7 +319,6 @@
 0.0.0.0 agpaving.com
 0.0.0.0 agrarbedarfshop.com
 0.0.0.0 agrarhaustier.com
-0.0.0.0 agri-service83.com
 0.0.0.0 agrial-culture.com
 0.0.0.0 agrialfinanzen.de
 0.0.0.0 agriandindusupply.com
@@ -351,7 +352,6 @@
 0.0.0.0 airnext.io
 0.0.0.0 airoil.de
 0.0.0.0 airtrvl.com
-0.0.0.0 airyano.com
 0.0.0.0 aitechinpharma.com
 0.0.0.0 aix-investments.com
 0.0.0.0 aiyaphorm.at
@@ -658,7 +658,6 @@
 0.0.0.0 angebote-erstellen.de
 0.0.0.0 angebote-kauf.de
 0.0.0.0 angebotewein.com
-0.0.0.0 angelnentdecken.com
 0.0.0.0 angermaierwiesn.de
 0.0.0.0 angry-birds-epic.com
 0.0.0.0 angryhack.com
@@ -1706,6 +1705,7 @@
 0.0.0.0 bikeproshops.com
 0.0.0.0 bikerentalnearcentralpark.com
 0.0.0.0 bikescompetitive.com
+0.0.0.0 bikesecke.com
 0.0.0.0 bikeservice-store.com
 0.0.0.0 bikesexpert-de.com
 0.0.0.0 bikeskraft.de
@@ -2077,7 +2077,6 @@
 0.0.0.0 bremerbrennholz.com
 0.0.0.0 bremerholz.de
 0.0.0.0 bremsenverkauf.com
-0.0.0.0 brenholz-karl.de
 0.0.0.0 brenn-holzinger.at
 0.0.0.0 brenner-berlin.com
 0.0.0.0 brennholz-anhaenger.de
@@ -2094,7 +2093,6 @@
 0.0.0.0 brennholz-sale.com
 0.0.0.0 brennholz-wieslohn.de
 0.0.0.0 brennholz-world.at
-0.0.0.0 brennholz-ws.de
 0.0.0.0 brennholzangebot.com
 0.0.0.0 brennholzanhanger.de
 0.0.0.0 brennholzauswahl.de
@@ -2110,9 +2108,9 @@
 0.0.0.0 brennholzhochwald-de.com
 0.0.0.0 brennholzkamin.de
 0.0.0.0 brennholzkontorscharf.de
-0.0.0.0 brennholzkraft.com
 0.0.0.0 brennholzmeister.de
 0.0.0.0 brennholzmuscheid.com
+0.0.0.0 brennholzrupp.de
 0.0.0.0 brennholzs.com
 0.0.0.0 brennholzschommer.de
 0.0.0.0 brennholzshop24.com
@@ -2122,7 +2120,6 @@
 0.0.0.0 brennholzwidmann.de
 0.0.0.0 brennkiste.de
 0.0.0.0 brennstoffe-kappus.com
-0.0.0.0 brennstoffemokstat.shop
 0.0.0.0 brennstoffhandel-behnke.de
 0.0.0.0 brenuingerde.com
 0.0.0.0 bretaverett.com
@@ -2236,7 +2233,6 @@
 0.0.0.0 buycounterfeitmoneynow.com
 0.0.0.0 buydocumentation.com
 0.0.0.0 buyfamgift.de
-0.0.0.0 buygadgets.site
 0.0.0.0 buyhighqualitycounterfeit.online
 0.0.0.0 buylowdrugs.com
 0.0.0.0 buymoneybills.com
@@ -2307,7 +2303,6 @@
 0.0.0.0 callofdutyghostsprestigehack.social-cheats.com
 0.0.0.0 callofdutygost.com
 0.0.0.0 callofdutyprestigehacks.com
-0.0.0.0 calmdetox-shop.com
 0.0.0.0 calmivory.com
 0.0.0.0 caloubois.com
 0.0.0.0 camaro-s.com
@@ -2367,7 +2362,6 @@
 0.0.0.0 candycrushsagacheats.org
 0.0.0.0 candycrushsagahack.com
 0.0.0.0 canmidy.com
-0.0.0.0 canoefans.com
 0.0.0.0 cantinadautoress.com
 0.0.0.0 capecoralsolarcleaning.com
 0.0.0.0 capeshops.de
@@ -2380,7 +2374,6 @@
 0.0.0.0 capitalgiftsoutlet.com
 0.0.0.0 capitalpilots.com
 0.0.0.0 capitalpluspltd.com
-0.0.0.0 capitalreserveltd.com
 0.0.0.0 capitalsail.com
 0.0.0.0 capitaltradefx.com
 0.0.0.0 capofini.com
@@ -2548,7 +2541,6 @@
 0.0.0.0 ceso.filminstan.pw
 0.0.0.0 cf2.me
 0.0.0.0 cfd.diamond-tradeltd.com
-0.0.0.0 cfd.eliteai-t.com
 0.0.0.0 cfdtc.com
 0.0.0.0 cftmarteorvers.com
 0.0.0.0 cfxmarkets.com
@@ -3300,6 +3292,7 @@
 0.0.0.0 cryptomyoa.com
 0.0.0.0 cryptoprofx.com
 0.0.0.0 cryptos.solutions
+0.0.0.0 cryptosimple.app
 0.0.0.0 cryptosone.com
 0.0.0.0 cryptotrader.app
 0.0.0.0 cryptover.org
@@ -3673,6 +3666,7 @@
 0.0.0.0 cswin4bet.com
 0.0.0.0 cswinshigh.com
 0.0.0.0 csxpot.com
+0.0.0.0 ctbike.pl
 0.0.0.0 cterfilk.monster
 0.0.0.0 ctleamconmunlty.com
 0.0.0.0 ctoption.com
@@ -3718,7 +3712,6 @@
 0.0.0.0 cutterfarm.de
 0.0.0.0 cuttingboarddirect.com
 0.0.0.0 cuwuk.ru
-0.0.0.0 cv-tech-onlineshop.de
 0.0.0.0 cvc-capital-partners.com
 0.0.0.0 cwcxijls.shop
 0.0.0.0 cweb.ws
@@ -3802,7 +3795,6 @@
 0.0.0.0 dankers-containers.de
 0.0.0.0 danmtyshop.com
 0.0.0.0 dannerbootsdeutschland.com
-0.0.0.0 dannerbootsromania.com
 0.0.0.0 dannerdeutschland.de
 0.0.0.0 dannerosterreich.at
 0.0.0.0 dannerschuhe.at
@@ -3878,7 +3870,6 @@
 0.0.0.0 de-fahrradshop.com
 0.0.0.0 de-flex-job.pro
 0.0.0.0 de-lumelia.com
-0.0.0.0 de-musicshop.com
 0.0.0.0 de-tonies.com
 0.0.0.0 de-toy.com
 0.0.0.0 de-vivobarefoots.com
@@ -4051,6 +4042,7 @@
 0.0.0.0 dertagesreport.com
 0.0.0.0 dertagesspiegel.com
 0.0.0.0 derurban.at
+0.0.0.0 dervixline.com
 0.0.0.0 derwaset.ru
 0.0.0.0 descargar-pdf.org
 0.0.0.0 descargar1.es
@@ -4093,6 +4085,7 @@
 0.0.0.0 deutschesholzwerk.de
 0.0.0.0 deutschezeltwelt.com
 0.0.0.0 deutschfollowup.cc
+0.0.0.0 deutschjobs.xyz
 0.0.0.0 deutschland-heizoelpreis.de
 0.0.0.0 deutschland.com
 0.0.0.0 deutschlandticket.website
@@ -4219,6 +4212,7 @@
 0.0.0.0 divinedeals.net
 0.0.0.0 divinegenerator.com
 0.0.0.0 divingshop.nl
+0.0.0.0 divorion.com
 0.0.0.0 diy-expert-deals.shop
 0.0.0.0 diybuildsupplies.com
 0.0.0.0 dizyhackz.com
@@ -4233,7 +4227,6 @@
 0.0.0.0 dlmyapp.net
 0.0.0.0 dloadgame.com
 0.0.0.0 dlupload.com
-0.0.0.0 dly-home.com
 0.0.0.0 dmphotos.net
 0.0.0.0 dmrbremsbelag.com
 0.0.0.0 dmsmax.com
@@ -4510,7 +4503,6 @@
 0.0.0.0 dreodeutschland-de.com
 0.0.0.0 dreodeutschland.com
 0.0.0.0 dresdem.com
-0.0.0.0 dressfat.com
 0.0.0.0 drezia.com
 0.0.0.0 drheimer.com
 0.0.0.0 drink-horizon.com
@@ -5052,6 +5044,7 @@
 0.0.0.0 es-consult.net
 0.0.0.0 es.fbwand.com
 0.0.0.0 esavefile.com
+0.0.0.0 esb-boisdechauffage.fr
 0.0.0.0 esco-tools.com
 0.0.0.0 escooterreifen.de
 0.0.0.0 esea-drop.com
@@ -5410,6 +5403,7 @@
 0.0.0.0 fahrradeshop.com
 0.0.0.0 fahrradexklusiv.de
 0.0.0.0 fahrradgeschaft-de.com
+0.0.0.0 fahrradhandel-ahrens.de
 0.0.0.0 fahrradhandel-alf.de
 0.0.0.0 fahrradhandel-daempfle.de
 0.0.0.0 fahrradhandel-koumagnon.de
@@ -5904,7 +5898,6 @@
 0.0.0.0 financieres.com
 0.0.0.0 finanzasforex.com
 0.0.0.0 finanzplanungwittenberg.com
-0.0.0.0 finasport.de
 0.0.0.0 finaurex.com
 0.0.0.0 fincacheck.com
 0.0.0.0 finchmarkets.com
@@ -5919,7 +5912,6 @@
 0.0.0.0 findgmailpasswords.com
 0.0.0.0 findhelp24.com
 0.0.0.0 findout-here.pw
-0.0.0.0 findssmogallery.shop
 0.0.0.0 findyourhack.com
 0.0.0.0 fine-germa-furniture.com
 0.0.0.0 finebeachwear.com
@@ -5967,7 +5959,6 @@
 0.0.0.0 firstgoldshop.com
 0.0.0.0 firsthack.com
 0.0.0.0 firstleak.com
-0.0.0.0 firstprivate-finad.com
 0.0.0.0 firstuploader.com
 0.0.0.0 fischenladen.com
 0.0.0.0 fischenmarken.com
@@ -6094,6 +6085,7 @@
 0.0.0.0 footjoys.at
 0.0.0.0 footjoysuomi.com
 0.0.0.0 footwearpickleball.com
+0.0.0.0 foracing.com
 0.0.0.0 forbesnewstoday.com
 0.0.0.0 force-stake.com
 0.0.0.0 forcebets.com
@@ -6686,7 +6678,6 @@
 0.0.0.0 friluftsverkauf.com
 0.0.0.0 friluftswear.com
 0.0.0.0 frisch-versand.de
-0.0.0.0 frischehaut.com
 0.0.0.0 fritz-container-gmbh.de
 0.0.0.0 fritzelektro.de
 0.0.0.0 fritzo.de
@@ -6742,6 +6733,7 @@
 0.0.0.0 fundsdoge.org
 0.0.0.0 fungamecheats.com
 0.0.0.0 fungames.vip
+0.0.0.0 funkzuhause.de
 0.0.0.0 funmazaapps.com
 0.0.0.0 funruncoinsgenerator.com
 0.0.0.0 funshared.com
@@ -6797,6 +6789,7 @@
 0.0.0.0 g4mehacks.com
 0.0.0.0 g64cfg9yi6kx.com
 0.0.0.0 g7shop.lol
+0.0.0.0 ga2fcapital.com
 0.0.0.0 gaballo-handel.de
 0.0.0.0 gabecsgo.com
 0.0.0.0 gaborberlin.com
@@ -7049,7 +7042,6 @@
 0.0.0.0 gamingkoltuk.com
 0.0.0.0 gaminglaptopcomputer.com
 0.0.0.0 gaminglocation.com
-0.0.0.0 gamingmadarin.org
 0.0.0.0 gamingmarkt.de
 0.0.0.0 gamingonline.store
 0.0.0.0 gamingscheat.com
@@ -7313,7 +7305,6 @@
 0.0.0.0 gesund-kaufen.com
 0.0.0.0 gesund.world
 0.0.0.0 gesunderrasen.com
-0.0.0.0 gesundeswelpenhaus.de
 0.0.0.0 gesundheits-apo.com
 0.0.0.0 gesundheitskontrolle.com
 0.0.0.0 gesundmedizinische.com
@@ -8442,7 +8433,6 @@
 0.0.0.0 haus-apotheke.eu
 0.0.0.0 haus-elektro.de
 0.0.0.0 haus-kaufen-istrien.de
-0.0.0.0 haus-naturholz.com
 0.0.0.0 hausdampf.com
 0.0.0.0 hauselektro24.com
 0.0.0.0 hausgeek.com
@@ -8632,6 +8622,7 @@
 0.0.0.0 heizoellieferung.de
 0.0.0.0 heizoelmeister.de
 0.0.0.0 heizoelnord.com
+0.0.0.0 heizoelpreise-region.de
 0.0.0.0 heizoelprofi.de
 0.0.0.0 heizoelrabatt.de
 0.0.0.0 heizoelteam.de
@@ -8706,6 +8697,7 @@
 0.0.0.0 hengtaistore.com
 0.0.0.0 hensel-markt.com
 0.0.0.0 hepimovie.net
+0.0.0.0 hepldhvp82znjgv.shop
 0.0.0.0 herbalsoultions.online
 0.0.0.0 heritagerailbikes.com
 0.0.0.0 herlange.com
@@ -8894,7 +8886,6 @@
 0.0.0.0 homekitchensupplymart.com
 0.0.0.0 homeloomnest.com
 0.0.0.0 homelyia.com
-0.0.0.0 homelyist.com
 0.0.0.0 homem-shopping.com
 0.0.0.0 homemerchpro.com
 0.0.0.0 homenestlyauralab.com
@@ -8965,7 +8956,6 @@
 0.0.0.0 houselar.com.br
 0.0.0.0 houselytouchspace.com
 0.0.0.0 housemovieonline.com
-0.0.0.0 houseofbuys.de
 0.0.0.0 houseoffunfreecoins.xyz
 0.0.0.0 houseofhacks.info
 0.0.0.0 housesaunas.com
@@ -9169,7 +9159,6 @@
 0.0.0.0 iggamestop.com
 0.0.0.0 iggy.cnn-local.info
 0.0.0.0 igm-financial.com
-0.0.0.0 igm-markets.com
 0.0.0.0 ignitionmodelcars.com
 0.0.0.0 igona.de
 0.0.0.0 igona.net
@@ -9279,6 +9268,8 @@
 0.0.0.0 imvuzone.com
 0.0.0.0 inador.com
 0.0.0.0 inaia.fr
+0.0.0.0 inblocks-ai.com
+0.0.0.0 inblocks-ai.io
 0.0.0.0 incrdble.faboshine.com
 0.0.0.0 incredbile.tintubright.com
 0.0.0.0 incredble.bonypin.com
@@ -9595,7 +9586,6 @@
 0.0.0.0 jaxx.ws
 0.0.0.0 jayunlocks.com
 0.0.0.0 jb-brennholz.com
-0.0.0.0 jb-health.de
 0.0.0.0 jb7img.top
 0.0.0.0 jbcapitals.com
 0.0.0.0 jbios10.com
@@ -9742,6 +9732,7 @@
 0.0.0.0 juicyfiles.net
 0.0.0.0 juliapostunternehmensberatung.de
 0.0.0.0 julielektronik.de
+0.0.0.0 juliuslavierstore.shop
 0.0.0.0 juma-finanzen.de
 0.0.0.0 jumaartshop.de
 0.0.0.0 jungbauermodellbau.de
@@ -10668,7 +10659,6 @@
 0.0.0.0 limon-shop.at
 0.0.0.0 lin7dwerk46.com
 0.0.0.0 linashop.de
-0.0.0.0 linavellegoods.com
 0.0.0.0 lindbauer.com
 0.0.0.0 linde-gmbh.com
 0.0.0.0 linderhoff.com
@@ -10713,7 +10703,6 @@
 0.0.0.0 livemovie.me.uk
 0.0.0.0 livepoints4free.com
 0.0.0.0 livepsncodes.com
-0.0.0.0 liverpoolfestivalgardens.shop
 0.0.0.0 liverpoolgear.shop
 0.0.0.0 liversely.com
 0.0.0.0 livesetwebs.org
@@ -10736,7 +10725,6 @@
 0.0.0.0 ljpoesrd.shop
 0.0.0.0 lkntransport.com
 0.0.0.0 lkw-reifenpanne.com
-0.0.0.0 lkwpetru-shop.com
 0.0.0.0 ll-sheins.com
 0.0.0.0 ller.net
 0.0.0.0 lloyd.co.at
@@ -10952,6 +10940,7 @@
 0.0.0.0 luxeberlin.de
 0.0.0.0 luxeblissliving.com
 0.0.0.0 luxeinvesting.com
+0.0.0.0 luxeshelf.com
 0.0.0.0 luxeshopcart.com
 0.0.0.0 luxevibehub.com
 0.0.0.0 luxosmart.de
@@ -11383,7 +11372,6 @@
 0.0.0.0 memory-tee.com
 0.0.0.0 mendenshop.de
 0.0.0.0 mendira.de
-0.0.0.0 mendoso.com
 0.0.0.0 menestresser.xyz
 0.0.0.0 menido.de
 0.0.0.0 menily.com
@@ -11590,7 +11578,6 @@
 0.0.0.0 miniorad.de
 0.0.0.0 minishared.com
 0.0.0.0 miniwelpenparadies.com
-0.0.0.0 minmayloelay.online
 0.0.0.0 minoxidil-shop.cz
 0.0.0.0 minoxidily.eu
 0.0.0.0 miraclespin.com
@@ -11649,7 +11636,6 @@
 0.0.0.0 mnappbn.shop
 0.0.0.0 mngaristastore.de
 0.0.0.0 mnhnagji.shop
-0.0.0.0 mntasest.lol
 0.0.0.0 moancd.shop
 0.0.0.0 mob.faceyoga.fit
 0.0.0.0 mobacoinhack.com
@@ -11657,7 +11643,6 @@
 0.0.0.0 mobefind.com
 0.0.0.0 mobel-lenk.shop
 0.0.0.0 mobel-lenk.store
-0.0.0.0 mobelbett.com
 0.0.0.0 mobelimfreien.com
 0.0.0.0 mobelmagie.com
 0.0.0.0 mobelmomente.com
@@ -11714,7 +11699,6 @@
 0.0.0.0 modelleisenbahnrabatt.com
 0.0.0.0 modellsupplystore.com
 0.0.0.0 modellzubehor.com
-0.0.0.0 modeltoys-new.com
 0.0.0.0 modemist.de
 0.0.0.0 modemuller.de
 0.0.0.0 modeoutfit.com
@@ -11803,6 +11787,7 @@
 0.0.0.0 montblancsale.de
 0.0.0.0 monteconsale.at
 0.0.0.0 montecskijacke.com
+0.0.0.0 moon-x.io
 0.0.0.0 moonbootargentina.com
 0.0.0.0 moonbootaustralia.net
 0.0.0.0 moonbootbelgique.com
@@ -12156,9 +12141,9 @@
 0.0.0.0 mysportfisch.de
 0.0.0.0 mysticdecorllc.com
 0.0.0.0 mytelhandys.de
+0.0.0.0 myterrox.com
 0.0.0.0 mytester.org
 0.0.0.0 mytoysde.com
-0.0.0.0 mytrumerholz.shop
 0.0.0.0 mytrustfile.com
 0.0.0.0 mytuckshop.com
 0.0.0.0 mywellsfaronline.com
@@ -12263,7 +12248,6 @@
 0.0.0.0 nestauralabglow.com
 0.0.0.0 nestkraft.de
 0.0.0.0 nestleix.com
-0.0.0.0 nestleovae.com
 0.0.0.0 nestmylab.com
 0.0.0.0 nestmypad.com
 0.0.0.0 nestscapehub.com
@@ -12409,7 +12393,6 @@
 0.0.0.0 nightskyshop.de
 0.0.0.0 nikeinsuomi.com
 0.0.0.0 nimango.com
-0.0.0.0 nimoil.de
 0.0.0.0 ninjakeygens.com
 0.0.0.0 ninjasaga.haxdo.com
 0.0.0.0 ninoplay.de
@@ -12419,7 +12402,6 @@
 0.0.0.0 nitasodo.ru
 0.0.0.0 nitrohacks.com
 0.0.0.0 nittogeschaft.com
-0.0.0.0 nituvisan.com
 0.0.0.0 nixbetonline.com
 0.0.0.0 nixse.com
 0.0.0.0 nizle.shop
@@ -12453,7 +12435,6 @@
 0.0.0.0 nookhavenz.com
 0.0.0.0 nookmyio.com
 0.0.0.0 nopaku.ru
-0.0.0.0 norarienshoppe.com
 0.0.0.0 nord-hand.com
 0.0.0.0 nordbeinordost.de
 0.0.0.0 nordevantis.de
@@ -12543,6 +12524,7 @@
 0.0.0.0 ntbps-sales.com
 0.0.0.0 ntdll.top
 0.0.0.0 ntischoolpune.org
+0.0.0.0 ntoie.com
 0.0.0.0 ntvnewsnet.com
 0.0.0.0 nuadagi.ru
 0.0.0.0 nuageboosttide.com
@@ -12611,6 +12593,7 @@
 0.0.0.0 oelhanse.com
 0.0.0.0 oelhub.com
 0.0.0.0 oelhub.de
+0.0.0.0 oelify.com
 0.0.0.0 oelino.de
 0.0.0.0 oeliva.de
 0.0.0.0 oelixa.de
@@ -12890,6 +12873,7 @@
 0.0.0.0 orchidblazebeauty.com
 0.0.0.0 orchidnailpooler.com
 0.0.0.0 orderandchaoshack.blackhatsky.com
+0.0.0.0 ordercarecenter.shop
 0.0.0.0 ordermedonline.com
 0.0.0.0 orderrxstore.com
 0.0.0.0 orderumbrella.com
@@ -13719,7 +13703,6 @@
 0.0.0.0 productioncheats.com
 0.0.0.0 productsrev.com
 0.0.0.0 produit-structure.com
-0.0.0.0 produkttests-sicherheitskamera.de
 0.0.0.0 profacebook.net
 0.0.0.0 profacebookhack.com
 0.0.0.0 profahrradteile.com
@@ -14027,6 +14010,7 @@
 0.0.0.0 radlerfrau.com
 0.0.0.0 radliebeshop.de
 0.0.0.0 radrudel.de
+0.0.0.0 radselect.de
 0.0.0.0 radsport-viernheim.de
 0.0.0.0 radteiledeal.com
 0.0.0.0 radtrikotoutlet.de
@@ -14196,7 +14180,6 @@
 0.0.0.0 reifencheck.net
 0.0.0.0 reifendienst-notdienst.jimdosite.com
 0.0.0.0 reifenritter.com
-0.0.0.0 reifenvaro.com
 0.0.0.0 reifkogel24.de
 0.0.0.0 reilesenthel.de.com
 0.0.0.0 reimageplus.com
@@ -14630,6 +14613,7 @@
 0.0.0.0 sakerwerkzeuge.de
 0.0.0.0 sakimo.net
 0.0.0.0 sakumix.ru
+0.0.0.0 salalami.shop
 0.0.0.0 salanza-berlin.de
 0.0.0.0 sale-dress.com
 0.0.0.0 sale-ersatzteile.com
@@ -14790,7 +14774,6 @@
 0.0.0.0 schmidtmode.de
 0.0.0.0 schmidts-handel.de
 0.0.0.0 schmoelzer-appartements.com
-0.0.0.0 schnappi-deal.de
 0.0.0.0 schnefie.de
 0.0.0.0 schnelldirekt.de
 0.0.0.0 schnelle-losung.ch
@@ -14935,7 +14918,6 @@
 0.0.0.0 sepkicks.com
 0.0.0.0 sereneify.com
 0.0.0.0 serenitybookshop.com
-0.0.0.0 serenorstock.com
 0.0.0.0 serial-keys.info
 0.0.0.0 serial.filminstan.pw
 0.0.0.0 serialandkeygen.com
@@ -15018,7 +15000,6 @@
 0.0.0.0 shellandsproutshop.com
 0.0.0.0 shelleylalonde.com
 0.0.0.0 shellez.com
-0.0.0.0 shelterene.com
 0.0.0.0 shevode.com
 0.0.0.0 shezone257.com
 0.0.0.0 shhort.com
@@ -15400,6 +15381,7 @@
 0.0.0.0 slovenska-lekaren.com
 0.0.0.0 slovenskolekaren.com
 0.0.0.0 slovenskolekaren.sk
+0.0.0.0 slovenvs.best
 0.0.0.0 slreinigungsfirma.de
 0.0.0.0 slth-transport.de
 0.0.0.0 slu-handel.de
@@ -15529,7 +15511,6 @@
 0.0.0.0 soigbu.ru
 0.0.0.0 sojakerzen.com
 0.0.0.0 sokiz.ru
-0.0.0.0 solacebeauty.shop
 0.0.0.0 solagoshop.de
 0.0.0.0 solamira.de
 0.0.0.0 solancie.com
@@ -15582,7 +15563,6 @@
 0.0.0.0 solarwind-shop.com
 0.0.0.0 solarytic.com
 0.0.0.0 solaryx-lumen.com
-0.0.0.0 solas-anlagen.com
 0.0.0.0 soldegratuit.com
 0.0.0.0 soldiersinccheat.elitegamershub.com
 0.0.0.0 solgarag.com
@@ -15773,6 +15753,7 @@
 0.0.0.0 sppulsar.shop
 0.0.0.0 sprachgenie.at
 0.0.0.0 sprachreiseshop.de
+0.0.0.0 spraygrounds.de
 0.0.0.0 sprengler-direkt.de
 0.0.0.0 springalo.myshopify.com
 0.0.0.0 springclearance.club
@@ -15851,7 +15832,6 @@
 0.0.0.0 startmarkets.com
 0.0.0.0 startmyhost.com
 0.0.0.0 startoptions.com
-0.0.0.0 startrade.co
 0.0.0.0 starts-bets.com
 0.0.0.0 stationeryoptimal.com
 0.0.0.0 stats-cs.ru
@@ -16025,7 +16005,6 @@
 0.0.0.0 stockyis.com
 0.0.0.0 stoertebekkerbeauty.shop
 0.0.0.0 stoff-heim.com
-0.0.0.0 stoffbiotop.com
 0.0.0.0 stoffweltenshop.com
 0.0.0.0 stoicdraussen.com
 0.0.0.0 stoned-skins.fun
@@ -16093,7 +16072,6 @@
 0.0.0.0 striegel-k-containers.de
 0.0.0.0 striking-oils.myshopify.com
 0.0.0.0 stripedshop.com
-0.0.0.0 strittmatter-versicherung.de
 0.0.0.0 strobetec.com
 0.0.0.0 strobllandmaschinen.de
 0.0.0.0 stromerzeugerde.com
@@ -16165,7 +16143,6 @@
 0.0.0.0 sundrop.top
 0.0.0.0 sunflex-de.com
 0.0.0.0 sunkosmetikschule.de
-0.0.0.0 sunlu--resin.com
 0.0.0.0 sunlu-printing.com
 0.0.0.0 sunnygamble.com
 0.0.0.0 sunpaym1.world
@@ -16274,6 +16251,7 @@
 0.0.0.0 symantecsecuremails.com
 0.0.0.0 synizesis.com
 0.0.0.0 synthalora-ai.fr
+0.0.0.0 synthplatformtrust.click
 0.0.0.0 syselforst.cz
 0.0.0.0 system-capital.org
 0.0.0.0 system.ssl-verified.site
@@ -16375,6 +16353,7 @@
 0.0.0.0 teamvoxinger.com
 0.0.0.0 teamvoxinger.net
 0.0.0.0 tebla.de
+0.0.0.0 tech-outlet.site
 0.0.0.0 tech-solutions.store
 0.0.0.0 tech-vitals.com
 0.0.0.0 tech.eco-outils.com
@@ -16387,7 +16366,6 @@
 0.0.0.0 techlivegen.com
 0.0.0.0 techmeta.store
 0.0.0.0 technicalfault.tech
-0.0.0.0 technik-markt.net
 0.0.0.0 technik-schnaeppchen-shop.de
 0.0.0.0 technikambiente-gmbh.de
 0.0.0.0 technikcenter24.com
@@ -16486,7 +16464,6 @@
 0.0.0.0 tevafinland.com
 0.0.0.0 tevasandalen.at
 0.0.0.0 teveo-germany.de
-0.0.0.0 teveogermany.com
 0.0.0.0 teveoosterreich.at
 0.0.0.0 teveoproducts.com
 0.0.0.0 texasholdemfreechips.com
@@ -16507,6 +16484,7 @@
 0.0.0.0 tfudkouf.shop
 0.0.0.0 tga-degenfeld.at
 0.0.0.0 tgrdgljt.shop
+0.0.0.0 th0manns0und.shop
 0.0.0.0 thaibizdaily.com
 0.0.0.0 thailaendischekuecheberlin.de
 0.0.0.0 thailives.com
@@ -16729,6 +16707,7 @@
 0.0.0.0 tlazxizb.shop
 0.0.0.0 tldecor.com
 0.0.0.0 tln-transport.de
+0.0.0.0 tmallgrace.com
 0.0.0.0 tmeama.com
 0.0.0.0 tmeamb.com
 0.0.0.0 tmeamc.com
@@ -16748,7 +16727,6 @@
 0.0.0.0 todaymarketdeal.com
 0.0.0.0 todayonlineonly.com
 0.0.0.0 todaytoneshop.com
-0.0.0.0 todo-para-embarcaciones.com
 0.0.0.0 toffifeeaktion.de
 0.0.0.0 togelhongkongpools1.com
 0.0.0.0 togelsydneypools.org
@@ -16925,7 +16903,6 @@
 0.0.0.0 trade-pro.io
 0.0.0.0 trade-shop.online
 0.0.0.0 trade-x.net
-0.0.0.0 trade.amlin-limited.info
 0.0.0.0 trade.republicgestion.cc
 0.0.0.0 trade.republicgestion.com
 0.0.0.0 trade4real.fun
@@ -17479,7 +17456,6 @@
 0.0.0.0 vavagov.ru
 0.0.0.0 vaweeo.de
 0.0.0.0 vaxeta.ru
-0.0.0.0 vaynhanhonline1.com
 0.0.0.0 vbarefootkaufen.de
 0.0.0.0 vbpu.top
 0.0.0.0 vbtrst.info
@@ -17737,7 +17713,6 @@
 0.0.0.0 vokahoko.ru
 0.0.0.0 volifern.ru
 0.0.0.0 volini.de
-0.0.0.0 volkskuchen.com
 0.0.0.0 vollebude.de
 0.0.0.0 vollyshop.de
 0.0.0.0 volter-plus.com
@@ -17979,6 +17954,7 @@
 0.0.0.0 webshoplease.de
 0.0.0.0 websitehackz.net
 0.0.0.0 websworld.net
+0.0.0.0 webtrader-ai.com
 0.0.0.0 webtrader.aeratiqos.com
 0.0.0.0 webtrader.aptos-ai.net
 0.0.0.0 webtrader.capexgo.net
@@ -18364,18 +18340,7 @@
 0.0.0.0 wwesupercardhack.xyz
 0.0.0.0 wwmode.de
 0.0.0.0 www-secure-runescape.co
-0.0.0.0 www.bnp-coin.com
-0.0.0.0 www.bnp-otccoin.com
-0.0.0.0 www.elite-patrimoine.com
-0.0.0.0 www.finetero.com
 0.0.0.0 www.forextrada.com
-0.0.0.0 www.gravity-market.com
-0.0.0.0 www.igmholdings.com
-0.0.0.0 www.lyxorassetmanagement.com
-0.0.0.0 www.lyxorpro.com
-0.0.0.0 www.swissepargne.com
-0.0.0.0 www.uniqa-alternatives.com
-0.0.0.0 www.universaltrade.io
 0.0.0.0 wwwhamsterkiste.de
 0.0.0.0 wwwtestsportsclubs.com
 0.0.0.0 wxclsymg.shop
