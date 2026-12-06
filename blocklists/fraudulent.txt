@@ -1,5 +1,5 @@
 # Category: fraudulent
-# Total Unique Entries: 18,727
+# Total Unique Entries: 18,640
 0.0.0.0 001www.com
 0.0.0.0 01crypto.com
 0.0.0.0 0daygameparadise.com
@@ -1083,7 +1083,6 @@
 0.0.0.0 avientrix.de
 0.0.0.0 avo-pharmacy.com
 0.0.0.0 avorino.com
-0.0.0.0 avqoupvg.shop
 0.0.0.0 avvenice.com
 0.0.0.0 awc-of-berlin.de
 0.0.0.0 awefakas.shop
@@ -1242,7 +1241,6 @@
 0.0.0.0 baseofhacks.com
 0.0.0.0 basiswallet.co
 0.0.0.0 basquetestoreacd.com
-0.0.0.0 bassbet1.com
 0.0.0.0 bassbetcasino-online.de
 0.0.0.0 basspool.de
 0.0.0.0 baswad.com
@@ -1482,7 +1480,6 @@
 0.0.0.0 besteangebote24.de
 0.0.0.0 besteanhangershop.de
 0.0.0.0 bestebike.de
-0.0.0.0 besteckgeschirr.de
 0.0.0.0 bestedenmk.shop
 0.0.0.0 bestekaufhauser24.com
 0.0.0.0 bestelektronicshop.de
@@ -1803,7 +1800,6 @@
 0.0.0.0 bizcox.net
 0.0.0.0 biziux.ru
 0.0.0.0 bjbta.com
-0.0.0.0 bjwtmuar.shop
 0.0.0.0 bk-daten.de
 0.0.0.0 bkaffee.de
 0.0.0.0 bksfr.com
@@ -1988,6 +1984,7 @@
 0.0.0.0 bose-at.com
 0.0.0.0 bose.com.de
 0.0.0.0 boseaustria.com
+0.0.0.0 bosen-outdoor.com
 0.0.0.0 boss-cheats-games.com
 0.0.0.0 bossoptions.com
 0.0.0.0 bostonnewstoday.com
@@ -2220,6 +2217,7 @@
 0.0.0.0 buynaturium.shop
 0.0.0.0 buypillsonlinenorx.com
 0.0.0.0 buypresents.store
+0.0.0.0 buyselloov.best
 0.0.0.0 buzzfiles.net
 0.0.0.0 buzzok.com
 0.0.0.0 bvbfussballtrikots.de
@@ -2373,6 +2371,7 @@
 0.0.0.0 cardingmafia.net
 0.0.0.0 cardsfree.net
 0.0.0.0 caredogbest.com
+0.0.0.0 careerhome.de
 0.0.0.0 carehealthlife.com
 0.0.0.0 cargobikevibe.com
 0.0.0.0 carhartthungary.com
@@ -2444,6 +2443,7 @@
 0.0.0.0 casualstore77.de
 0.0.0.0 casualstreet.de
 0.0.0.0 casualtry.de
+0.0.0.0 casupermk.best
 0.0.0.0 cat2fip.co
 0.0.0.0 caterpillar-finland.com
 0.0.0.0 caterpillar-nederland.com
@@ -2473,7 +2473,6 @@
 0.0.0.0 ccsagacheats.com
 0.0.0.0 ccwjl.com
 0.0.0.0 cdlp.co.at
-0.0.0.0 cdoytyal.shop
 0.0.0.0 cdzuzfnb.shop
 0.0.0.0 ce7.org
 0.0.0.0 cecav.ru
@@ -2494,7 +2493,6 @@
 0.0.0.0 celio.com.de
 0.0.0.0 cellpeptides.com
 0.0.0.0 cellphonelocation.net
-0.0.0.0 cellwvqe.shop
 0.0.0.0 celorin.com
 0.0.0.0 cenatrix.com
 0.0.0.0 center-bikes.de
@@ -2519,7 +2517,6 @@
 0.0.0.0 ceska-lekarna.com
 0.0.0.0 ceso.filminstan.pw
 0.0.0.0 cf2.me
-0.0.0.0 cfd.diamond-tradeltd.com
 0.0.0.0 cfdtc.com
 0.0.0.0 cftmarteorvers.com
 0.0.0.0 cfxmarkets.com
@@ -2730,6 +2727,7 @@
 0.0.0.0 cipta.net
 0.0.0.0 circlefraktionspanel.de
 0.0.0.0 circularsales.de
+0.0.0.0 cirkuldeutschland.de
 0.0.0.0 cirtadistribution.com
 0.0.0.0 cisay.cinemamovie.biz
 0.0.0.0 citagiva.ru
@@ -2745,6 +2743,7 @@
 0.0.0.0 civey.at
 0.0.0.0 civilization5.sharezips.info
 0.0.0.0 ciyuanshijie.com
+0.0.0.0 cjforstservicekg.at
 0.0.0.0 cjuuri.shop
 0.0.0.0 ckbeautylife.de
 0.0.0.0 cklacrho.shop
@@ -2911,7 +2910,6 @@
 0.0.0.0 cmdt-sales.com
 0.0.0.0 cmecsgoldcup.com
 0.0.0.0 cmepure.com
-0.0.0.0 cmglifaf.shop
 0.0.0.0 cmoney.money
 0.0.0.0 cmrewards.site
 0.0.0.0 cnfrm-newsale8324.click
@@ -3294,7 +3292,6 @@
 0.0.0.0 cs6serialcrack.com
 0.0.0.0 csbclo.de
 0.0.0.0 csbets.us
-0.0.0.0 csbnvffz.shop
 0.0.0.0 csbol.pro
 0.0.0.0 csbsts.site
 0.0.0.0 cscccase.online
@@ -3910,6 +3907,7 @@
 0.0.0.0 defahrradzubehor.com
 0.0.0.0 defaulthacks.com
 0.0.0.0 defcon.pro
+0.0.0.0 defendnow.lathelyc.shop
 0.0.0.0 degartenpflanzen.com
 0.0.0.0 degeschirr.com
 0.0.0.0 degesunderlebensstil.com
@@ -4146,6 +4144,7 @@
 0.0.0.0 dilimania.net
 0.0.0.0 dima-sport.de
 0.0.0.0 dina-vital.de
+0.0.0.0 dineiger.net
 0.0.0.0 dinosaurier.store
 0.0.0.0 dinosupplies.to
 0.0.0.0 dinxteam.com
@@ -4488,8 +4487,8 @@
 0.0.0.0 driveby-koeln.de
 0.0.0.0 drivers4you.com
 0.0.0.0 drivetransfer.com
-0.0.0.0 drkffdpx.shop
 0.0.0.0 drmartensboots.co.at
+0.0.0.0 drmartensdamen.de
 0.0.0.0 drnorx.com
 0.0.0.0 drocps.com
 0.0.0.0 droflow.myshopify.com
@@ -4709,6 +4708,7 @@
 0.0.0.0 eddys-bikestore.de
 0.0.0.0 edecon.net
 0.0.0.0 edeka24de.com
+0.0.0.0 edeljoy.com
 0.0.0.0 edelkakao.com
 0.0.0.0 edelmar.de
 0.0.0.0 edelmetall-koeppen.de
@@ -4728,6 +4728,7 @@
 0.0.0.0 edpillen.at
 0.0.0.0 edpilulanetwork.com
 0.0.0.0 edragoncityhack.com
+0.0.0.0 ee-fahrrad-handel.de
 0.0.0.0 eew-karriere.de
 0.0.0.0 effiziente-taubenabwehr.at
 0.0.0.0 efjeempl.shop
@@ -4926,6 +4927,7 @@
 0.0.0.0 energieausweis-fuer-verkauf.at
 0.0.0.0 energiefach.com
 0.0.0.0 energiefuerbuerger.de
+0.0.0.0 energiehofvahle.de
 0.0.0.0 energiepreise24.com
 0.0.0.0 energiesparkonzept24.de
 0.0.0.0 energietoolbox.de
@@ -5023,6 +5025,7 @@
 0.0.0.0 esea-lounge.com
 0.0.0.0 esfiles.com
 0.0.0.0 eshop.promomesh.com
+0.0.0.0 eshop.yestonby.com
 0.0.0.0 eshopkamagra.sk
 0.0.0.0 esighteyem.lol
 0.0.0.0 esl-case.org
@@ -5109,6 +5112,7 @@
 0.0.0.0 euroeinkauf.de
 0.0.0.0 euroemarket.com
 0.0.0.0 euroholz.store
+0.0.0.0 euromapeximport.de
 0.0.0.0 euromedicplus.com
 0.0.0.0 euromedsonline.net
 0.0.0.0 eurometal-structure.com
@@ -5135,7 +5139,6 @@
 0.0.0.0 europe.eu.id527347220-7229513996.p250632.com
 0.0.0.0 europe.eu.id608939235-5535903207.o239315.com
 0.0.0.0 european-pharmacy.online
-0.0.0.0 europeannewstoday.com
 0.0.0.0 europecapitalmarkets.com
 0.0.0.0 europharmacy.net
 0.0.0.0 europharmacyonline.com
@@ -5157,7 +5160,6 @@
 0.0.0.0 eurotrucksimulator2keygen.com
 0.0.0.0 euvendorshub.online
 0.0.0.0 euvitafarm.com
-0.0.0.0 euwckdub.shop
 0.0.0.0 ev-farm.com
 0.0.0.0 evaam.de
 0.0.0.0 evad3rs.me
@@ -5644,9 +5646,7 @@
 0.0.0.0 ffa-hosting.com
 0.0.0.0 ffaxaneo.shop
 0.0.0.0 ffcchh.com
-0.0.0.0 fffzwakd.shop
 0.0.0.0 ffinasshop.com
-0.0.0.0 fftxihoi.shop
 0.0.0.0 fgs4u.co.uk
 0.0.0.0 fiammshop.eu
 0.0.0.0 fiberdump.com
@@ -5890,6 +5890,7 @@
 0.0.0.0 finpari.com
 0.0.0.0 finprofm.com
 0.0.0.0 finrally.com
+0.0.0.0 finstergigant.com
 0.0.0.0 fintessxpert.com
 0.0.0.0 fintevex.io
 0.0.0.0 fintrexia.org
@@ -5960,9 +5961,7 @@
 0.0.0.0 fjallravensoutlet.com
 0.0.0.0 fjnkvhaf.shop
 0.0.0.0 fkedup.com
-0.0.0.0 fkhaxtvo.shop
 0.0.0.0 fkkvvuuj.shop
-0.0.0.0 fkmhiehg.shop
 0.0.0.0 fkwzxy.info
 0.0.0.0 flair-hamburg.de
 0.0.0.0 flamefile.com
@@ -6022,7 +6021,6 @@
 0.0.0.0 fmoewpfn.shop
 0.0.0.0 fmtrader.com
 0.0.0.0 fnbeta.app
-0.0.0.0 fnivjfso.shop
 0.0.0.0 fnlovesk.best
 0.0.0.0 focusetenergie.com
 0.0.0.0 focusfile.com
@@ -6061,6 +6059,7 @@
 0.0.0.0 foreasygame.com
 0.0.0.0 forevermarkt.de
 0.0.0.0 forexlistenoire.fr
+0.0.0.0 forextrada.com
 0.0.0.0 forextradition.com
 0.0.0.0 forfreeminecraft.com
 0.0.0.0 forgametrick.com
@@ -6140,7 +6139,6 @@
 0.0.0.0 frankjackpot.io
 0.0.0.0 frankjackpot.pro
 0.0.0.0 frankychamp.com
-0.0.0.0 franziskasblumenwelt.de
 0.0.0.0 franzoesischebulldogge.at
 0.0.0.0 frdecorstore.com
 0.0.0.0 freasoft.com
@@ -6334,6 +6332,7 @@
 0.0.0.0 freegoogleplaycodes.com
 0.0.0.0 freegta5keys.us
 0.0.0.0 freeguildwars.com
+0.0.0.0 freegurumk.best
 0.0.0.0 freehabbocodes.info
 0.0.0.0 freehack-softwares.com
 0.0.0.0 freehackandbots.com
@@ -6740,7 +6739,6 @@
 0.0.0.0 fwertty.shop
 0.0.0.0 fx-ln.com
 0.0.0.0 fxandco.com
-0.0.0.0 fxavsczl.shop
 0.0.0.0 fxcapitalbank.com
 0.0.0.0 fxcast.com
 0.0.0.0 fxcm-group.io
@@ -7077,12 +7075,14 @@
 0.0.0.0 gartenhandel-poltermann.de
 0.0.0.0 garteni.de
 0.0.0.0 gartenix.com
+0.0.0.0 gartenkant.de
 0.0.0.0 gartenkerl.de
 0.0.0.0 gartenkings.de
 0.0.0.0 gartenkompass.com
 0.0.0.0 gartenkreuzfahrt.de
 0.0.0.0 gartenland-martens.de
 0.0.0.0 gartenly.shop
+0.0.0.0 gartenmachtshop.de
 0.0.0.0 gartenmaeher.com
 0.0.0.0 gartenmaher.com
 0.0.0.0 gartenmaschinen24.de
@@ -7141,7 +7141,6 @@
 0.0.0.0 gcash-casino-ph.com
 0.0.0.0 gccraze.com
 0.0.0.0 gcitrading.com
-0.0.0.0 gdmtdmji.shop
 0.0.0.0 gdprice.co.uk
 0.0.0.0 ge.thebloomcar.com
 0.0.0.0 geappliances-shop.com
@@ -7373,7 +7372,6 @@
 0.0.0.0 gfacebook.in
 0.0.0.0 gfhltechnik.de
 0.0.0.0 gfiled.com
-0.0.0.0 gfmazisz.shop
 0.0.0.0 gfore-suomi.com
 0.0.0.0 gforefinland.com
 0.0.0.0 gforeosterreich.com
@@ -7382,7 +7380,6 @@
 0.0.0.0 gftrades.com
 0.0.0.0 gfxroyal.com
 0.0.0.0 gg-tournament.com
-0.0.0.0 ggkylvrs.shop
 0.0.0.0 ggmail.com
 0.0.0.0 ggooogle.com
 0.0.0.0 ggskinsx.fun
@@ -7390,7 +7387,6 @@
 0.0.0.0 ggxskins.fun
 0.0.0.0 ghanim-pharmacies.online
 0.0.0.0 ghbkoshop.com
-0.0.0.0 ghokgbqa.shop
 0.0.0.0 ghooet.com
 0.0.0.0 ghost-team.info
 0.0.0.0 ghostarmy.de
@@ -7416,7 +7412,6 @@
 0.0.0.0 giessweins.es
 0.0.0.0 giessweins.it
 0.0.0.0 giessweinschuhe.com
-0.0.0.0 giewkvfy.shop
 0.0.0.0 giffgaff-helpconnect.co.uk
 0.0.0.0 giffgaff-sim.support
 0.0.0.0 giffgaff-simswap.help
@@ -7538,7 +7533,6 @@
 0.0.0.0 gmodfree.com
 0.0.0.0 gmter.com
 0.0.0.0 gmzglobal.net
-0.0.0.0 gnfnmose.shop
 0.0.0.0 gnope.com
 0.0.0.0 go-campingmaster.com
 0.0.0.0 go.jozmovie.xyz
@@ -7558,7 +7552,6 @@
 0.0.0.0 gogamecheats.com
 0.0.0.0 goggle.com
 0.0.0.0 gogumus.com
-0.0.0.0 gohpawqq.shop
 0.0.0.0 gohuntsport.myshoplaza.com
 0.0.0.0 gohus.ru
 0.0.0.0 goia-direkt.de
@@ -7879,7 +7872,6 @@
 0.0.0.0 gtjailbreak.com
 0.0.0.0 gtltic-anhaenger.de
 0.0.0.0 gtmn.store
-0.0.0.0 gtnwqprb.shop
 0.0.0.0 gtoptions.com
 0.0.0.0 guaranteeddealhub.com
 0.0.0.0 guardiannewstoday.com
@@ -7947,7 +7939,6 @@
 0.0.0.0 haarpflegehaut.com
 0.0.0.0 haarprofis.com
 0.0.0.0 habitataro.com
-0.0.0.0 habitatovae.com
 0.0.0.0 hack-4-top-eleven.com
 0.0.0.0 hack-and-cheats.com
 0.0.0.0 hack-cheat-trainer.com
@@ -8662,6 +8653,7 @@
 0.0.0.0 herbalsoultions.online
 0.0.0.0 heritagerailbikes.com
 0.0.0.0 herlange.com
+0.0.0.0 hermes-project.net
 0.0.0.0 heroesofthestorm-betakey.com
 0.0.0.0 heroesofthestormbetagiveaway.com
 0.0.0.0 heroesofthestormbetakeyss.com
@@ -8696,6 +8688,7 @@
 0.0.0.0 hidra-pool.com
 0.0.0.0 hidrogota.com
 0.0.0.0 hier-brennts.de
+0.0.0.0 hifendieb.com
 0.0.0.0 hifi-experten.com
 0.0.0.0 hifistudioroma.com
 0.0.0.0 high-quality-model.com
@@ -8722,6 +8715,7 @@
 0.0.0.0 hintergrunds.com
 0.0.0.0 hiperhacks.net
 0.0.0.0 hiqazn.ru
+0.0.0.0 hire-pro-de.click
 0.0.0.0 hirecker.com
 0.0.0.0 historicskins.fun
 0.0.0.0 hitenergysolar.online
@@ -8738,7 +8732,6 @@
 0.0.0.0 hlene.com
 0.0.0.0 hlihdawi.shop
 0.0.0.0 hmnengel.com
-0.0.0.0 hnnafxvv.shop
 0.0.0.0 hoangduypharma.com
 0.0.0.0 hobbiesoutdoor.com
 0.0.0.0 hobbiessurfing.com
@@ -8782,6 +8775,7 @@
 0.0.0.0 holz-abl-zentrale.de
 0.0.0.0 holz-brennholzhandel.de
 0.0.0.0 holz-deal24.de
+0.0.0.0 holz-meister24.de
 0.0.0.0 holz-pellet-bestequalitat.de
 0.0.0.0 holz-pellets24.com
 0.0.0.0 holz-premium.de
@@ -9005,7 +8999,6 @@
 0.0.0.0 husek.ru
 0.0.0.0 hushpuppiesdeutschland.com
 0.0.0.0 hustlertunes.com
-0.0.0.0 hutare.com
 0.0.0.0 hutdesignherren.com
 0.0.0.0 huznim.ru
 0.0.0.0 hverdagskriger.dk
@@ -9171,7 +9164,6 @@
 0.0.0.0 imluving.com
 0.0.0.0 imm-container.com
 0.0.0.0 immediate-alpha.com
-0.0.0.0 immediate-avage.co
 0.0.0.0 immediate-bitcoin.com
 0.0.0.0 immediate-connect.com
 0.0.0.0 immediate-growth.com
@@ -9185,7 +9177,6 @@
 0.0.0.0 immediateconnect.org
 0.0.0.0 immediateera.com
 0.0.0.0 immediatefolex.com
-0.0.0.0 immediategran360.com
 0.0.0.0 immediategranimator.com
 0.0.0.0 immediategranimator.io
 0.0.0.0 immediateneon.com
@@ -9207,6 +9198,7 @@
 0.0.0.0 improbuehne.de
 0.0.0.0 impruneta.de
 0.0.0.0 impulsa.shop
+0.0.0.0 imtisaltradersltd.com
 0.0.0.0 imvu-credits-hack.com
 0.0.0.0 imvu.haxdo.com
 0.0.0.0 imvubuzz.com
@@ -9345,7 +9337,6 @@
 0.0.0.0 investmaza.com
 0.0.0.0 investmentswiss.com
 0.0.0.0 invexxia.com
-0.0.0.0 iogevrdh.shop
 0.0.0.0 ioneebeauty.com
 0.0.0.0 ios-6-1-4-jailbreak.com
 0.0.0.0 ios-androidapp.com
@@ -9482,10 +9473,8 @@
 0.0.0.0 iwildcasinoonline.com
 0.0.0.0 iwucpiao.shop
 0.0.0.0 ix-consulting.de
-0.0.0.0 ixtypmvt.shop
 0.0.0.0 ixware.co
 0.0.0.0 ixxen.com
-0.0.0.0 iyybxltv.shop
 0.0.0.0 izidiscount.com
 0.0.0.0 iziwallet.io
 0.0.0.0 j890482.com
@@ -9598,7 +9587,6 @@
 0.0.0.0 jjmorganonline.com
 0.0.0.0 jk-treuhand.de
 0.0.0.0 jlshayne.info
-0.0.0.0 jlwouvom.shop
 0.0.0.0 jlyse.net
 0.0.0.0 jmautopecas.com
 0.0.0.0 jmbe-finances.com
@@ -9653,7 +9641,6 @@
 0.0.0.0 jotabonline.com
 0.0.0.0 jounlock.com
 0.0.0.0 jovrel.com
-0.0.0.0 jowbkxst.shop
 0.0.0.0 joya--schuhe.com
 0.0.0.0 joya-media.com
 0.0.0.0 joyaromania.com
@@ -9703,7 +9690,6 @@
 0.0.0.0 jutbhcv.shop
 0.0.0.0 juwelierkunst.de
 0.0.0.0 juzjtvud.shop
-0.0.0.0 jwqruhqm.shop
 0.0.0.0 jywym.com
 0.0.0.0 jyxzuas.shop
 0.0.0.0 k-apotheke.de
@@ -9918,7 +9904,6 @@
 0.0.0.0 kazoomba.com
 0.0.0.0 kbetake.com
 0.0.0.0 kbs-management.cc
-0.0.0.0 kdawkyxl.shop
 0.0.0.0 kedros-zeklant.de
 0.0.0.0 kedssuomi.com
 0.0.0.0 keen--shoes.com
@@ -9970,7 +9955,6 @@
 0.0.0.0 keygenwarez.com
 0.0.0.0 keyom.de
 0.0.0.0 keysetcrack.fr
-0.0.0.0 keyycxdx.shop
 0.0.0.0 kfz-ersatzteile-schuster.de
 0.0.0.0 kfznachweis.de
 0.0.0.0 kfzonlineabmelden.de
@@ -9989,7 +9973,6 @@
 0.0.0.0 kickplays.com
 0.0.0.0 kicksdunk.com
 0.0.0.0 kickswelt.at
-0.0.0.0 kickswelt.de
 0.0.0.0 kidebro.com
 0.0.0.0 kidgames.life
 0.0.0.0 kids-craft.de
@@ -10027,7 +10010,6 @@
 0.0.0.0 kirchner-rechtsanwaelte.de
 0.0.0.0 kireb.ru
 0.0.0.0 kirona.ru
-0.0.0.0 kisforstundholz.de
 0.0.0.0 kissanana.com
 0.0.0.0 kissen-sales.com
 0.0.0.0 kita-much.de
@@ -10042,7 +10024,6 @@
 0.0.0.0 kiwifunk.com
 0.0.0.0 kizaro.de
 0.0.0.0 kjbeautysalon.com
-0.0.0.0 kjgvabsd.shop
 0.0.0.0 kjtbestov.click
 0.0.0.0 kkz-insolvenz.de
 0.0.0.0 kkz-insolvenzrecht.de
@@ -10086,7 +10067,6 @@
 0.0.0.0 km-baumarkt.de
 0.0.0.0 kmgr-shop.com
 0.0.0.0 kmotorrad.de
-0.0.0.0 kmxopeym.shop
 0.0.0.0 kna-99.buzz
 0.0.0.0 knast-papier.com
 0.0.0.0 kndpigjc.shop
@@ -10106,7 +10086,6 @@
 0.0.0.0 kochhand.com
 0.0.0.0 kochkunsq.de
 0.0.0.0 kochutensilienprofi.com
-0.0.0.0 kodpqwix.shop
 0.0.0.0 koel--schuhe.com
 0.0.0.0 koenig-handel.de
 0.0.0.0 koenigssee-uhrmanufaktur.de
@@ -10156,7 +10135,6 @@
 0.0.0.0 kowela.com
 0.0.0.0 kpnukknv.shop
 0.0.0.0 kpoweronline.com
-0.0.0.0 kqoxwubg.shop
 0.0.0.0 krackers.eu
 0.0.0.0 kraftfahrrad.de
 0.0.0.0 kraftindustrie-shop.de
@@ -10198,7 +10176,6 @@
 0.0.0.0 ksw-stream.pl
 0.0.0.0 ksw22live.pl
 0.0.0.0 ksw26-transmisja.pl
-0.0.0.0 ktjerice.shop
 0.0.0.0 ktl-consulting.de
 0.0.0.0 ktnipipt.shop
 0.0.0.0 ktontools.com
@@ -10354,7 +10331,6 @@
 0.0.0.0 layer-shop.com
 0.0.0.0 lazy-gamers.com
 0.0.0.0 lazylink.us
-0.0.0.0 lbgscxva.shop
 0.0.0.0 lbsbikes.com
 0.0.0.0 lbslepe.de
 0.0.0.0 lbwcjqau.shop
@@ -10515,10 +10491,10 @@
 0.0.0.0 leomans.com
 0.0.0.0 leopold-mode.com
 0.0.0.0 leoswc.com
-0.0.0.0 lepbxvxu.shop
 0.0.0.0 lepirateportail.net
 0.0.0.0 leqaa-store.com
 0.0.0.0 lernenalltagsaiten.com
+0.0.0.0 lernkompass24.de
 0.0.0.0 lernspielzeugneu.de
 0.0.0.0 lersaby.ru
 0.0.0.0 lesboisdubreuil.com
@@ -10548,7 +10524,6 @@
 0.0.0.0 lfunny.com
 0.0.0.0 lg-gartengestaltung-gmbh.de
 0.0.0.0 lgc-wine.com
-0.0.0.0 lghxpgwk.shop
 0.0.0.0 lgqpoaif.shop
 0.0.0.0 lh-broker.com
 0.0.0.0 lh-crypto.com
@@ -10672,7 +10647,6 @@
 0.0.0.0 ljekarna-osijek.com
 0.0.0.0 ljekarnacroatia.com
 0.0.0.0 ljekarnahrvatska.com
-0.0.0.0 ljpoesrd.shop
 0.0.0.0 lkntransport.com
 0.0.0.0 lkw-reifenpanne.com
 0.0.0.0 ll-sheins.com
@@ -10830,13 +10804,11 @@
 0.0.0.0 lozukiwojudo.media
 0.0.0.0 lp-online-store.org
 0.0.0.0 lpthsvlc.shop
-0.0.0.0 lqltkqxq.shop
 0.0.0.0 lse-client.com
 0.0.0.0 lsvhandel.com
 0.0.0.0 ltc-airdrop.org
 0.0.0.0 ltcdrop.com
 0.0.0.0 ltjonline.com
-0.0.0.0 ltlbfmwk.shop
 0.0.0.0 luba771.myshopify.com
 0.0.0.0 lucamarkt.com
 0.0.0.0 lucky-cases.org
@@ -10901,7 +10873,6 @@
 0.0.0.0 luxusleuchten.com
 0.0.0.0 luxydiamonds.com
 0.0.0.0 lvm-capital.com
-0.0.0.0 lxjzosjs.shop
 0.0.0.0 lxxwpcvd.shop
 0.0.0.0 lydevmkt.shop
 0.0.0.0 lydiarenoir.com
@@ -11047,6 +11018,7 @@
 0.0.0.0 marievonmallwitzverlag.de
 0.0.0.0 marinepartde.com
 0.0.0.0 marinepartdepots.com
+0.0.0.0 marinerproworks.com
 0.0.0.0 marinesafetygear.com
 0.0.0.0 marioholzofenpizza.de
 0.0.0.0 mariuanashop.de
@@ -11365,7 +11337,6 @@
 0.0.0.0 mexicotabs.com
 0.0.0.0 meyer-handel.de
 0.0.0.0 meyerpoolwelt.com
-0.0.0.0 mezoivbh.shop
 0.0.0.0 mf-versandhandel-gmbh.myshopify.com
 0.0.0.0 mfdbqzwn.shop
 0.0.0.0 mfmarketgmbh.de
@@ -11547,6 +11518,7 @@
 0.0.0.0 mistskins.com
 0.0.0.0 mitarbeiiterangebote.de
 0.0.0.0 mitchellandness-de.com
+0.0.0.0 mitsubishiautopartsshop.com
 0.0.0.0 mivrex.com
 0.0.0.0 mixedhacks.com
 0.0.0.0 mixenruhren.de
@@ -11557,7 +11529,6 @@
 0.0.0.0 mizuno-hungary.com
 0.0.0.0 mizunode.com
 0.0.0.0 mizunonorway.com
-0.0.0.0 mjdr.shop
 0.0.0.0 mkc-invest.com
 0.0.0.0 mkdfx.fr
 0.0.0.0 mkentertainment.nl
@@ -11770,6 +11741,7 @@
 0.0.0.0 mortgames.com
 0.0.0.0 mosaicdevelopmentonline.com
 0.0.0.0 mosaik-invest.com
+0.0.0.0 mosalesvs.best
 0.0.0.0 mosano.de
 0.0.0.0 mosbax.com
 0.0.0.0 moschinosale.de
@@ -11872,7 +11844,6 @@
 0.0.0.0 moxonline.de
 0.0.0.0 mp3tomidiconverter.net
 0.0.0.0 mp3zer.com
-0.0.0.0 mpdcujpq.shop
 0.0.0.0 mpgames.org
 0.0.0.0 mpgarten-shop.de
 0.0.0.0 mpgartenshop.com
@@ -11881,7 +11852,6 @@
 0.0.0.0 mrhaushalt.de
 0.0.0.0 mrlh.org
 0.0.0.0 mrlmshop.com
-0.0.0.0 mrluqjgw.shop
 0.0.0.0 mrsoda.myshopify.com
 0.0.0.0 mrtmarkets.com
 0.0.0.0 mrxcapitaltrading.com
@@ -11889,7 +11859,6 @@
 0.0.0.0 msc-beratung.de
 0.0.0.0 mscodes.info
 0.0.0.0 msf.global
-0.0.0.0 msfranceexport.com
 0.0.0.0 msgoldcodes.epickeys.com
 0.0.0.0 msihacks.com
 0.0.0.0 mslivegirl.com
@@ -11908,7 +11877,6 @@
 0.0.0.0 mto-service.com
 0.0.0.0 mtpgame.com
 0.0.0.0 mtpint.mobi
-0.0.0.0 mtuysxnj.shop
 0.0.0.0 mubam.ru
 0.0.0.0 mucapps.com
 0.0.0.0 muckbootdanmark.com
@@ -12139,7 +12107,6 @@
 0.0.0.0 naxeb.ru
 0.0.0.0 naxinv.com
 0.0.0.0 nayaka.biz
-0.0.0.0 nayvtsup.shop
 0.0.0.0 nazvsat.ru
 0.0.0.0 nba-center.org
 0.0.0.0 nba2k13.sharezips.info
@@ -12154,7 +12121,6 @@
 0.0.0.0 nba2k15vcgenerator.com
 0.0.0.0 nbalivemobilehack.net
 0.0.0.0 nbanba.lt
-0.0.0.0 nbodurba.shop
 0.0.0.0 nchen.de
 0.0.0.0 ndb-shop.com
 0.0.0.0 neatherlandnewstoday.com
@@ -12282,7 +12248,6 @@
 0.0.0.0 news-report24.com
 0.0.0.0 news-today.pw
 0.0.0.0 newsexylingerie.com
-0.0.0.0 newsfinas.de
 0.0.0.0 newsgeek.pl
 0.0.0.0 newshared.com
 0.0.0.0 newshopmarket.com
@@ -12319,7 +12284,6 @@
 0.0.0.0 nhl14ultimateteampass.sharezips.info
 0.0.0.0 nholz.com
 0.0.0.0 nicecheat.eu
-0.0.0.0 nicechmk.shop
 0.0.0.0 nicedoc.co
 0.0.0.0 nicetossyhn.click
 0.0.0.0 nicikuscheltiere.com
@@ -12365,7 +12329,6 @@
 0.0.0.0 noirpirater.com
 0.0.0.0 noitdcelol.com
 0.0.0.0 noitdicelol.com
-0.0.0.0 nojokmou.shop
 0.0.0.0 nojose.ru
 0.0.0.0 nolanmoto.com
 0.0.0.0 nonamefiles-2sd.site
@@ -12404,7 +12367,6 @@
 0.0.0.0 notenwelt24.com
 0.0.0.0 notification-box.com
 0.0.0.0 notnen.ru
-0.0.0.0 nourevalise.com
 0.0.0.0 nouwd.com
 0.0.0.0 nova-finance.net
 0.0.0.0 novafin.org
@@ -12452,7 +12414,6 @@
 0.0.0.0 nrer.shop
 0.0.0.0 nrg-company-energie.de
 0.0.0.0 nrgbinary.co
-0.0.0.0 nruubulz.shop
 0.0.0.0 nsk-gmbh.myshopify.com
 0.0.0.0 nslgives.com
 0.0.0.0 nspsl.sk
@@ -12478,6 +12439,7 @@
 0.0.0.0 numercoins.com
 0.0.0.0 nur-hier.net
 0.0.0.0 nurioso.com
+0.0.0.0 nurulamal.com
 0.0.0.0 nusalemqjxy.click
 0.0.0.0 nutakuhackgold.com
 0.0.0.0 nutom.ru
@@ -12488,10 +12450,8 @@
 0.0.0.0 nvfile.com
 0.0.0.0 nvnukwlz.shop
 0.0.0.0 nwstore1game.com
-0.0.0.0 nyxodeit.shop
 0.0.0.0 nze.com
 0.0.0.0 nzhkqbnr.shop
-0.0.0.0 nzrxflgo.shop
 0.0.0.0 nzwir.shop
 0.0.0.0 o239315.com
 0.0.0.0 oakbloomhouse.com
@@ -12742,7 +12702,6 @@
 0.0.0.0 onnutritionatshop.com
 0.0.0.0 onomovie.xyz
 0.0.0.0 onopenbooks.com
-0.0.0.0 onqzlnto.shop
 0.0.0.0 onrunning-at.myshoplaza.com
 0.0.0.0 onrunning-eu.myshoplaza.com
 0.0.0.0 onrunning-shop.myshoplaza.com
@@ -12760,7 +12719,6 @@
 0.0.0.0 oonowa.myshopify.com
 0.0.0.0 oops-clubsauna.com
 0.0.0.0 oopscaughoncam.info
-0.0.0.0 oosvvigg.shop
 0.0.0.0 opbgcslb.shop
 0.0.0.0 open-skins.space
 0.0.0.0 openbetakeys.com
@@ -12866,7 +12824,6 @@
 0.0.0.0 osuraring.com
 0.0.0.0 ot-living.de
 0.0.0.0 otfknife.at
-0.0.0.0 otgosarv.shop
 0.0.0.0 otkph.com
 0.0.0.0 otomotif-online.com
 0.0.0.0 otto-kauf.de
@@ -12933,7 +12890,6 @@
 0.0.0.0 oxfordmarkets.com
 0.0.0.0 oxfordnewstoday.com
 0.0.0.0 oxianholz-shop.de
-0.0.0.0 oxqmbywi.shop
 0.0.0.0 oxtrades.com
 0.0.0.0 oxxieslife.com
 0.0.0.0 oyamakagu.com
@@ -13059,7 +13015,6 @@
 0.0.0.0 pdfonlineworld.com
 0.0.0.0 pdfsniper.com
 0.0.0.0 pdkosmetik.de
-0.0.0.0 pdvbzdax.shop
 0.0.0.0 peakdesigns.de
 0.0.0.0 peakexperiences.ritll.com
 0.0.0.0 peawholesaler.com
@@ -13300,7 +13255,6 @@
 0.0.0.0 pixifog.ru
 0.0.0.0 pixoveexs.com
 0.0.0.0 pizza-blitz-bestellen.de
-0.0.0.0 pjjaluez.shop
 0.0.0.0 pk.toys
 0.0.0.0 pkgo.com.ve
 0.0.0.0 pkgo.fullpcgames.xyz
@@ -13515,7 +13469,6 @@
 0.0.0.0 ppdninjas.com
 0.0.0.0 ppdviralscripts.us
 0.0.0.0 ppxtgawd.shop
-0.0.0.0 pqxapnyu.shop
 0.0.0.0 praezisionswerkzeugbau.de
 0.0.0.0 prahalekarna.com
 0.0.0.0 pranaholistico-antigua.com
@@ -13627,6 +13580,7 @@
 0.0.0.0 probtc.org
 0.0.0.0 probuerobedarf.com
 0.0.0.0 probutton-tech.de
+0.0.0.0 proconfort-sas.com
 0.0.0.0 procuradoresnavas.com
 0.0.0.0 procyclingmanager2013.sharezips.info
 0.0.0.0 procyclist.de
@@ -13830,8 +13784,6 @@
 0.0.0.0 puzzleanddragonscheat.elitegamershub.com
 0.0.0.0 pvenergie24.de
 0.0.0.0 pvfhkxuj.shop
-0.0.0.0 pvgryjrn.shop
-0.0.0.0 pvvshboo.shop
 0.0.0.0 pvz2.amazinglyhot.com
 0.0.0.0 pw-express.com
 0.0.0.0 pwrdon.com
@@ -14032,7 +13984,6 @@
 0.0.0.0 razysshop.com
 0.0.0.0 rbcglobal-asset.com
 0.0.0.0 rbipb.com
-0.0.0.0 rblovrwp.shop
 0.0.0.0 rbpelleteck.com
 0.0.0.0 rbsbourse.com
 0.0.0.0 rbssales.com
@@ -14043,7 +13994,6 @@
 0.0.0.0 rd.meediabuy.com
 0.0.0.0 rd.moonetizer.com
 0.0.0.0 rdoering.de
-0.0.0.0 rdrihfdu.shop
 0.0.0.0 readyrobux.com
 0.0.0.0 real4bets.com
 0.0.0.0 realcelebrityphonenumber.com
@@ -14235,7 +14185,6 @@
 0.0.0.0 rezeptfrei-bestellung.de
 0.0.0.0 rf-kg.de
 0.0.0.0 rfshoping.com
-0.0.0.0 rgisgppe.shop
 0.0.0.0 rh3e2v9ia.com
 0.0.0.0 rheineule.de
 0.0.0.0 rheinwing.de
@@ -14319,12 +14268,9 @@
 0.0.0.0 rivorna.de
 0.0.0.0 rixie-kauf.com
 0.0.0.0 rizfilm.com
-0.0.0.0 rjtfdtxz.shop
-0.0.0.0 rkhuafkt.shop
 0.0.0.0 rkw-gmbh.de
 0.0.0.0 rl-swap.com
 0.0.0.0 rngonline.org
-0.0.0.0 rnypdogp.shop
 0.0.0.0 roadtrip-camping.com
 0.0.0.0 roaringcash.com
 0.0.0.0 robarfacebook.com
@@ -14459,9 +14405,7 @@
 0.0.0.0 rpgmerchstore.com
 0.0.0.0 rpgratuit.com
 0.0.0.0 rprewards.com
-0.0.0.0 rqhikgce.shop
 0.0.0.0 rqhtyztv.shop
-0.0.0.0 rrdceymw.shop
 0.0.0.0 rs-remorque.com
 0.0.0.0 rsholzgmbh.de
 0.0.0.0 rtieej.buzz
@@ -14497,7 +14441,6 @@
 0.0.0.0 ruxavild.at
 0.0.0.0 ruyat.ru
 0.0.0.0 rvcajapan.net
-0.0.0.0 rwxksejs.shop
 0.0.0.0 rx-discount.com
 0.0.0.0 rx-pharmacies.com
 0.0.0.0 rx-qualityshop.com
@@ -14506,9 +14449,7 @@
 0.0.0.0 rxapothekefursie.com
 0.0.0.0 rxbulkorder.com
 0.0.0.0 rxhealthprescriptions.com
-0.0.0.0 rxwpeyvt.shop
 0.0.0.0 ryadslieblingsshop.de
-0.0.0.0 rybhxkjn.shop
 0.0.0.0 ryderwearjapan.com
 0.0.0.0 ryderwearjapann.com
 0.0.0.0 ryphyelc.shop
@@ -14535,6 +14476,7 @@
 0.0.0.0 safenordicsolutions.com
 0.0.0.0 safetytrade.net
 0.0.0.0 safewayus.com
+0.0.0.0 sagewerkdumler.com
 0.0.0.0 sahibimnden.com
 0.0.0.0 sainthoudeauxbeauty.com
 0.0.0.0 saintsrow4.sharezips.info
@@ -14584,7 +14526,6 @@
 0.0.0.0 salomonoutletgermany.de
 0.0.0.0 salomonoutletireland.com
 0.0.0.0 salomonoutletstoresusa.com
-0.0.0.0 salomonportugal.com
 0.0.0.0 salomonshoesbulgaria.com
 0.0.0.0 salomonsuomi.com
 0.0.0.0 salussaunasonline.shop
@@ -14621,7 +14562,6 @@
 0.0.0.0 saqix.ru
 0.0.0.0 sarahravengb.com
 0.0.0.0 sardonagroup.com
-0.0.0.0 sarlcresmar.com
 0.0.0.0 saroni-handel.de
 0.0.0.0 saskiabader.de
 0.0.0.0 sasstone.com
@@ -14738,7 +14678,6 @@
 0.0.0.0 schwesterherz-maedchenflohmarkt.de
 0.0.0.0 schwimmbadwelt.com
 0.0.0.0 schwimmschuh.com
-0.0.0.0 scidetrezenvy.com
 0.0.0.0 scieriesaugues.de
 0.0.0.0 scifimovies4u.com
 0.0.0.0 scl-hacks.com
@@ -14803,6 +14742,7 @@
 0.0.0.0 seforimdealsho.shop
 0.0.0.0 sega-rom.com
 0.0.0.0 segleruhren.de
+0.0.0.0 segurofx.com
 0.0.0.0 seidenblumen-ross.com
 0.0.0.0 seifenbrause.de
 0.0.0.0 seifertundstil.de
@@ -14815,7 +14755,6 @@
 0.0.0.0 selbsthilfegruppekonstant.de
 0.0.0.0 select-football.com
 0.0.0.0 selectedmedsonline.com
-0.0.0.0 selfridges.com
 0.0.0.0 sellano.de
 0.0.0.0 selorentiva.com
 0.0.0.0 selvorinai.net
@@ -14881,7 +14820,6 @@
 0.0.0.0 sex-interactive.com
 0.0.0.0 sex-man.info
 0.0.0.0 sfraldruko.at
-0.0.0.0 sfzvoutw.shop
 0.0.0.0 sgdownload.com
 0.0.0.0 sgtruffe.com
 0.0.0.0 shaarks.com
@@ -15328,7 +15266,6 @@
 0.0.0.0 smartesteckdosen.de
 0.0.0.0 smarthauswerk.com
 0.0.0.0 smartheizer.de
-0.0.0.0 smarthomerabatt.de
 0.0.0.0 smartinvestorvision.com
 0.0.0.0 smartinvestsas.com
 0.0.0.0 smartkaufhaus.de
@@ -15438,6 +15375,7 @@
 0.0.0.0 soigbu.ru
 0.0.0.0 sojakerzen.com
 0.0.0.0 sokiz.ru
+0.0.0.0 solacebeauty.shop
 0.0.0.0 solagoshop.de
 0.0.0.0 solamira.de
 0.0.0.0 solancie.com
@@ -15692,7 +15630,6 @@
 0.0.0.0 spyxe.com
 0.0.0.0 squarexchange.com
 0.0.0.0 squeezetoys.de
-0.0.0.0 srcrqycw.shop
 0.0.0.0 srmsaleskpi.com
 0.0.0.0 srprisk.com
 0.0.0.0 srv5.movie1get.com
@@ -15718,6 +15655,7 @@
 0.0.0.0 staecomuinty.com
 0.0.0.0 staemcommunitry.com
 0.0.0.0 stahlmotorrad.com
+0.0.0.0 stahlprofi24.com
 0.0.0.0 stairgames.com
 0.0.0.0 stake-online24.online
 0.0.0.0 stammeskleidung.de
@@ -16027,6 +15965,7 @@
 0.0.0.0 stuhleshop.com
 0.0.0.0 stuhlgaeng.de
 0.0.0.0 stunningmakeupstore.com
+0.0.0.0 stussy-berlin.de
 0.0.0.0 stussy-italia.com
 0.0.0.0 stussyaustrias.com
 0.0.0.0 stussydeutschland.de
@@ -16145,7 +16084,6 @@
 0.0.0.0 svitla-vip.co
 0.0.0.0 svojaljekarna.hr
 0.0.0.0 swagpflege.de
-0.0.0.0 swankmensfashiona.shop
 0.0.0.0 swapmaxair.com
 0.0.0.0 swapnesia.com
 0.0.0.0 swapnesia.net
@@ -16840,6 +16778,7 @@
 0.0.0.0 trade4real.net
 0.0.0.0 trade4real.org
 0.0.0.0 trade4real.pro
+0.0.0.0 tradealles.com
 0.0.0.0 tradeavapro.com
 0.0.0.0 tradebot.cc
 0.0.0.0 tradebot.online
@@ -17041,7 +16980,6 @@
 0.0.0.0 ts3plug-in.com
 0.0.0.0 ts3plugins.com
 0.0.0.0 ts3plugins.org
-0.0.0.0 tsqjfxsj.shop
 0.0.0.0 tssoundplugin.com
 0.0.0.0 tthehackk.tech
 0.0.0.0 ttk-solar.de
@@ -17101,9 +17039,7 @@
 0.0.0.0 twthack.com
 0.0.0.0 twthack.net
 0.0.0.0 twyfmyup.shop
-0.0.0.0 txpngfur.shop
 0.0.0.0 txqfwkvy.shop
-0.0.0.0 txrbqxmd.shop
 0.0.0.0 txtplug.com
 0.0.0.0 txtspy.org
 0.0.0.0 typeline.de
@@ -17132,7 +17068,6 @@
 0.0.0.0 uggat.at
 0.0.0.0 uggfans.myshoplaza.com
 0.0.0.0 uggs.co.at
-0.0.0.0 ugijfelj.shop
 0.0.0.0 uhackgames.com
 0.0.0.0 uhrenausholz.de
 0.0.0.0 uhrenboxshop.de
@@ -17174,7 +17109,6 @@
 0.0.0.0 ultrasn0wtool.com
 0.0.0.0 umbro-deutschland.de
 0.0.0.0 umdm.org
-0.0.0.0 umtwybzr.shop
 0.0.0.0 umymall.com
 0.0.0.0 umzug-moedling.at
 0.0.0.0 un-accident-video.jibonerareknamtaka.com
@@ -17294,7 +17228,6 @@
 0.0.0.0 urbanixa.shop
 0.0.0.0 urbanmap.org
 0.0.0.0 urbanvibesretreat.com
-0.0.0.0 urcqksew.shop
 0.0.0.0 urhenwchmuckrosel.de
 0.0.0.0 url-apple-email.com
 0.0.0.0 urlck.me
@@ -17332,13 +17265,9 @@
 0.0.0.0 uttpforum.st
 0.0.0.0 utubechannelsforsale.com
 0.0.0.0 uuberbonus.com
-0.0.0.0 uuvcvqpz.shop
 0.0.0.0 uvives.de
-0.0.0.0 uvixwlfr.shop
 0.0.0.0 uwb-beratung.com
 0.0.0.0 uwselectie.be
-0.0.0.0 uxkexdop.shop
-0.0.0.0 uzchiniy.shop
 0.0.0.0 uziskins.com
 0.0.0.0 uzohacks.com
 0.0.0.0 uzulidwf.shop
@@ -17436,6 +17365,7 @@
 0.0.0.0 vendorhub.store
 0.0.0.0 venorital.com
 0.0.0.0 ventalaurashop.com
+0.0.0.0 venticlub.de
 0.0.0.0 ventilatoroase.myshopify.com
 0.0.0.0 ventures-consulting.de
 0.0.0.0 ventus.energy
@@ -17490,7 +17420,6 @@
 0.0.0.0 vexplay.com
 0.0.0.0 vgdownloads.net
 0.0.0.0 vgfree.com
-0.0.0.0 vhthqnfu.shop
 0.0.0.0 via-bestdeal24.com
 0.0.0.0 viagra-cialis-kamagra.online
 0.0.0.0 viagra-cialis-kamagra.sk
@@ -17778,6 +17707,7 @@
 0.0.0.0 watch-breaking-bad.com
 0.0.0.0 watch-now.us
 0.0.0.0 watch-the-fullvideo.pw
+0.0.0.0 watch-zorlu.de
 0.0.0.0 watch.allharrypottermovies.com
 0.0.0.0 watch.excellentmovies.net
 0.0.0.0 watch.exmovie.xyz
@@ -18160,6 +18090,7 @@
 0.0.0.0 wonderful-hacks.com
 0.0.0.0 wonderhacks.com
 0.0.0.0 wood-line24.de
+0.0.0.0 woodbell.de
 0.0.0.0 wooddender.com
 0.0.0.0 woodelivo.com
 0.0.0.0 woodeu.de
@@ -18257,10 +18188,8 @@
 0.0.0.0 wwesupercardhack.xyz
 0.0.0.0 wwmode.de
 0.0.0.0 www-secure-runescape.co
-0.0.0.0 www.forextrada.com
 0.0.0.0 wwwhamsterkiste.de
 0.0.0.0 wwwtestsportsclubs.com
-0.0.0.0 wxclsymg.shop
 0.0.0.0 wxlvrchv.shop
 0.0.0.0 wxyrxthxswyxrcx.com
 0.0.0.0 wynnvest.com
@@ -18335,6 +18264,7 @@
 0.0.0.0 xenopharma-xp.com
 0.0.0.0 xeodis.com
 0.0.0.0 xerofootwearuk.com
+0.0.0.0 xeroshoesaustralia.com
 0.0.0.0 xeroshoesnz.com
 0.0.0.0 xevago.com
 0.0.0.0 xfr-financial.com
@@ -18425,7 +18355,6 @@
 0.0.0.0 xtrades.pro
 0.0.0.0 xupe.at
 0.0.0.0 xuwud.ru
-0.0.0.0 xxqoehms.shop
 0.0.0.0 xycmdlau.shop
 0.0.0.0 xzhkgryy.shop
 0.0.0.0 y0utube.com.mx
@@ -18465,9 +18394,7 @@
 0.0.0.0 yituf.com
 0.0.0.0 yiyang-solar.com
 0.0.0.0 yjcwmxhh.shop
-0.0.0.0 ykuutlgc.shop
 0.0.0.0 ylkfofnv.shop
-0.0.0.0 ylpgacpp.shop
 0.0.0.0 yocsjlor.shop
 0.0.0.0 yoga-go.io
 0.0.0.0 yogode.ru
@@ -18550,17 +18477,12 @@
 0.0.0.0 youtubedownloaderfree.net
 0.0.0.0 youzuu.de
 0.0.0.0 ypeaiyad.shop
-0.0.0.0 ypjpigxh.shop
 0.0.0.0 ypohkgvp.shop
-0.0.0.0 yqjyjchc.shop
-0.0.0.0 ysaneczt.shop
-0.0.0.0 ysmjrblb.shop
 0.0.0.0 ysolara.at
 0.0.0.0 ytcycling.com
 0.0.0.0 yuaonew.com
 0.0.0.0 yumgo.net
 0.0.0.0 yumgs.holdenouterwear.shop
-0.0.0.0 yvqanlvm.shop
 0.0.0.0 yyoutube.com
 0.0.0.0 z7v4fn-e1.myshopify.com
 0.0.0.0 z8gaming.net
@@ -18631,7 +18553,6 @@
 0.0.0.0 zety.de
 0.0.0.0 zeveau.com
 0.0.0.0 zfile.us
-0.0.0.0 zgkmciaf.shop
 0.0.0.0 zhubni.eu
 0.0.0.0 zierfischebayer.de
 0.0.0.0 zigaretten-bestellen.net
@@ -18655,12 +18576,8 @@
 0.0.0.0 zisuh.ru
 0.0.0.0 zivog.ru
 0.0.0.0 ziyqrwl.shop
-0.0.0.0 zkafbwop.shop
-0.0.0.0 zlhpwhfz.shop
 0.0.0.0 zlippyshare.com
 0.0.0.0 zlongs.com
-0.0.0.0 zlqipymu.shop
-0.0.0.0 zlrfoczw.shop
 0.0.0.0 zlywnqbs.shop
 0.0.0.0 zmr-handel.de
 0.0.0.0 zmskins.com
@@ -18687,14 +18604,13 @@
 0.0.0.0 zotinoq.ru
 0.0.0.0 zoukoutlet.com
 0.0.0.0 zova.at
-0.0.0.0 zpqbgsbo.shop
 0.0.0.0 zrfxc.com
 0.0.0.0 zrhspwerkstatt.de
-0.0.0.0 zrpxcisi.shop
 0.0.0.0 zskins.online
 0.0.0.0 ztwyhepb.shop
 0.0.0.0 zubehorfahrrad.com
 0.0.0.0 zubehorfahrrad.de
+0.0.0.0 zubehorizon.de
 0.0.0.0 zubehorobjektive.de
 0.0.0.0 zuchterheim.com
 0.0.0.0 zufiles.com
@@ -18713,8 +18629,6 @@
 0.0.0.0 zurbrueggende.com
 0.0.0.0 zurev.ru
 0.0.0.0 zusammenmitthule.de
-0.0.0.0 zvlwcygi.shop
-0.0.0.0 zvtfoxyn.shop
 0.0.0.0 zweirad-handel.com
 0.0.0.0 zwergspitzpomeranian.com
 0.0.0.0 zycrian.com
@@ -18726,4 +18640,3 @@
 0.0.0.0 zyoepnol.shop
 0.0.0.0 zyronpaneele.com
 0.0.0.0 zzpnuwtg.shop
-0.0.0.0 zzsvqgva.shop
