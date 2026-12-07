@@ -861,6 +861,7 @@
 0.0.0.0 arkalogistic.top
 0.0.0.0 arkamgym.com
 0.0.0.0 arketrabatt.de
+0.0.0.0 arlequinfinance.com
 0.0.0.0 arlequininvest.io
 0.0.0.0 armhack.com
 0.0.0.0 armodafinil.cz
@@ -1354,7 +1355,6 @@
 0.0.0.0 beautytuoch.com
 0.0.0.0 beautyunnie.com
 0.0.0.0 bebeautiful.club
-0.0.0.0 bechic.club
 0.0.0.0 becker-boutique.com
 0.0.0.0 becksondergaardstore.shop
 0.0.0.0 beddingsetsshop.com
@@ -1888,7 +1888,6 @@
 0.0.0.0 bluttestzuhause.com
 0.0.0.0 bmgebaeudereinigung.de
 0.0.0.0 bmn-online.de
-0.0.0.0 bms-promaschinen.com
 0.0.0.0 bmw-330d.com
 0.0.0.0 bmwadvent.com
 0.0.0.0 bmwmt2026online.com
@@ -3642,6 +3641,7 @@
 0.0.0.0 cswin4bet.com
 0.0.0.0 cswinshigh.com
 0.0.0.0 csxpot.com
+0.0.0.0 ct-broker.com
 0.0.0.0 ctbike.pl
 0.0.0.0 cterfilk.monster
 0.0.0.0 ctleamconmunlty.com
@@ -4462,7 +4462,6 @@
 0.0.0.0 dreamsleepz.de
 0.0.0.0 dreamwardrobe.online
 0.0.0.0 drechselbanke.com
-0.0.0.0 drechselwebshop.com
 0.0.0.0 drehmoment-shop.com
 0.0.0.0 dreihundertpunkt.de
 0.0.0.0 drelkawon.ru
@@ -4889,6 +4888,7 @@
 0.0.0.0 elwomis.de
 0.0.0.0 elysiumbikes.com
 0.0.0.0 email-hack.com
+0.0.0.0 email.bechic.club
 0.0.0.0 emailboutique.de
 0.0.0.0 emberwakeonline.com
 0.0.0.0 embrellar.de
@@ -5158,6 +5158,7 @@
 0.0.0.0 euroshopping.store
 0.0.0.0 eurotech-diamant.de
 0.0.0.0 eurotrucksimulator2keygen.com
+0.0.0.0 eurowerte.de
 0.0.0.0 euvendorshub.online
 0.0.0.0 euvitafarm.com
 0.0.0.0 ev-farm.com
@@ -5225,6 +5226,7 @@
 0.0.0.0 exclusivenewhacks.com
 0.0.0.0 exclusiveskis.com
 0.0.0.0 exclusividadesvip.es
+0.0.0.0 exfinances.com
 0.0.0.0 exforgames.net
 0.0.0.0 exgrafix.com
 0.0.0.0 exigul.ru
@@ -5416,7 +5418,6 @@
 0.0.0.0 fahrtechnikteile.com
 0.0.0.0 fahrzeugcamp.com
 0.0.0.0 fahrzeugkomfort.de
-0.0.0.0 fahrzeugteile-shop.com
 0.0.0.0 fainki.com
 0.0.0.0 fair-praesente.de
 0.0.0.0 fairhack.com
@@ -6069,7 +6070,6 @@
 0.0.0.0 formeri.shop
 0.0.0.0 fornaxgames.com
 0.0.0.0 fornialegnaaccessori.com
-0.0.0.0 foronhausgeraete.de
 0.0.0.0 forsaleinthebahamas.com
 0.0.0.0 forsedrop.com
 0.0.0.0 forstbetriebstarkholz.de
@@ -7070,6 +7070,7 @@
 0.0.0.0 gartenfuhrer.de
 0.0.0.0 gartenfurdu.de
 0.0.0.0 gartengenussde.com
+0.0.0.0 gartengeraete-shop.de
 0.0.0.0 gartengluecklich.de
 0.0.0.0 gartenguenter.de
 0.0.0.0 gartenhandel-poltermann.de
@@ -8534,7 +8535,6 @@
 0.0.0.0 heizhandel.de
 0.0.0.0 heizholz-express.com
 0.0.0.0 heizholzbrikett.de
-0.0.0.0 heizholzkonig.de
 0.0.0.0 heizio.de
 0.0.0.0 heiziva.de
 0.0.0.0 heizix.de
@@ -8844,6 +8844,7 @@
 0.0.0.0 homeoffice--jobs.de
 0.0.0.0 homeofficekarriere.de
 0.0.0.0 homeofficeradar.de
+0.0.0.0 homersport.de
 0.0.0.0 homestorex.com
 0.0.0.0 homesupplybest.com
 0.0.0.0 homesupplymarket.com
@@ -10066,6 +10067,7 @@
 0.0.0.0 klowis.ru
 0.0.0.0 km-baumarkt.de
 0.0.0.0 kmgr-shop.com
+0.0.0.0 kmgr.store
 0.0.0.0 kmotorrad.de
 0.0.0.0 kna-99.buzz
 0.0.0.0 knast-papier.com
@@ -10849,7 +10851,6 @@
 0.0.0.0 lushbombfree.com
 0.0.0.0 lushbombsgiveaway.com
 0.0.0.0 lusto.de
-0.0.0.0 lutona.de
 0.0.0.0 lutus-containers-gmbh.de
 0.0.0.0 luuhitjc.shop
 0.0.0.0 luvemo.de
@@ -10872,6 +10873,7 @@
 0.0.0.0 luxushangematten.com
 0.0.0.0 luxusleuchten.com
 0.0.0.0 luxydiamonds.com
+0.0.0.0 luzuna.com
 0.0.0.0 lvm-capital.com
 0.0.0.0 lxxwpcvd.shop
 0.0.0.0 lydevmkt.shop
@@ -11017,7 +11019,6 @@
 0.0.0.0 marien-apotheke-elstra.de
 0.0.0.0 marievonmallwitzverlag.de
 0.0.0.0 marinepartde.com
-0.0.0.0 marinepartdepots.com
 0.0.0.0 marinerproworks.com
 0.0.0.0 marinesafetygear.com
 0.0.0.0 marioholzofenpizza.de
@@ -11125,6 +11126,7 @@
 0.0.0.0 mb-1k.org
 0.0.0.0 mbh-container.de
 0.0.0.0 mbike-jena.de
+0.0.0.0 mc-brennholz.com
 0.0.0.0 mcafinances.com
 0.0.0.0 mcalts.store
 0.0.0.0 mcbrennholzgifhorn.com
@@ -11518,7 +11520,6 @@
 0.0.0.0 mistskins.com
 0.0.0.0 mitarbeiiterangebote.de
 0.0.0.0 mitchellandness-de.com
-0.0.0.0 mitsubishiautopartsshop.com
 0.0.0.0 mivrex.com
 0.0.0.0 mixedhacks.com
 0.0.0.0 mixenruhren.de
@@ -11779,6 +11780,7 @@
 0.0.0.0 mountainbike-hotel-harz.de
 0.0.0.0 mountainbikerabatt.com
 0.0.0.0 mountainebikeprices.com
+0.0.0.0 moveislar.com
 0.0.0.0 movementkoeln.de
 0.0.0.0 movepix.com
 0.0.0.0 movichart.com
@@ -12055,7 +12057,6 @@
 0.0.0.0 mytrustfile.com
 0.0.0.0 mytuckshop.com
 0.0.0.0 mywellsfaronline.com
-0.0.0.0 mywonderfy.com
 0.0.0.0 myzenistitch.com
 0.0.0.0 mz-vodacom.info
 0.0.0.0 n4t.co
@@ -12933,6 +12934,7 @@
 0.0.0.0 pandora-at.at
 0.0.0.0 pandora-deutschland.de
 0.0.0.0 pandora-outlet.de
+0.0.0.0 pandorade.de
 0.0.0.0 pandoras-outlet.com
 0.0.0.0 panelaeki.de
 0.0.0.0 pankratiusgarten.de
@@ -13543,7 +13545,6 @@
 0.0.0.0 primada.de
 0.0.0.0 primalekarna.com
 0.0.0.0 primaryhacks.com
-0.0.0.0 primavo24.de
 0.0.0.0 prime-analytics.de
 0.0.0.0 prime-deutschland.com
 0.0.0.0 prime-smog.com
@@ -13896,7 +13897,6 @@
 0.0.0.0 radselect.de
 0.0.0.0 radsport-viernheim.de
 0.0.0.0 radteiledeal.com
-0.0.0.0 radtrikotoutlet.de
 0.0.0.0 radtrikottourdefrance.de
 0.0.0.0 radverkauf.com
 0.0.0.0 radzeit.com
@@ -14694,6 +14694,7 @@
 0.0.0.0 screencapture.site
 0.0.0.0 screenclub.ru
 0.0.0.0 screenercloud.com
+0.0.0.0 screenfreedays.com
 0.0.0.0 screenimage.online
 0.0.0.0 screenjpeg.com
 0.0.0.0 screenpicture.tech
@@ -14756,6 +14757,7 @@
 0.0.0.0 select-football.com
 0.0.0.0 selectedmedsonline.com
 0.0.0.0 sellano.de
+0.0.0.0 sellhqvs.best
 0.0.0.0 selorentiva.com
 0.0.0.0 selvorinai.net
 0.0.0.0 selwynmelis.com
@@ -15669,7 +15671,6 @@
 0.0.0.0 standesamturkunde.de
 0.0.0.0 standpellet.de
 0.0.0.0 standprofi.com
-0.0.0.0 stanley1913.com
 0.0.0.0 stanleycup.com.de
 0.0.0.0 stanleycupthailand.com
 0.0.0.0 stanleydeutschlandshop.de
@@ -16352,7 +16353,6 @@
 0.0.0.0 tfudkouf.shop
 0.0.0.0 tga-degenfeld.at
 0.0.0.0 tgrdgljt.shop
-0.0.0.0 th0manns0und.shop
 0.0.0.0 thaibizdaily.com
 0.0.0.0 thailaendischekuecheberlin.de
 0.0.0.0 thailives.com
