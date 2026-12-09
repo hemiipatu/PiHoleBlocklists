@@ -1,5 +1,5 @@
 # Category: fraudulent
-# Total Unique Entries: 18,246
+# Total Unique Entries: 18,248
 0.0.0.0 001www.com
 0.0.0.0 01crypto.com
 0.0.0.0 0daygameparadise.com
@@ -584,6 +584,7 @@
 0.0.0.0 amouravienna.com
 0.0.0.0 amp-finance.com
 0.0.0.0 amprisiaenergies.com
+0.0.0.0 amsanda.com
 0.0.0.0 amsglobalhub.com
 0.0.0.0 amsterdam-nl.com
 0.0.0.0 amsterdamout.store
@@ -1844,7 +1845,6 @@
 0.0.0.0 bluttestzuhause.com
 0.0.0.0 bmgebaeudereinigung.de
 0.0.0.0 bmn-online.de
-0.0.0.0 bms-promaschinen.com
 0.0.0.0 bmw-330d.com
 0.0.0.0 bmwadvent.com
 0.0.0.0 bmwmt2026online.com
@@ -1864,7 +1864,6 @@
 0.0.0.0 boatworkssupply.com
 0.0.0.0 bobjobe.ru
 0.0.0.0 bobostore.de
-0.0.0.0 bocancilowa.com
 0.0.0.0 bocapital.com
 0.0.0.0 bocui.ru
 0.0.0.0 bodenverlegung-wien.at
@@ -3768,6 +3767,7 @@
 0.0.0.0 de-fahrradshop.com
 0.0.0.0 de-flex-job.pro
 0.0.0.0 de-lumelia.com
+0.0.0.0 de-sachwerk.com
 0.0.0.0 de-tonies.com
 0.0.0.0 de-toy.com
 0.0.0.0 de-vivobarefoots.com
@@ -3909,6 +3909,7 @@
 0.0.0.0 denmark.filminstan.pw
 0.0.0.0 denuppad.com
 0.0.0.0 denuvostore.com
+0.0.0.0 depot-official-store.com
 0.0.0.0 depot-sale.top
 0.0.0.0 depotfichiers.us
 0.0.0.0 depoz.company
@@ -3975,7 +3976,6 @@
 0.0.0.0 deutschesholzwerk.de
 0.0.0.0 deutschezeltwelt.com
 0.0.0.0 deutschfollowup.cc
-0.0.0.0 deutschjobs.xyz
 0.0.0.0 deutschland-heizoelpreis.de
 0.0.0.0 deutschland.com
 0.0.0.0 deutschlandticket.website
@@ -4418,6 +4418,7 @@
 0.0.0.0 dropsxskin.space
 0.0.0.0 dropx.fun
 0.0.0.0 drosselberg-apotheke.de
+0.0.0.0 druckerbedar.com
 0.0.0.0 druckerpratonen.de
 0.0.0.0 druckerzubbehoer.de
 0.0.0.0 drudgetube.com
@@ -4435,6 +4436,7 @@
 0.0.0.0 duckflix.de
 0.0.0.0 duckoid.com
 0.0.0.0 dudemobile.net
+0.0.0.0 duftmond.com
 0.0.0.0 duftspraysale.com
 0.0.0.0 dugshop.de
 0.0.0.0 duhm-motorgerate.de
@@ -5951,7 +5953,6 @@
 0.0.0.0 formeri.shop
 0.0.0.0 fornaxgames.com
 0.0.0.0 fornialegnaaccessori.com
-0.0.0.0 foronhausgeraete.de
 0.0.0.0 forsaleinthebahamas.com
 0.0.0.0 forsedrop.com
 0.0.0.0 forstbetriebstarkholz.de
@@ -7108,7 +7109,6 @@
 0.0.0.0 german-pet-shop.com
 0.0.0.0 german-soundbox.com
 0.0.0.0 german.filminstan.pw
-0.0.0.0 german.zeelool.com
 0.0.0.0 germandepartmentstore.com
 0.0.0.0 germangusto.com
 0.0.0.0 germaniatool.com
@@ -7649,6 +7649,7 @@
 0.0.0.0 group-investment.com
 0.0.0.0 group-rwe.de
 0.0.0.0 groupebinary.com
+0.0.0.0 groupetivoli.com
 0.0.0.0 groutlance.com
 0.0.0.0 grow-dutch.com
 0.0.0.0 growano.com
@@ -8226,6 +8227,7 @@
 0.0.0.0 harderex.com
 0.0.0.0 hardfork-bitcoinabc.info
 0.0.0.0 hardmovie.info
+0.0.0.0 hardwaretoolzone.de
 0.0.0.0 hardwarewelt.com
 0.0.0.0 hardwarewerkzeugshop.com
 0.0.0.0 harithasolar.com
@@ -8412,6 +8414,7 @@
 0.0.0.0 heizoel-tankstelle.de
 0.0.0.0 heizoel24-preise.com
 0.0.0.0 heizoel24.shop
+0.0.0.0 heizoel24h.de
 0.0.0.0 heizoelbp.de
 0.0.0.0 heizoeldeal.de
 0.0.0.0 heizoelhanse.com
@@ -8655,10 +8658,12 @@
 0.0.0.0 holzliefernexpress.de
 0.0.0.0 holzmoebelkaufen.de
 0.0.0.0 holznotenpulte.de
+0.0.0.0 holzofensauna.com
 0.0.0.0 holzpelletshop.com
 0.0.0.0 holzpro24.com
 0.0.0.0 holzqualitat.de
 0.0.0.0 holzregional.de
+0.0.0.0 holzspielzeugbillig.com
 0.0.0.0 holzundheizungkontor.de
 0.0.0.0 holzundkunststueble.de
 0.0.0.0 holzundpellets.com
@@ -9569,7 +9574,6 @@
 0.0.0.0 kalkhofffahrrader.de
 0.0.0.0 kallisteremeurl.com
 0.0.0.0 kama-kral.cz
-0.0.0.0 kamagra-4you.online
 0.0.0.0 kamagra-akce.eu
 0.0.0.0 kamagra-cz.cz
 0.0.0.0 kamagra-eshop-cesko.cz
@@ -10584,7 +10588,6 @@
 0.0.0.0 lowa-de.com
 0.0.0.0 lowa-schuhe.net
 0.0.0.0 lowaapavi.com
-0.0.0.0 lowabootsaustralia.net
 0.0.0.0 lowabootsmexico.com
 0.0.0.0 lowaschuhefabrikverkauf.de
 0.0.0.0 lowawandelschoenen.com
@@ -10682,7 +10685,6 @@
 0.0.0.0 machine-err0r-dial-startup-sdd.website
 0.0.0.0 machineland.de
 0.0.0.0 machinerypartsmarket.com
-0.0.0.0 macro1wo-rks.digital
 0.0.0.0 macsecurityalarm.info
 0.0.0.0 mad.excellentmovies.net
 0.0.0.0 madden15cheats.net
@@ -10691,7 +10693,6 @@
 0.0.0.0 maddennfl13.sharezips.info
 0.0.0.0 maddennfl25.sharezips.info
 0.0.0.0 madegslly.com
-0.0.0.0 madegsly.com
 0.0.0.0 madeleine-issing.com
 0.0.0.0 madelor.com
 0.0.0.0 madgamings.de
@@ -11114,6 +11115,7 @@
 0.0.0.0 mew.company
 0.0.0.0 mexicotabs.com
 0.0.0.0 meyer-handel.de
+0.0.0.0 meyerenergie.com
 0.0.0.0 meyerpoolwelt.com
 0.0.0.0 mf-versandhandel-gmbh.myshopify.com
 0.0.0.0 mfdbqzwn.shop
@@ -12569,6 +12571,7 @@
 0.0.0.0 osuraring.com
 0.0.0.0 ot-living.de
 0.0.0.0 otfknife.at
+0.0.0.0 otiumvr.com
 0.0.0.0 otkph.com
 0.0.0.0 otomotif-online.com
 0.0.0.0 otto-kauf.de
@@ -12637,6 +12640,7 @@
 0.0.0.0 oyemas.com
 0.0.0.0 oylerhof.de
 0.0.0.0 oyo-store.com
+0.0.0.0 ozempic-koupit247.com
 0.0.0.0 ozempicbezreceptu.com
 0.0.0.0 ozogame.com
 0.0.0.0 p0kec0ins.com
@@ -13594,6 +13598,7 @@
 0.0.0.0 rabattswix.de
 0.0.0.0 rabattwerkzeuge.com
 0.0.0.0 rabattzelte.com
+0.0.0.0 rabbce.com
 0.0.0.0 rabbeatsvapes.com
 0.0.0.0 rabbit-fitness.de
 0.0.0.0 rabbitfiles.com
@@ -13618,7 +13623,7 @@
 0.0.0.0 radselect.de
 0.0.0.0 radsport-viernheim.de
 0.0.0.0 radteiledeal.com
-0.0.0.0 radtrikotoutlet.de
+0.0.0.0 radteilewahl.com
 0.0.0.0 radtrikottourdefrance.de
 0.0.0.0 radverkauf.com
 0.0.0.0 radzeit.com
@@ -14377,7 +14382,6 @@
 0.0.0.0 schutzhand.com
 0.0.0.0 schwabenholz-brenholzhandeldienstleistungen.de
 0.0.0.0 schwanhaus.de
-0.0.0.0 schwarzmarktwaffenhandler.de
 0.0.0.0 schwedler-apotheken.de
 0.0.0.0 schweibenprofi.com
 0.0.0.0 schwesterherz-maedchenflohmarkt.de
@@ -14942,7 +14946,6 @@
 0.0.0.0 sloto-gamesonline.com
 0.0.0.0 slotomania.newzgames.com
 0.0.0.0 slotoroaktionscode.de
-0.0.0.0 slotshoppercasino.de
 0.0.0.0 slovenska-lekaren.com
 0.0.0.0 slovenskolekaren.com
 0.0.0.0 slovenskolekaren.sk
@@ -15000,6 +15003,7 @@
 0.0.0.0 snapcheat.net
 0.0.0.0 snapexploit.com
 0.0.0.0 snaphack.net
+0.0.0.0 snazzyfabric.online
 0.0.0.0 sneak-r.de
 0.0.0.0 sneakerfee.com
 0.0.0.0 sneakers-metzingen.de
@@ -15253,7 +15257,6 @@
 0.0.0.0 spielzeugeneu.de
 0.0.0.0 spigendeutschlandshop.com
 0.0.0.0 spinanga-no-online.com
-0.0.0.0 spinbara-online.de
 0.0.0.0 spinline-casino-online.de
 0.0.0.0 spinxmoney.com
 0.0.0.0 spitzhunde.de
@@ -15799,7 +15802,6 @@
 0.0.0.0 symantecsecuremails.com
 0.0.0.0 synizesis.com
 0.0.0.0 synthalora-ai.fr
-0.0.0.0 synthplatformtrust.click
 0.0.0.0 syselforst.cz
 0.0.0.0 system-capital.org
 0.0.0.0 system.ssl-verified.site

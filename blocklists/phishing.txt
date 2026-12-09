@@ -1,5 +1,5 @@
 # Category: phishing
-# Total Unique Entries: 387,138
+# Total Unique Entries: 387,139
 0.0.0.0 0-105.com
 0.0.0.0 0-9-8-7-6-5-4-3-2-1-0.live
 0.0.0.0 0-amazon.weebly.com
@@ -382912,6 +382912,7 @@
 0.0.0.0 viturksars.click
 0.0.0.0 vivacious-melon-sled.glitch.me
 0.0.0.0 vivantis-ro.sbs
+0.0.0.0 vivantis-shoopro.sbs
 0.0.0.0 vivantis.1day-sk.shop
 0.0.0.0 vivantis.cosibellapl-co.com
 0.0.0.0 vivantis.cosmetica-sale.com
