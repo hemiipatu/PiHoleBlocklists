@@ -1,5 +1,5 @@
 # Category: phishing
-# Total Unique Entries: 387,139
+# Total Unique Entries: 387,141
 0.0.0.0 0-105.com
 0.0.0.0 0-9-8-7-6-5-4-3-2-1-0.live
 0.0.0.0 0-amazon.weebly.com
@@ -372679,6 +372679,8 @@
 0.0.0.0 sportisimo.flyingtiger-dk.shop
 0.0.0.0 sportisimo.hoferrat.sbs
 0.0.0.0 sportisimo.iiifinestore-rocccc.sbs
+0.0.0.0 sportisimo.jyssk.sbs
+0.0.0.0 sportisimo.jyssk.shop
 0.0.0.0 sportisimo.manorswiss.sbs
 0.0.0.0 sportisimo.mrwonderful-esvasfafs.sbs
 0.0.0.0 sportisimo.outlcsale.com
