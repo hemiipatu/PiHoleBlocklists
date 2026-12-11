@@ -1,5 +1,5 @@
 # Category: phishing
-# Total Unique Entries: 387,141
+# Total Unique Entries: 387,143
 0.0.0.0 0-105.com
 0.0.0.0 0-9-8-7-6-5-4-3-2-1-0.live
 0.0.0.0 0-amazon.weebly.com
@@ -372673,6 +372673,7 @@
 0.0.0.0 sportfiskeprylar-sale.shop
 0.0.0.0 sportfiskeprylar.finestore-ro.com
 0.0.0.0 sportfiskeprylar.shop
+0.0.0.0 sportisimo-store.shop
 0.0.0.0 sportisimo.annacorinet.sbs
 0.0.0.0 sportisimo.click
 0.0.0.0 sportisimo.ddeichmann-de.com
@@ -372697,6 +372698,7 @@
 0.0.0.0 sportisimos-cz.shop
 0.0.0.0 sportisimoshop.com
 0.0.0.0 sportisimoskonline.shop
+0.0.0.0 sportisimostore.shop
 0.0.0.0 sportisimotop-cz.shop
 0.0.0.0 sportmovementcentre.com
 0.0.0.0 sportoutletsonlinesk.com
