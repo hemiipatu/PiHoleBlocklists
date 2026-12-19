@@ -1,5 +1,5 @@
 # Category: fraudulent
-# Total Unique Entries: 17,766
+# Total Unique Entries: 17,770
 0.0.0.0 001www.com
 0.0.0.0 01crypto.com
 0.0.0.0 0daygameparadise.com
@@ -803,7 +803,6 @@
 0.0.0.0 aradia.com.br
 0.0.0.0 arbeit-zuhause.com
 0.0.0.0 arbeitjetzt.com
-0.0.0.0 arbeitsanzuge24.com
 0.0.0.0 arbeitskleidung-shop.net
 0.0.0.0 arbitics.com
 0.0.0.0 arbitrage-solar.de
@@ -1258,7 +1257,6 @@
 0.0.0.0 bcns-shop.com
 0.0.0.0 bcom-solar.de
 0.0.0.0 bd222-online.com
-0.0.0.0 bdgetsju.shop
 0.0.0.0 bdlcic.com
 0.0.0.0 bdmako.ru
 0.0.0.0 bdxkepem.shop
@@ -1372,6 +1370,7 @@
 0.0.0.0 best-good-winery.com
 0.0.0.0 best-hacks.net
 0.0.0.0 best-lightingfixtures.com
+0.0.0.0 best-onlinedeal.club
 0.0.0.0 best-pdf.com
 0.0.0.0 best-pharmacy.to
 0.0.0.0 best-sauna.org
@@ -1805,6 +1804,7 @@
 0.0.0.0 bocui.ru
 0.0.0.0 bodenverlegung-wien.at
 0.0.0.0 bododu.ru
+0.0.0.0 boekerrabatt.com
 0.0.0.0 boerenwebshop.com
 0.0.0.0 bog-apotheke.com
 0.0.0.0 boggbags.de
@@ -2029,7 +2029,6 @@
 0.0.0.0 bse-capital.com
 0.0.0.0 bsgate.eu
 0.0.0.0 bskmarkt.de
-0.0.0.0 bsonlineshophk.com
 0.0.0.0 btc-giving.com
 0.0.0.0 btcgen.info
 0.0.0.0 btcswing.com
@@ -6463,7 +6462,6 @@
 0.0.0.0 gaiabeautyproducts.com
 0.0.0.0 gain-deals.de
 0.0.0.0 gainexo.com
-0.0.0.0 gainful-markets.com
 0.0.0.0 gaingeneratorpro.de
 0.0.0.0 gakimi.ru
 0.0.0.0 galabau-brennholz.com
@@ -8285,7 +8283,6 @@
 0.0.0.0 hengtaistore.com
 0.0.0.0 hensel-markt.com
 0.0.0.0 hepimovie.net
-0.0.0.0 hepldhvp82znjgv.shop
 0.0.0.0 heritagerailbikes.com
 0.0.0.0 herlange.com
 0.0.0.0 hermes-project.net
@@ -8992,6 +8989,7 @@
 0.0.0.0 iptv-kaufen-germany.shop
 0.0.0.0 iptvanbieter.at
 0.0.0.0 iptvkaufen24.shop
+0.0.0.0 ipuroangebote.com
 0.0.0.0 iq-measure.com
 0.0.0.0 iqcheckup.com
 0.0.0.0 ique-robot.de
@@ -9174,7 +9172,6 @@
 0.0.0.0 jfajhkpq.shop
 0.0.0.0 jfhvip.com
 0.0.0.0 jhagriconseil.com
-0.0.0.0 jiajo.com
 0.0.0.0 jibonerareknamtaka.com
 0.0.0.0 jimboo.de
 0.0.0.0 jinbeideutschland.shop
@@ -9387,6 +9384,7 @@
 0.0.0.0 kamagraprodej.com
 0.0.0.0 kamagrashop.online
 0.0.0.0 kamagrashop.sk
+0.0.0.0 kamagrastore.cz
 0.0.0.0 kamagratablets.com
 0.0.0.0 kamagratrade.cc
 0.0.0.0 kamagratrade.com
@@ -9479,6 +9477,7 @@
 0.0.0.0 keepass.com.au
 0.0.0.0 keepassdb.com
 0.0.0.0 keepasssync.com
+0.0.0.0 keepassxc.cn
 0.0.0.0 keepskins.com
 0.0.0.0 kegiw.ru
 0.0.0.0 keguh.ru
@@ -9528,6 +9527,7 @@
 0.0.0.0 kfz-ersatzteile-schuster.de
 0.0.0.0 kfzonlineabmelden.de
 0.0.0.0 kfzteileverkaufen.com
+0.0.0.0 kg-finances.com
 0.0.0.0 kgfghij.com
 0.0.0.0 khandokerrestaurantonline.com
 0.0.0.0 khujo.shop
@@ -9601,6 +9601,7 @@
 0.0.0.0 klaurboutik.shop
 0.0.0.0 klaus-meat-grill.ch
 0.0.0.0 klaustrade.com
+0.0.0.0 kleidungangebote.com
 0.0.0.0 kleidungfrilufts.com
 0.0.0.0 klein-shop.de
 0.0.0.0 kleinanzeiqen-verkauf.de
@@ -10756,7 +10757,6 @@
 0.0.0.0 meingartenwelt.com
 0.0.0.0 meinindustriebedarf24.com
 0.0.0.0 meinkofferde.com
-0.0.0.0 meinperfekterlebenslauf.de
 0.0.0.0 meinradladen.com
 0.0.0.0 meinrechneronline.de
 0.0.0.0 meintechnik.de
@@ -11713,6 +11713,7 @@
 0.0.0.0 newwhatsapp.net
 0.0.0.0 newworldhacks.com
 0.0.0.0 newyorknewsnet.com
+0.0.0.0 nex-um.com
 0.0.0.0 nexaoutlethub24.shop
 0.0.0.0 nexavor.shop
 0.0.0.0 nexo-ki.com
@@ -12192,6 +12193,7 @@
 0.0.0.0 orca-slicerr.com
 0.0.0.0 orca.in.net
 0.0.0.0 orcaslicer.in.net
+0.0.0.0 orcaslicers.co
 0.0.0.0 orchidblazebeauty.com
 0.0.0.0 orchidnailpooler.com
 0.0.0.0 orderandchaoshack.blackhatsky.com
@@ -13160,7 +13162,6 @@
 0.0.0.0 puzzleanddragonscheat.elitegamershub.com
 0.0.0.0 pvenergie24.de
 0.0.0.0 pvz2.amazinglyhot.com
-0.0.0.0 pw-express.com
 0.0.0.0 pwrdon.com
 0.0.0.0 pyro-effects.com
 0.0.0.0 pyro-expression.com
@@ -13203,6 +13204,7 @@
 0.0.0.0 quantx-group.com
 0.0.0.0 quartier97.shop
 0.0.0.0 quatclub.com
+0.0.0.0 quatrepellets.com
 0.0.0.0 quayocchiali.it
 0.0.0.0 quaysideliverpool.com
 0.0.0.0 quaysouthafrica.net
@@ -14122,7 +14124,6 @@
 0.0.0.0 senvix.de
 0.0.0.0 seoviphacks.com
 0.0.0.0 sepgoal.com
-0.0.0.0 sepkicks.com
 0.0.0.0 serenitybookshop.com
 0.0.0.0 serial-keys.info
 0.0.0.0 serial.filminstan.pw
@@ -16158,6 +16159,7 @@
 0.0.0.0 true-pp.com
 0.0.0.0 true-weightlose.com
 0.0.0.0 true25.com
+0.0.0.0 truecrypt71a.com
 0.0.0.0 truefiles.net
 0.0.0.0 truegameguides.com
 0.0.0.0 truehack.net
@@ -17465,6 +17467,7 @@
 0.0.0.0 xn--stemcmmunily-09a608b.com
 0.0.0.0 xn--vejazrich-u9a.com
 0.0.0.0 xnjxhhys.shop
+0.0.0.0 xnvest.com
 0.0.0.0 xo-trier.de
 0.0.0.0 xofem.ru
 0.0.0.0 xofub.ru
@@ -17609,6 +17612,7 @@
 0.0.0.0 youtube.streaming.demovie.xyz
 0.0.0.0 youtube.wandi.onomovie.xyz
 0.0.0.0 youtubedownloaderfree.net
+0.0.0.0 youyeshop.com
 0.0.0.0 youzuu.de
 0.0.0.0 ypeaiyad.shop
 0.0.0.0 ypohkgvp.shop

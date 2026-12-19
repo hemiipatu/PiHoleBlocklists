@@ -1,5 +1,5 @@
 # Category: phishing
-# Total Unique Entries: 387,262
+# Total Unique Entries: 387,261
 0.0.0.0 0-105.com
 0.0.0.0 0-9-8-7-6-5-4-3-2-1-0.live
 0.0.0.0 0-amazon.weebly.com
@@ -28159,7 +28159,6 @@
 0.0.0.0 a.sharp.youdeh.co.za
 0.0.0.0 a.shop-tiktok-mall.com
 0.0.0.0 a.smg-berntung.web.id
-0.0.0.0 a.squareupmessaging.com
 0.0.0.0 a.sspl.com.au
 0.0.0.0 a.storyblok.com
 0.0.0.0 a.strongwill.us
