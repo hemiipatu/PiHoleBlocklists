@@ -1,5 +1,5 @@
 # Category: fraudulent
-# Total Unique Entries: 17,770
+# Total Unique Entries: 17,789
 0.0.0.0 001www.com
 0.0.0.0 01crypto.com
 0.0.0.0 0daygameparadise.com
@@ -1098,7 +1098,10 @@
 0.0.0.0 bachmann-handel.de
 0.0.0.0 bacigalupo-autoteile.de
 0.0.0.0 back-dani.shop
+0.0.0.0 backen-shop.com
 0.0.0.0 backenundsuben.com
+0.0.0.0 backformen-onsale.com
+0.0.0.0 backformen-shop.com
 0.0.0.0 backupfilesserver.com
 0.0.0.0 backupthefile.com
 0.0.0.0 badadownload.com
@@ -1120,6 +1123,7 @@
 0.0.0.0 bahntechnik-garten.de
 0.0.0.0 bahoci.ru
 0.0.0.0 baillin-serge.com
+0.0.0.0 bake-store.com
 0.0.0.0 bakerrabatt.de
 0.0.0.0 bakmid.ru
 0.0.0.0 bakta8.myshopify.com
@@ -1246,6 +1250,7 @@
 0.0.0.0 bbc-africa.com
 0.0.0.0 bbgadget.de
 0.0.0.0 bbmonandroid.com
+0.0.0.0 bbqaccessoriessale.com
 0.0.0.0 bbqingshop.com
 0.0.0.0 bcash-give.net
 0.0.0.0 bccnerty.com
@@ -1509,6 +1514,7 @@
 0.0.0.0 bevob.ru
 0.0.0.0 bewerberzentrale.com
 0.0.0.0 bewerte-den-shop.de
+0.0.0.0 beze.co
 0.0.0.0 beziehungspersoenlichkeit.de
 0.0.0.0 bf3aimbot.filesforgames.com
 0.0.0.0 bf3h.com
@@ -1642,6 +1648,7 @@
 0.0.0.0 bioapoteka.store
 0.0.0.0 bioen-tech.de
 0.0.0.0 bioenergielogistik.de
+0.0.0.0 bioherby.de
 0.0.0.0 bioholzpellets.de
 0.0.0.0 biologischeshop.com
 0.0.0.0 biologischestation.de
@@ -2603,6 +2610,7 @@
 0.0.0.0 ckbeautylife.de
 0.0.0.0 cklacrho.shop
 0.0.0.0 claimiphone7.net
+0.0.0.0 claimshub.xyz
 0.0.0.0 claimunibonus.com
 0.0.0.0 clair-montfils.com
 0.0.0.0 clansastuce.newzgames.com
@@ -3781,6 +3789,7 @@
 0.0.0.0 dekoartikelrabatt.de
 0.0.0.0 dekogoods.de
 0.0.0.0 dekorabatt.com
+0.0.0.0 dekoration-store.com
 0.0.0.0 dekorations-o-grod.de
 0.0.0.0 dekorationsmeister.com
 0.0.0.0 delecato.de
@@ -5381,6 +5390,7 @@
 0.0.0.0 feuerholzliebe.de
 0.0.0.0 feuerundgrill.myshopify.com
 0.0.0.0 fewo-fiedler.de
+0.0.0.0 fewolio.de
 0.0.0.0 ffa-hosting.com
 0.0.0.0 ffcchh.com
 0.0.0.0 ffinasshop.com
@@ -5658,6 +5668,7 @@
 0.0.0.0 firsthack.com
 0.0.0.0 firstleak.com
 0.0.0.0 firstuploader.com
+0.0.0.0 fischenladen.com
 0.0.0.0 fischenmarken.com
 0.0.0.0 fischerfashion.com
 0.0.0.0 fishin.rs
@@ -5755,6 +5766,7 @@
 0.0.0.0 foldertube.com
 0.0.0.0 folderurl.com
 0.0.0.0 folderzip.com
+0.0.0.0 foldingboxesstore.com
 0.0.0.0 follow-insta.com
 0.0.0.0 followhack.com
 0.0.0.0 fomozo.de
@@ -6347,6 +6359,7 @@
 0.0.0.0 friedrich-betz.de
 0.0.0.0 friluftsbillig.com
 0.0.0.0 friluftsshopde.com
+0.0.0.0 friluftsverkauf.com
 0.0.0.0 friluftswear.com
 0.0.0.0 frisch-versand.de
 0.0.0.0 fritz-container-gmbh.de
@@ -6738,6 +6751,7 @@
 0.0.0.0 garten-unser.de
 0.0.0.0 garten-werkzeugshop.com
 0.0.0.0 garten66.ch
+0.0.0.0 gartenaccessoiresshop.com
 0.0.0.0 gartenbarriere.com
 0.0.0.0 gartenbau-service.de
 0.0.0.0 gartenbaurheinruhr.de
@@ -6923,6 +6937,7 @@
 0.0.0.0 german-soundbox.com
 0.0.0.0 german.filminstan.pw
 0.0.0.0 germandepartmentstore.com
+0.0.0.0 germaniatool.com
 0.0.0.0 germanlightartistry.com
 0.0.0.0 germanmanufaktur.de
 0.0.0.0 germanproduktshop.de
@@ -7990,6 +8005,7 @@
 0.0.0.0 handmadeshops.net
 0.0.0.0 handpanora.com
 0.0.0.0 handschellen.deveri.de
+0.0.0.0 handsoapstore.com
 0.0.0.0 handtholzhandelgmbh.de
 0.0.0.0 handwerker-katalog.net
 0.0.0.0 handwerker-wachstum.de
@@ -8790,7 +8806,6 @@
 0.0.0.0 immediategranimator.io
 0.0.0.0 immediateproair.com
 0.0.0.0 immersiveaudiotheaters.com
-0.0.0.0 immobilien-verwaltung-walter.de
 0.0.0.0 immortaltop.de
 0.0.0.0 immotecta.de
 0.0.0.0 imo-energie.com
@@ -9846,6 +9861,7 @@
 0.0.0.0 lasertagarena-oftersheim.de
 0.0.0.0 lasportivaoutdoor.com
 0.0.0.0 lasportivaoutlet.de
+0.0.0.0 lasportivas.at
 0.0.0.0 lasportivaschuhe.at
 0.0.0.0 lasportivaworld.com
 0.0.0.0 lassola.it
@@ -11480,7 +11496,6 @@
 0.0.0.0 mygamesstore.com
 0.0.0.0 mygiffgaff-agent.support
 0.0.0.0 mygreensolaris.ch
-0.0.0.0 myhanna.de
 0.0.0.0 myiphost.com
 0.0.0.0 mykitworkshops.de
 0.0.0.0 mylolriotpoints.com
@@ -12192,6 +12207,7 @@
 0.0.0.0 orbitdealsflowtoday.online
 0.0.0.0 orca-slicerr.com
 0.0.0.0 orca.in.net
+0.0.0.0 orcaslicer.ai
 0.0.0.0 orcaslicer.in.net
 0.0.0.0 orcaslicers.co
 0.0.0.0 orchidblazebeauty.com
@@ -12791,6 +12807,7 @@
 0.0.0.0 pokerstars-online.com
 0.0.0.0 pokestores.com
 0.0.0.0 polenboeller-deutschland.com
+0.0.0.0 polencapital-aml.mzgw.cc
 0.0.0.0 polenegermany.de
 0.0.0.0 poleneoutlet.de
 0.0.0.0 poleneparis.at
@@ -12809,7 +12826,6 @@
 0.0.0.0 poolcleaningfortmyersfl.com
 0.0.0.0 pooldayshop.shop
 0.0.0.0 pooldealsus.com
-0.0.0.0 poolgearclearance.com
 0.0.0.0 poolheaterpump.com
 0.0.0.0 poollivetourhack.net
 0.0.0.0 poollogin.com
@@ -14399,6 +14415,7 @@
 0.0.0.0 sjpool.de
 0.0.0.0 skechersaustria.at
 0.0.0.0 skechersdeutschland.de
+0.0.0.0 skechersschuhe.at
 0.0.0.0 skecherstoresbest.de
 0.0.0.0 skelvurizont.at
 0.0.0.0 skgartenbau.de
@@ -14682,7 +14699,6 @@
 0.0.0.0 sogoinvest.com
 0.0.0.0 sohigmbh.com
 0.0.0.0 sohlenlos.com
-0.0.0.0 soideverteilung.com
 0.0.0.0 soigbu.ru
 0.0.0.0 sojakerzen.com
 0.0.0.0 sokiz.ru
@@ -15245,6 +15261,7 @@
 0.0.0.0 studioomovie.com
 0.0.0.0 studiosflora.de
 0.0.0.0 studivia.de
+0.0.0.0 stuhleangebote.com
 0.0.0.0 stuhleshop.com
 0.0.0.0 stuhlgaeng.de
 0.0.0.0 stussy-berlin.de
@@ -16139,6 +16156,7 @@
 0.0.0.0 triton-online.com
 0.0.0.0 tritoncapitalmarkets.com
 0.0.0.0 tritonmarkets.com
+0.0.0.0 trivio-handel.de
 0.0.0.0 trixcase.com
 0.0.0.0 trkingrp.com
 0.0.0.0 trockenes-brennholz.com
@@ -17064,6 +17082,7 @@
 0.0.0.0 werkzeugebillig.com
 0.0.0.0 werkzeugefurprofis.com
 0.0.0.0 werkzeugeholz.de
+0.0.0.0 werkzeugerasenmaher.de
 0.0.0.0 werkzeugheld24.de
 0.0.0.0 werkzeugkammer.com
 0.0.0.0 werkzeugland.com
