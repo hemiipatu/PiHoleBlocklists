@@ -1,5 +1,5 @@
 # Category: fraudulent
-# Total Unique Entries: 17,789
+# Total Unique Entries: 17,800
 0.0.0.0 001www.com
 0.0.0.0 01crypto.com
 0.0.0.0 0daygameparadise.com
@@ -8,7 +8,6 @@
 0.0.0.0 0hacks.com
 0.0.0.0 0hyzxx-rc.myshopify.com
 0.0.0.0 0pencase.com
-0.0.0.0 1-rx-shop.com
 0.0.0.0 1.pandawamovie.com
 0.0.0.0 100arcade.com
 0.0.0.0 100extensionsforgames.com
@@ -464,7 +463,6 @@
 0.0.0.0 allsaintsportugal.net
 0.0.0.0 allsaintsslovenija.com
 0.0.0.0 allskigear.com
-0.0.0.0 allstickers.org
 0.0.0.0 alltagsbeauty.de
 0.0.0.0 allthecheats.net
 0.0.0.0 alltimeshop.de
@@ -1268,6 +1266,7 @@
 0.0.0.0 be-aetlcnshop.com
 0.0.0.0 beachitem.com
 0.0.0.0 beambright.de
+0.0.0.0 beamg.de
 0.0.0.0 beasthacks.com
 0.0.0.0 beatusbikes.com
 0.0.0.0 beautifyshop.de
@@ -2348,7 +2347,6 @@
 0.0.0.0 cecav.ru
 0.0.0.0 cedarfinance.com
 0.0.0.0 ceduday.ru
-0.0.0.0 cefybzep.shop
 0.0.0.0 celebrantsd.pw
 0.0.0.0 celebritiesphone.com
 0.0.0.0 celebrity-cell.com
@@ -3059,6 +3057,7 @@
 0.0.0.0 craveless.at
 0.0.0.0 crazy-files.com
 0.0.0.0 crazy-jackpots.com
+0.0.0.0 crazygames.shop
 0.0.0.0 crazyrdp.com
 0.0.0.0 crazyshare.net
 0.0.0.0 crazyskins.fun
@@ -4357,6 +4356,7 @@
 0.0.0.0 dwnewstoday.com
 0.0.0.0 dwnld24.com
 0.0.0.0 dwnlds.co
+0.0.0.0 dws-international.com
 0.0.0.0 dwvqqwr.shop
 0.0.0.0 dynamicsauna.com
 0.0.0.0 dynamictrevion.com
@@ -5713,6 +5713,7 @@
 0.0.0.0 flappybirdhacking.com
 0.0.0.0 flashipods4free.com
 0.0.0.0 fleischfresser-holzbau.de
+0.0.0.0 fleurops.com
 0.0.0.0 flexbikes.de
 0.0.0.0 flexdrop.fun
 0.0.0.0 flexdrops.fun
@@ -5851,7 +5852,6 @@
 0.0.0.0 fr.samtradefx.com
 0.0.0.0 fr.xpoken.com
 0.0.0.0 fragonard.co.at
-0.0.0.0 framezegame.com
 0.0.0.0 france-finances.com
 0.0.0.0 france.id100429421-9222533281.e406019.com
 0.0.0.0 france.id108979765-7218227704.w595505.com
@@ -6057,7 +6057,6 @@
 0.0.0.0 freegoogleplaycodes.com
 0.0.0.0 freegta5keys.us
 0.0.0.0 freeguildwars.com
-0.0.0.0 freegurumk.best
 0.0.0.0 freehabbocodes.info
 0.0.0.0 freehack-softwares.com
 0.0.0.0 freehackandbots.com
@@ -6738,6 +6737,7 @@
 0.0.0.0 gardenpoint.info
 0.0.0.0 gardensvergen30.myshopify.com
 0.0.0.0 gardensvergen36.myshopify.com
+0.0.0.0 gardentoolssale.com
 0.0.0.0 gardeprowildkamera.de
 0.0.0.0 garena.cheatsplanet.net
 0.0.0.0 garten-forstgerate.de
@@ -7411,7 +7411,6 @@
 0.0.0.0 greenbill.us
 0.0.0.0 greenbird-shop.com
 0.0.0.0 greencrosspharmacy.online
-0.0.0.0 greendax.com
 0.0.0.0 greeneggstore.de
 0.0.0.0 greenfro.ru
 0.0.0.0 greenhousesshop.com
@@ -8250,7 +8249,6 @@
 0.0.0.0 heizungonlineshop.com
 0.0.0.0 heizungs-solar-webshop.de
 0.0.0.0 heizungselement.com
-0.0.0.0 heizungsinsel.de
 0.0.0.0 heizungsolar.com
 0.0.0.0 heizungstechnik-online.de
 0.0.0.0 heizungstechworld.com
@@ -8873,6 +8871,7 @@
 0.0.0.0 info.free-amazongift-cards.com
 0.0.0.0 infocsgo.com
 0.0.0.0 infodir.net
+0.0.0.0 infoscrypto.com
 0.0.0.0 infox24.de
 0.0.0.0 infragantes.com
 0.0.0.0 infraredsaunaspot.com
@@ -9446,6 +9445,7 @@
 0.0.0.0 karawane-handel24.de
 0.0.0.0 karedeutschland.com
 0.0.0.0 karep.ru
+0.0.0.0 karger-agentur.de
 0.0.0.0 karhuskor.com
 0.0.0.0 karinot.ru
 0.0.0.0 karismalabel.de
@@ -9831,6 +9831,7 @@
 0.0.0.0 lampendream.com
 0.0.0.0 lampeplus.de
 0.0.0.0 lampeverkauf.com
+0.0.0.0 lampslightsshop.com
 0.0.0.0 lan-gensallz.com
 0.0.0.0 lan-gensalz.com
 0.0.0.0 lan-gensalz.de
@@ -10098,6 +10099,7 @@
 0.0.0.0 liebesaison.de
 0.0.0.0 liebesfreud.de
 0.0.0.0 liebly.de
+0.0.0.0 liewoodd.shop
 0.0.0.0 lifeaccessoriessupply.com
 0.0.0.0 lifebeautyme.com
 0.0.0.0 lifegaugebreeze.at
@@ -10197,7 +10199,6 @@
 0.0.0.0 lkwpetru-shop.com
 0.0.0.0 ll-sheins.com
 0.0.0.0 ller.net
-0.0.0.0 lloyd.co.at
 0.0.0.0 lloydschuhesale.de
 0.0.0.0 lmfmotoculture.com
 0.0.0.0 lnked.org
@@ -11460,7 +11461,6 @@
 0.0.0.0 mycoczechia.com
 0.0.0.0 mycoinde.cc
 0.0.0.0 mycosmeticshop.de
-0.0.0.0 mycrypto24.com
 0.0.0.0 mycsgotrade.com
 0.0.0.0 mydealz.live
 0.0.0.0 mydovinia.com
@@ -11983,6 +11983,7 @@
 0.0.0.0 official-guide.net
 0.0.0.0 officialcheats.info
 0.0.0.0 officialdtspharmacy.shop
+0.0.0.0 officialfixdessertchocolatier.com
 0.0.0.0 officialgiveaway.net
 0.0.0.0 officialrenewritualsupplement.shop
 0.0.0.0 offshorecheapmeds.com
@@ -12964,7 +12965,6 @@
 0.0.0.0 primetechmarket.co
 0.0.0.0 primonial-group.com
 0.0.0.0 primuselektro.de
-0.0.0.0 prinsale.com
 0.0.0.0 print-picture.com
 0.0.0.0 printscrreens.info
 0.0.0.0 printtestpageonline.com
@@ -13290,6 +13290,7 @@
 0.0.0.0 radsport-viernheim.de
 0.0.0.0 radteiledeal.com
 0.0.0.0 radteilewahl.com
+0.0.0.0 radtrikotoutlet.de
 0.0.0.0 radtrikottourdefrance.de
 0.0.0.0 radverkauf.com
 0.0.0.0 radzeit.com
@@ -13860,6 +13861,7 @@
 0.0.0.0 sale-live.com
 0.0.0.0 sale-meds.com
 0.0.0.0 sale-onlines.shop
+0.0.0.0 sale-perfume.com
 0.0.0.0 sale-scape.de
 0.0.0.0 saleelectrical.com
 0.0.0.0 saleemrizwan.com
@@ -13880,6 +13882,7 @@
 0.0.0.0 salestore-vip.shop
 0.0.0.0 salestores.shop
 0.0.0.0 salewa-cz-2026.myshoplaza.com
+0.0.0.0 salewawanderschuhe.de
 0.0.0.0 saleworkshopequip.com
 0.0.0.0 salime.ru
 0.0.0.0 salmingchile.com
@@ -14140,6 +14143,7 @@
 0.0.0.0 senvix.de
 0.0.0.0 seoviphacks.com
 0.0.0.0 sepgoal.com
+0.0.0.0 sepkicks.com
 0.0.0.0 serenitybookshop.com
 0.0.0.0 serial-keys.info
 0.0.0.0 serial.filminstan.pw
@@ -14572,6 +14576,7 @@
 0.0.0.0 skynetproducts.net
 0.0.0.0 skysupp.com
 0.0.0.0 skyvault.ltd
+0.0.0.0 sl-handel.de
 0.0.0.0 sl-leasinggesmbh.at
 0.0.0.0 slavianstore.com
 0.0.0.0 sleevefleh.com
@@ -15570,6 +15575,7 @@
 0.0.0.0 telechargersgta5.com
 0.0.0.0 telekom-dresden.de
 0.0.0.0 telesys-market.com
+0.0.0.0 teller-store.com
 0.0.0.0 tellidex.io
 0.0.0.0 temp-dxvrqxhirzbigzysagqp.webadorsite.com
 0.0.0.0 templerun2.newzgames.com
@@ -15719,6 +15725,7 @@
 0.0.0.0 thermentausch-gwhs.at
 0.0.0.0 thermohands.de
 0.0.0.0 thermomix.world
+0.0.0.0 thermoscup-shop.com
 0.0.0.0 thermotrix.de
 0.0.0.0 therushlightstore.com
 0.0.0.0 thesecureoffer.com
@@ -15809,6 +15816,7 @@
 0.0.0.0 tinyfileshost.com
 0.0.0.0 tippsfurkaufhauser.com
 0.0.0.0 tirzepatyd.eu
+0.0.0.0 tischlampenstore.com
 0.0.0.0 tischlerei-brouns.de
 0.0.0.0 tischlerei-eckart.de
 0.0.0.0 tischlereijache-shop.de
@@ -15946,6 +15954,7 @@
 0.0.0.0 topgamecrack.top
 0.0.0.0 topgartenservice.de
 0.0.0.0 topgastronomie.com
+0.0.0.0 topglas.shop
 0.0.0.0 tophackphone.com
 0.0.0.0 tophacks.net
 0.0.0.0 tophacks.org
@@ -16681,6 +16690,7 @@
 0.0.0.0 villawuffgmbh.com
 0.0.0.0 villena.shop
 0.0.0.0 villentoonlinecasino.org
+0.0.0.0 villeroy.shop
 0.0.0.0 vimuw.ru
 0.0.0.0 vincispinonline.com
 0.0.0.0 vindictushack.us
@@ -17051,7 +17061,6 @@
 0.0.0.0 wellensteynshopde.com
 0.0.0.0 wellindal.de
 0.0.0.0 wellmediaonline.com
-0.0.0.0 wellnessreviews.de
 0.0.0.0 wellnesssiteshop.com
 0.0.0.0 wellott.com
 0.0.0.0 welnessed.ru
@@ -17419,6 +17428,7 @@
 0.0.0.0 xboxps3topc.com
 0.0.0.0 xbpointcodes.com
 0.0.0.0 xclusivedigital.com
+0.0.0.0 xcoinbroker.com
 0.0.0.0 xcracked.com
 0.0.0.0 xedore.ru
 0.0.0.0 xenase.ru
@@ -17546,6 +17556,7 @@
 0.0.0.0 yesfreedl.com
 0.0.0.0 yestimes.alexfilgueira.com
 0.0.0.0 yeti-southafrica.co.za
+0.0.0.0 yeti.com.de
 0.0.0.0 yguxodod.shop
 0.0.0.0 yinga-vital.de
 0.0.0.0 yinkuya.ru
