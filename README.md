@@ -225,7 +225,7 @@ To report a vulnerability privately, see the [Security Policy](SECURITY.md).
 - CI validates `sources.json`, runs the unit tests, and lints the Python code (Ruff) and shell scripts (ShellCheck) on pushes and pull requests.
 - CodeQL scans the code and the GitHub Actions workflows on pushes, pull requests, and weekly. Alerts appear in the repository's Security tab; code scanning must be enabled for the repository, and CodeQL default setup disabled when using this advanced workflow.
 - A daily update rebuilds the lists and publishes a versioned release with checksums.
-- A weekly health check confirms the upstream sources are reachable, and opens an issue when one fails.
+- A weekly health check confirms the upstream sources are reachable, and opens an issue when one fails. While that issue is open it checks daily, and closes it once they all answer.
 - False-positive reports are triaged automatically and turned into whitelist pull requests.
 - Dependabot keeps the GitHub Actions up to date.
 
