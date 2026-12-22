@@ -3,6 +3,8 @@ name: Upstream Source Health Check
 on:
   schedule:
     - cron: '0 0 * * 0'
+    # Daily: only checks again while a health issue is open, and closes it once every source answers
+    - cron: '0 6 * * *'
   workflow_dispatch:
 
 permissions:
@@ -15,7 +17,27 @@ jobs:
       issues: write
       contents: read
 
+    env:
+      TITLE: '⚠️ [Source Health]: Unreachable Upstream Blocklists Detected'
+      DAILY: ${{ github.event.schedule == '0 6 * * *' }}
+
     steps:
+      - name: Find the Open Health Issue
+        id: open_issue
+        uses: actions/github-script@v9
+        with:
+          script: |
+            const issues = await github.paginate(github.rest.issues.listForRepo, {
+              owner: context.repo.owner,
+              repo: context.repo.repo,
+              state: 'open',
+              labels: 'broken-source,automated',
+              per_page: 100
+            });
+            const issue = issues.find((item) => !item.pull_request && item.title === process.env.TITLE);
+            core.info(issue ? `#${issue.number} is open.` : 'No health issue is open.');
+            core.setOutput('number', issue ? issue.number : '');
+
       - name: Checkout Repository
         uses: actions/checkout@v7
 
@@ -26,9 +48,10 @@ jobs:
 
       - name: Validate Upstream HTTP Endpoints
         id: health_check
+        if: env.DAILY != 'true' || steps.open_issue.outputs.number != ''
         run: |
           python - <<'PY'
-          import json, urllib.request, os
+          import json, os, time, urllib.error, urllib.request
 
           def table_cell(value):
               return str(value).replace('|', '\\|').replace('`', "'").replace('\r', ' ').replace('\n', ' ').strip()
@@ -41,30 +64,51 @@ jobs:
           with open(SOURCES_FILE, 'r', encoding='utf-8') as f:
               data = json.load(f)
 
-          failed_sources = []
-          total_checked = 0
           headers = {'User-Agent': 'Mozilla/5.0 (BlocklistHealthCheck/1.0)'}
+
+          ATTEMPTS = 3
+          WAIT = 20  # seconds between attempts
+
+          def check(url):
+              """None when the source answers, otherwise (error, whether it was only rate limiting)."""
+              for method in ('HEAD', 'GET'):  # some servers refuse HEAD
+                  try:
+                      req = urllib.request.Request(url, headers=headers, method=method)
+                      with urllib.request.urlopen(req, timeout=12) as response:
+                          if response.status in (200, 301, 302):
+                              return None
+                          result = f'HTTP Status {response.status}', False
+                  except urllib.error.HTTPError as e:
+                      result = str(e), e.code == 429
+                  except Exception as e:
+                      result = str(e), False
+              return result
 
           print('Starting upstream URL HTTP health checks...\n')
 
-          for tier, categories in data.items():
-              for category, urls in categories.items():
-                  for url in urls:
-                      total_checked += 1
-                      try:
-                          req = urllib.request.Request(url, headers=headers, method='HEAD')
-                          with urllib.request.urlopen(req, timeout=12) as response:
-                              if response.status not in (200, 301, 302):
-                                  failed_sources.append((str(tier), str(category), str(url), f'HTTP Status {response.status}'))
-                      except Exception as e:
-                          try:
-                              req = urllib.request.Request(url, headers=headers)
-                              with urllib.request.urlopen(req, timeout=12) as response:
-                                  if response.status not in (200, 301, 302):
-                                      failed_sources.append((str(tier), str(category), str(url), f'HTTP Status {response.status}'))
-                          except Exception as retry_e:
-                              err_msg = str(retry_e).replace('|', '-').replace('\n', ' ')
-                              failed_sources.append((str(tier), str(category), str(url), err_msg))
+          sources = [
+              (str(tier), str(category), str(url))
+              for tier, categories in data.items() for category, urls in categories.items() for url in urls
+          ]
+          total_checked = len(sources)
+
+          # A single bad answer is often gone a moment later, so only sources failing every attempt count
+          problems = {}
+          remaining = sources
+          for attempt in range(ATTEMPTS):
+              if attempt:
+                  time.sleep(WAIT)
+              problems = {source: result for source in remaining if (result := check(source[2]))}
+              remaining = list(problems)
+              if not remaining:
+                  break
+
+          # 429 means the source is up but refusing GitHub's shared runners: no reason to open an issue, nor proof
+          # that an open one is resolved
+          failed_sources = [(*source, err) for source, (err, limited) in problems.items() if not limited]
+          limited_sources = [source[2] for source, (_, limited) in problems.items() if limited]
+          for url in limited_sources:
+              print(f'::warning::{url}: rate limited (HTTP 429), so it could not be checked')
 
           print(f'Done. Checked {total_checked} upstream URLs.')
 
@@ -91,40 +135,50 @@ jobs:
                   env_out.write('FAILED=true\n')
                   env_out.write(f'FAIL_COUNT={len(failed_sources)}\n')
           else:
-              print('All upstream sources are healthy and reachable!')
+              if not limited_sources:
+                  print('All upstream sources are healthy and reachable!')
               with open(os.environ['GITHUB_OUTPUT'], 'a') as env_out:
                   env_out.write('FAILED=false\n')
+                  env_out.write(f'HEALTHY={"false" if limited_sources else "true"}\n')
           PY
 
       - name: Create Issue on Health Check Failure
-        if: steps.health_check.outputs.FAILED == 'true'
+        # The daily run only looks for a recovery; the weekly one reports what still fails
+        if: steps.health_check.outputs.FAILED == 'true' && env.DAILY != 'true'
         uses: actions/github-script@v9
+        env:
+          ISSUE_NUMBER: ${{ steps.open_issue.outputs.number }}
         with:
           script: |
             const fs = require('fs');
             const reportBody = fs.readFileSync('health_report.md', 'utf8');
 
-            const existingIssues = await github.rest.issues.listForRepo({
-              owner: context.repo.owner,
-              repo: context.repo.repo,
-              state: 'open',
-              labels: ['broken-source', 'automated']
-            });
-
-            if (existingIssues.data.length > 0) {
-              const issueNumber = existingIssues.data[0].number;
+            if (process.env.ISSUE_NUMBER) {
               await github.rest.issues.createComment({
                 owner: context.repo.owner,
                 repo: context.repo.repo,
-                issue_number: issueNumber,
+                issue_number: Number(process.env.ISSUE_NUMBER),
                 body: `**Update:** Weekly health check still detecting issues:\n\n` + reportBody
               });
             } else {
               await github.rest.issues.create({
                 owner: context.repo.owner,
                 repo: context.repo.repo,
-                title: '⚠️ [Source Health]: Unreachable Upstream Blocklists Detected',
+                title: process.env.TITLE,
                 body: reportBody,
                 labels: ['broken-source', 'automated']
               });
             }
+
+      - name: Close the Issue Once Everything Answers
+        if: steps.health_check.outputs.HEALTHY == 'true' && steps.open_issue.outputs.number != ''
+        uses: actions/github-script@v9
+        env:
+          ISSUE_NUMBER: ${{ steps.open_issue.outputs.number }}
+        with:
+          script: |
+            const issue = { owner: context.repo.owner, repo: context.repo.repo, issue_number: Number(process.env.ISSUE_NUMBER) };
+            const run = `${context.serverUrl}/${context.repo.owner}/${context.repo.repo}/actions/runs/${context.runId}`;
+            await github.rest.issues.createComment({ ...issue, body: `**Resolved:** every source answers again ([health check](${run})).` });
+            await github.rest.issues.update({ ...issue, state: 'closed', state_reason: 'completed' });
+            core.info(`Closed #${issue.issue_number}.`);
