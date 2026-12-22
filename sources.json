@@ -4,7 +4,7 @@
       "https://raw.githubusercontent.com/hagezi/dns-blocklists/main/adblock/tif.mini.txt"
     ],
     "phishing": [
-      "https://raw.githubusercontent.com/Phishing-Database/Phishing.Database/master/phishing-domains-ACTIVE.txt"
+      "https://phish.co.za/latest/phishing-domains-ACTIVE.txt"
     ],
     "advertisement": [
       "https://adaway.org/hosts.txt"
