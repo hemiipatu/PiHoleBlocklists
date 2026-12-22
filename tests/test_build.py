@@ -64,6 +64,27 @@ class FetchDomainsTests(unittest.TestCase):
                 ):
                     build.fetch_domains_from_urls([url], set())
 
+    def test_category_without_domains_fails(self):
+        gone = urllib.error.HTTPError(
+            "https://example.test/gone", 404, "Not Found", None, None
+        )
+        for reason, phishing in (("gone", gone), ("empty", io.BytesIO(b"# nothing\n"))):
+            with (
+                self.subTest(reason=reason),
+                patch(
+                    "build.urllib.request.urlopen",
+                    side_effect=[io.BytesIO(b"0.0.0.0 bad.example\n"), phishing],
+                ),
+                self.assertRaisesRegex(RuntimeError, "No domains found for: phishing"),
+            ):
+                build.fetch_domains_by_category(
+                    {
+                        "malware": ["https://example.test/malware"],
+                        "phishing": ["https://example.test/phishing"],
+                    },
+                    set(),
+                )
+
     def test_temporary_read_timeout_retries_source(self):
         response = io.BytesIO(b"0.0.0.0 live.example\n")
 

@@ -208,6 +208,12 @@ def fetch_domains_by_category(
     if successful_sources == 0:
         raise RuntimeError("No sources could be fetched.")
 
+    # An empty category means its sources moved or broke. Stop the build, so nothing is
+    # published and the last good lists stay in place.
+    empty = [category for category, urls in categories.items() if urls and not domains_by_category[category]]
+    if empty:
+        raise RuntimeError(f"No domains found for: {', '.join(empty)}. Check their sources in sources.json.")
+
     return domains_by_category
 
 
