@@ -6,7 +6,6 @@ import json
 import os
 import re
 import time
-import urllib.error
 import urllib.request
 from datetime import UTC, datetime
 
@@ -36,11 +35,11 @@ def get_version() -> str:
 
 def sanitize_domain_entry(line: str) -> str | None:
     """
-    Strips inline comments, protocol prefixes, trailing slashes, 
+    Strips inline comments, protocol prefixes, trailing slashes,
     and adblock-style formatting rules to return a clean domain string.
     """
     line = line.strip()
-    
+
     # Skip empty lines or full-line comments
     if not line or line.startswith(('#', '!', '//')):
         return None
@@ -53,13 +52,8 @@ def sanitize_domain_entry(line: str) -> str | None:
     line = re.sub(r'^https?://', '', line)
     line = line.removeprefix('||').removesuffix('^')
 
-    # Remove paths or query parameters if present
-    if '/' in line:
-        line = line.split('/')[0]
-
-    # Remove port numbers
-    if ':' in line:
-        line = line.split(':')[0]
+    # Remove paths, query parameters and port numbers
+    line = line.split('/')[0].split(':')[0]
 
     # Ignore wildcard entries or invalid characters
     if '*' in line or not line:
@@ -68,61 +62,32 @@ def sanitize_domain_entry(line: str) -> str | None:
     return line if DOMAIN_REGEX.match(line) else None
 
 
-def clean_and_deduplicate_whitelist_file(filepath: str):
-    """
-    Reads whitelist.txt, preserves header comments, cleans domains, 
-    deduplicates entries, and rewrites the file sorted alphabetically.
-    """
-    if not os.path.exists(filepath):
-        print(f"[!] Warning: Whitelist file '{filepath}' not found. Creating a new one.")
-        with open(filepath, "w", encoding="utf-8") as f:
-            f.write("# Community Whitelist\n\n")
-            f.writelines(f"{domain}\n" for domain in sorted(DEFAULT_WHITELIST))
-        return
-
-    print(f"[+] Sanitizing and deduplicating whitelist file: {filepath}")
-    
-    valid_domains: set[str] = set()
-    file_header_comments = []
-
-    with open(filepath, "r", encoding="utf-8") as f:
-        for line in f:
-            stripped = line.strip()
-            # Preserve initial header comments at the top of the file
-            if stripped.startswith(('#', '!')) and not valid_domains:
-                file_header_comments.append(stripped)
-                continue
-
-            cleaned_domain = sanitize_domain_entry(line)
-            if cleaned_domain:
-                valid_domains.add(cleaned_domain)
-
-    # Rewrite whitelist.txt with cleaned, sorted domains
-    with open(filepath, "w", encoding="utf-8") as f:
-        if file_header_comments:
-            f.writelines(f"{comment}\n" for comment in file_header_comments)
-            f.write("\n")
-            
-        f.writelines(f"{domain}\n" for domain in sorted(valid_domains))
-
-    print(f"    ✔ Cleaned file written with {len(valid_domains):,} unique domains.")
-
-
 def load_whitelist() -> set[str]:
-    """Sanitizes root whitelist.txt and loads active whitelist domains into memory."""
-    whitelist = set(DEFAULT_WHITELIST)
-    
-    # Sanitize and deduplicate root whitelist file on disk
-    clean_and_deduplicate_whitelist_file(WHITELIST_FILE)
-
-    # Read clean domains into memory
-    if os.path.exists(WHITELIST_FILE):
+    """
+    Tidies whitelist.txt (header comments kept; domains cleaned, sorted and listed once) and
+    returns its domains with the built-in ones.
+    """
+    if not os.path.exists(WHITELIST_FILE):
+        print(f"[!] Warning: Whitelist file '{WHITELIST_FILE}' not found. Creating a new one.")
+        header, domains = ["# Community Whitelist"], set(DEFAULT_WHITELIST)
+    else:
+        print(f"[+] Sanitizing and deduplicating whitelist file: {WHITELIST_FILE}")
+        header, domains = [], set()
         with open(WHITELIST_FILE, "r", encoding="utf-8") as f:
             for line in f:
-                domain = sanitize_domain_entry(line)
-                if domain:
-                    whitelist.add(domain)
+                stripped = line.strip()
+                if stripped.startswith(('#', '!')) and not domains:
+                    header.append(stripped)
+                elif domain := sanitize_domain_entry(line):
+                    domains.add(domain)
 
+    with open(WHITELIST_FILE, "w", encoding="utf-8") as f:
+        if header:
+            f.writelines(f"{comment}\n" for comment in header)
+            f.write("\n")
+        f.writelines(f"{domain}\n" for domain in sorted(domains))
+
+    whitelist = domains | DEFAULT_WHITELIST
     print(f"[+] Total Active Whitelist Count: {len(whitelist):,} domains\n")
     return whitelist
 
@@ -147,12 +112,7 @@ def extract_domains(line: str) -> set[str]:
 
     domains = set()
     for candidate in candidates:
-        if '^$' in candidate:
-            candidate = candidate.split('^$', 1)[0]
-
-        candidate = candidate.removeprefix('||').removesuffix('^')
-
-        candidate = candidate.lower()
+        candidate = candidate.split('^$', 1)[0].removeprefix('||').removesuffix('^').lower()
         if not any(char in candidate for char in '/*:') and DOMAIN_REGEX.fullmatch(candidate):
             domains.add(candidate)
 
@@ -183,24 +143,16 @@ def fetch_domains_by_category(
                     domains_by_category[category].update(source_domains)
                     successful_sources += 1
                     break
-                except urllib.error.HTTPError as e:
-                    if e.code in (404, 410):
+                except (http.client.HTTPException, OSError) as e:
+                    status = getattr(e, "code", None)  # only HTTP errors have one
+                    if status in (404, 410):
                         print(
-                            f"  [!] Skipping unavailable source (HTTP {e.code}): {url}"
+                            f"  [!] Skipping unavailable source (HTTP {status}): {url}"
                         )
                         break
-                    if e.code != 429 and not 500 <= e.code < 600:
+                    can_retry = status is None or status == 429 or 500 <= status < 600
+                    if not can_retry or attempt + 1 == SOURCE_FETCH_ATTEMPTS:
                         raise RuntimeError(f"Failed to fetch source {url}: {e}") from e
-                    if attempt + 1 == SOURCE_FETCH_ATTEMPTS:
-                        raise RuntimeError(
-                            f"Failed to fetch source {url}: {e}"
-                        ) from e
-                    time.sleep(2**attempt)
-                except (http.client.HTTPException, OSError) as e:
-                    if attempt + 1 == SOURCE_FETCH_ATTEMPTS:
-                        raise RuntimeError(
-                            f"Failed to fetch source {url}: {e}"
-                        ) from e
                     time.sleep(2**attempt)
                 except Exception as e:
                     raise RuntimeError(f"Failed to fetch source {url}: {e}") from e
@@ -217,11 +169,6 @@ def fetch_domains_by_category(
     return domains_by_category
 
 
-def fetch_domains_from_urls(urls: list[str], whitelist: set[str]) -> set[str]:
-    """Fetches and combines domains from a list of source URLs."""
-    return set().union(*fetch_domains_by_category({"": urls}, whitelist).values())
-
-
 def add_category_domains(
     all_category_domains: dict[str, set[str]],
     new_domains_by_category: dict[str, set[str]],
@@ -235,20 +182,21 @@ def add_category_domains(
     return tier_domains
 
 
+def read_hosts_file(filepath: str) -> set[str] | None:
+    """The domains of a list written earlier, or None when there is no such file."""
+    if not os.path.exists(filepath):
+        return None
+    with open(filepath, "r", encoding="utf-8") as f:
+        return {line.split()[1] for line in f if line.startswith("0.0.0.0 ")}
+
+
 def write_tier_file(filename: str, domains: set[str], tier_name: str):
     """Outputs standard hosts file format with version header."""
     filepath = os.path.join(OUTPUT_DIR, filename)
 
-    if os.path.exists(filepath):
-        existing_domains = set()
-        with open(filepath, "r", encoding="utf-8") as f:
-            for line in f:
-                parts = line.split()
-                if len(parts) == 2 and parts[0] == "0.0.0.0":
-                    existing_domains.add(parts[1])
-        if existing_domains == domains:
-            print(f"[+] No domain changes for {tier_name} Tier; keeping existing file.\n")
-            return
+    if read_hosts_file(filepath) == domains:
+        print(f"[+] No domain changes for {tier_name} Tier; keeping existing file.\n")
+        return
 
     version = get_version()
     updated_at = datetime.now(UTC).strftime("%Y-%m-%d %H:%M:%S UTC")
@@ -267,16 +215,9 @@ def write_category_file(category: str, domains: set[str]):
     filename = f"{category}.txt"
     filepath = os.path.join(OUTPUT_DIR, filename)
 
-    if os.path.exists(filepath):
-        existing_domains = set()
-        with open(filepath, "r", encoding="utf-8") as f:
-            for line in f:
-                parts = line.split()
-                if len(parts) == 2 and parts[0] == "0.0.0.0":
-                    existing_domains.add(parts[1])
-        if existing_domains == domains:
-            print(f"[+] No domain changes for {category} Category; keeping existing file.")
-            return
+    if read_hosts_file(filepath) == domains:
+        print(f"[+] No domain changes for {category} Category; keeping existing file.")
+        return
 
     with open(filepath, "w", encoding="utf-8") as f:
         f.write(f"# Category: {category}\n")
@@ -289,7 +230,7 @@ def generate_checksums():
     """Generates sha256sums.txt for compiled blocklist assets."""
     checksum_file = os.path.join(OUTPUT_DIR, "sha256sums.txt")
     files_to_hash = ["basic.txt", "balanced.txt", "ultimate.txt"]
-    
+
     with open(checksum_file, "w", encoding="utf-8") as out:
         for fname in files_to_hash:
             fpath = os.path.join(OUTPUT_DIR, fname)
@@ -297,7 +238,7 @@ def generate_checksums():
                 with open(fpath, "rb") as f:
                     digest = hashlib.sha256(f.read()).hexdigest()
                 out.write(f"{digest}  {fname}\n")
-                
+
     print(f"[+] Generated SHA256 checksums -> {checksum_file}\n")
 
 
@@ -342,10 +283,6 @@ def generate_summary(counts: dict[str, int]):
 
 def main():
     os.makedirs(OUTPUT_DIR, exist_ok=True)
-    
-    if not os.path.exists("sources.json"):
-        print("Error: sources.json file not found.")
-        return
 
     whitelist = load_whitelist()
 

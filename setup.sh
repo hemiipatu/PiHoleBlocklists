@@ -17,6 +17,18 @@ cleanup() {
 
 trap cleanup EXIT
 
+# Questions are read from the terminal, because "curl ... | sudo bash" has the script itself as input.
+ask() {
+  if [ -t 0 ]; then
+    read -r -p "$1" REPLY
+  elif { exec 3</dev/tty; } 2>/dev/null; then
+    read -r -p "$1" REPLY <&3
+  elif ! read -r REPLY; then
+    echo "[!] Error: No terminal to ask on. Download setup.sh and run it with: sudo bash setup.sh"
+    exit 1
+  fi
+}
+
 main() {
   GITHUB_USER="hemiipatu"
   REPO_NAME="piholeblocklists"
@@ -34,7 +46,8 @@ main() {
   echo " 1) Pi-hole"
   echo " 2) AdGuard Home"
   echo "=================================================================="
-  read -r -p "Enter platform choice [1-2]: " PLATFORM_CHOICE
+  ask "Enter platform choice [1-2]: "
+  PLATFORM_CHOICE="$REPLY"
 
   case "$PLATFORM_CHOICE" in
     1|2) ;;
@@ -49,7 +62,8 @@ main() {
   echo " 2) Balanced - Recommended for home networks (Ads, Scams, Trackers)"
   echo " 3) Ultimate - Maximum protection (Porn, Ransomware, Redirects)"
   echo "=================================================================="
-  read -r -p "Enter tier choice [1-3]: " TIER_CHOICE
+  ask "Enter tier choice [1-3]: "
+  TIER_CHOICE="$REPLY"
 
   case $TIER_CHOICE in
     1) FILE="basic.txt" ;;
@@ -143,13 +157,20 @@ main() {
 
       if [ -n "$DOMAINS_TO_ADD" ]; then
         echo "[+] Applying whitelist entries via Pi-hole CLI..."
-        echo "$DOMAINS_TO_ADD" | xargs -n 50 pihole -w --comment "Auto-added via Repository Setup" > /dev/null
+        # Pi-hole 6 renamed "pihole whitelist" to "pihole allow"
+        ALLOW_COMMAND="whitelist"
+        if [[ "$(pihole --help)" == *allowlist* ]]; then
+          ALLOW_COMMAND="allow"
+        fi
+        if ! echo "$DOMAINS_TO_ADD" | xargs -n 50 pihole "$ALLOW_COMMAND" --comment "Auto-added via Repository Setup" > /dev/null; then
+          echo "[!] Warning: Some whitelist entries could not be added. Continuing."
+        fi
       fi
     fi
     echo "[+] Rebuilding Pi-hole Gravity database..."
     pihole -g
 
-  elif [ "$PLATFORM_CHOICE" -eq 2 ]; then
+  else
     # --- ADGUARD HOME INSTALLATION ---
     # AdGuard Home is configured manually; this mode only prints the verified release URL.
     echo ""
@@ -161,9 +182,6 @@ main() {
     echo " 2. Go to Filters -> DNS blocklists -> Add blocklist -> Add a custom list"
     echo " 3. Name: PiHoleBlocklists (${FILE})"
     echo " 4. URL: $BLOCKLIST_URL"
-  else
-    echo "[!] Invalid platform choice. Exiting."
-    exit 1
   fi
 
   echo ""
