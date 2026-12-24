@@ -8,6 +8,10 @@ from unittest.mock import patch
 import build
 
 
+def fetch_domains(urls: list[str], whitelist: set[str]) -> set[str]:
+    return build.fetch_domains_by_category({"test": urls}, whitelist)["test"]
+
+
 class ExtractDomainsTests(unittest.TestCase):
     def test_extracts_hosts_file_aliases_and_ignores_inline_comment(self):
         self.assertEqual(
@@ -42,7 +46,7 @@ class FetchDomainsTests(unittest.TestCase):
                     "build.urllib.request.urlopen",
                     side_effect=[unavailable, response],
                 ):
-                    domains = build.fetch_domains_from_urls(
+                    domains = fetch_domains(
                         [unavailable_url, available_url], set()
                     )
 
@@ -62,7 +66,7 @@ class FetchDomainsTests(unittest.TestCase):
                         RuntimeError, "No sources could be fetched"
                     ),
                 ):
-                    build.fetch_domains_from_urls([url], set())
+                    fetch_domains([url], set())
 
     def test_category_without_domains_fails(self):
         gone = urllib.error.HTTPError(
@@ -95,7 +99,7 @@ class FetchDomainsTests(unittest.TestCase):
             ) as urlopen,
             patch("build.time.sleep"),
         ):
-            domains = build.fetch_domains_from_urls(
+            domains = fetch_domains(
                 ["https://example.test/list"], set()
             )
 
@@ -108,7 +112,7 @@ class FetchDomainsTests(unittest.TestCase):
             patch("build.time.sleep"),
             self.assertRaisesRegex(RuntimeError, "Failed to fetch source"),
         ):
-            build.fetch_domains_from_urls(["https://example.test/list"], set())
+            fetch_domains(["https://example.test/list"], set())
 
 
 class WriteTierFileTests(unittest.TestCase):

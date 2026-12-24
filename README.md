@@ -93,9 +93,8 @@ PiHoleBlocklists/
 │   │   ├── issue_triage.yml
 │   │   ├── source_health.yml
 │   │   └── update.yml
-│   └── dependabot.yml
-├── __pycache__/                 (Tracked Python bytecode)
-│   └── build.cpython-312.pyc
+│   ├── dependabot.yml
+│   └── pull_request_template.md
 ├── blocklists/
 │   ├── advertisement.txt
 │   ├── balanced.txt             (Balanced tier)
@@ -106,15 +105,13 @@ PiHoleBlocklists/
 │   ├── pornography.txt
 │   ├── ransomware.txt
 │   ├── redirect.txt
-│   ├── regex.txt
+│   ├── regex.txt                (Pi-hole regex rules, no longer updated)
 │   ├── scam.txt
 │   ├── sha256sums.txt           (Tier checksums)
 │   └── ultimate.txt             (Ultimate tier)
 ├── docs/
 │   └── INSTALLATION_GUIDE.md    (Installation instructions)
 ├── tests/
-│   ├── __pycache__/             (Tracked test bytecode)
-│   │   └── test_build.cpython-312.pyc
 │   └── test_build.py            (Build tests)
 ├── build.py                     (Blocklist compiler)
 ├── setup.sh                     (Installation script)
@@ -145,13 +142,13 @@ GitHub Actions runs the build on a schedule, when relevant source or build files
 
 The generated tiers offer different balances of coverage and false-positive risk:
 
-- **Basic (Light):** High-confidence malware and phishing protection with zero false-positive risk. Safe for non-technical users.
+- **Basic (Light):** High-confidence malware and phishing protection with the lowest risk of false positives. Safe for non-technical users.
 - **Balanced (Recommended):** Adds tracking, telemetry, scam domains, and main ad servers. Recommended for everyday home networks.
 - **Ultimate (Aggressive):** Includes Basic and Balanced, plus ransomware, adult content, redirects, and aggressive tracking feeds. Higher risk of false positives.
 
 ### Upstream Sources & Credits
 
-This project compiles, deduplicates, and optimizes data from several upstream maintainers and security feeds. Full credit goes to the creators and maintainers of these lists:
+This project compiles, deduplicates, and combines data from several upstream maintainers and security feeds. Full credit goes to the creators and maintainers of these lists:
 
 | Category | Upstream Project / Author | Original Source |
 | :--- | :--- | :--- |
@@ -159,29 +156,24 @@ This project compiles, deduplicates, and optimizes data from several upstream ma
 | | **StevenBlack** | [hosts](https://github.com/StevenBlack/hosts) |
 | | **AdAway** | [AdAway Hosts](https://adaway.org) |
 | | **Peter Lowe** | [yoyo.org Adservers](https://pgl.yoyo.org/adservers/) |
-| | **Blocklist Project** | [Ads List](https://github.com/blocklistproject/Lists) |
 | **Fraudulent** | **HaGeZi** | [Fake List](https://github.com/hagezi/dns-blocklists) |
-| | **Blocklist Project** | [Fraud List](https://github.com/blocklistproject/Lists) |
 | | **Spam404** | [Main Blacklist](https://github.com/Spam404/lists) |
 | **Malware** | **HaGeZi** | [Threat Intelligence Feed (TIF)](https://github.com/hagezi/dns-blocklists) |
 | | **OISD** | [OISD Blocklist](https://oisd.nl/) |
 | **Phishing** | **Phishing Database** | [Active Domains](https://github.com/Phishing-Database/Phishing.Database) |
-| | **Blocklist Project** | [Phishing List](https://github.com/blocklistproject/Lists) |
-| | **OpenPhish** | [OpenPhish Feed](https://openphish.com/) |
 | **Pornography / NSFW** | **StevenBlack** | [Porn Alternates](https://github.com/StevenBlack/hosts) |
-| | **Blocklist Project** | [Porn List](https://github.com/blocklistproject/Lists) |
 | | **HaGeZi** | [NSFW List](https://github.com/hagezi/dns-blocklists) |
 | **Ransomware** | **Blocklist Project** | [Ransomware List](https://github.com/blocklistproject/Lists) |
 | **Redirects** | **Blocklist Project** | [Redirect List](https://github.com/blocklistproject/Lists) |
-| **Regex** | **mmotti** | [Pi-hole Regex](https://github.com/mmotti/pihole-regex) |
-| | **cbuijs** | [Pi-hole Regex](https://github.com/cbuijs/pihole-regex) |
+| **Regex** (no longer updated) | **mmotti** | [Pi-hole Regex](https://github.com/mmotti/pihole-regex) |
+| | **cbuijs** | [GitHub profile](https://github.com/cbuijs) (the original list is gone) |
 | **Scams** | **Blocklist Project** | [Scam List](https://github.com/blocklistproject/Lists) |
 
 > **Note:** If you are a list maintainer and would like to update your credit link or request a change, please [open an issue](https://github.com/hemiipatu/PiHoleBlocklists/issues/new/choose).
 
 ## ⚙️ Configuration
 
-After installation, you can customize your blocklists by editing the configuration files:
+After installation, you can customise your blocklists by building your own copy from these files:
 
 - **Whitelist:** Add domains to `whitelist.txt` to prevent blocking
 - **Sources:** Modify `sources.json` to add or remove upstream blocklists
@@ -239,7 +231,7 @@ To report a vulnerability privately, see the [Security Policy](SECURITY.md).
 | `docs/INSTALLATION_GUIDE.md` | Detailed installation, verification, update, and removal instructions |
 | `sources.json` | Configuration of upstream blocklist sources |
 | `whitelist.txt` | Manually maintained whitelist of false positives |
-| `tests/` | Automated tests for list integrity and overlap |
+| `tests/` | Unit tests for the build script |
 | `.github/ISSUE_TEMPLATE/` | Issue forms for false positives and source requests |
 | `.github/workflows/ci.yml` | Tests and linting |
 | `.github/workflows/codeql.yml` | CodeQL security analysis |
@@ -270,7 +262,7 @@ We appreciate contributions to improve PiHoleBlocklists! Here's how you can help
 
 3. **Provide supporting details** — Include:
    - Steps to reproduce the issue
-   - Expected vs. actual behavior
+   - Expected vs. actual behaviour
    - Any error messages or logs
    - Screenshots if helpful
 
