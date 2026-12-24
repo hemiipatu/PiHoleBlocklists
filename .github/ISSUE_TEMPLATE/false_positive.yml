@@ -2,6 +2,8 @@ name: "🐛 Report False Positive (Broken Site/App)"
 description: Report a domain that is incorrectly blocked and breaking a site or service.
 title: "[False Positive]: "
 labels: ["false-positive", "triage"]
+type: Bug
+assignees: ["hemiipatu"]
 body:
   - type: markdown
     attributes:
