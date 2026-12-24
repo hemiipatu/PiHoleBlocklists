@@ -1,9 +1,49 @@
-# Python bytecode (created by running build.py or the tests)
-__pycache__/
-*.py[cod]
+# OS and editor leftovers
+Thumbs.db
+ehthumbs.db
+Desktop.ini
+$RECYCLE.BIN/
+.DS_Store
+._*
+.directory
+.Trash-*
+*~
+~$*
+*.tmp
+*.swp
 
-# Lint cache
-.ruff_cache/
+# Editors
+.idea/
+.vscode/*
+!.vscode/settings.json
+!.vscode/tasks.json
+!.vscode/launch.json
+!.vscode/extensions.json
+*.code-workspace
 
 # Release notes written by build.py; the release workflow reads it, it is never committed
 build_summary.md
+
+# Build output
+dist/
+
+# Python bytecode
+__pycache__/
+*.py[cod]
+
+# Virtual environments
+.venv/
+venv/
+env/
+
+# Packaging
+build/
+*.egg-info/
+.eggs/
+
+# Test, lint and type-check caches
+.pytest_cache/
+.ruff_cache/
+.mypy_cache/
+.coverage
+htmlcov/
