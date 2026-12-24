@@ -2,6 +2,7 @@ name: "➕ Request Source / General Bug"
 description: Propose adding/removing an upstream blocklist feed or report a build issue.
 title: "[Request]: "
 labels: ["enhancement"]
+assignees: ["hemiipatu"]
 body:
   - type: dropdown
     id: request_type
