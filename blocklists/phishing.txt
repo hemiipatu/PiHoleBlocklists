@@ -1,5 +1,5 @@
 # Category: phishing
-# Total Unique Entries: 387,312
+# Total Unique Entries: 387,313
 0.0.0.0 0-105.com
 0.0.0.0 0-9-8-7-6-5-4-3-2-1-0.live
 0.0.0.0 0-amazon.weebly.com
@@ -271541,6 +271541,7 @@
 0.0.0.0 macc-mettasign1x.godaddysites.com
 0.0.0.0 maccamx.gq
 0.0.0.0 macchiashop.it
+0.0.0.0 macchinine.com
 0.0.0.0 maccl0ude.com
 0.0.0.0 maccoraelectrics.com.au
 0.0.0.0 maccorb.com
