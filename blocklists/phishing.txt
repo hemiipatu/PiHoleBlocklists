@@ -1,5 +1,5 @@
 # Category: phishing
-# Total Unique Entries: 387,314
+# Total Unique Entries: 387,312
 0.0.0.0 0-105.com
 0.0.0.0 0-9-8-7-6-5-4-3-2-1-0.live
 0.0.0.0 0-amazon.weebly.com
@@ -114382,7 +114382,6 @@
 0.0.0.0 blinkexperience.com
 0.0.0.0 blinkoukomme-f39721.ingress-daribow.ewp.live
 0.0.0.0 blinksgroup.com
-0.0.0.0 blinq.me
 0.0.0.0 blintec.com.co
 0.0.0.0 blintwack.vercel.app
 0.0.0.0 blioouu8-108413.square.site
@@ -360005,7 +360004,6 @@
 0.0.0.0 rewiev-ads-acc1.github.io
 0.0.0.0 rewiev-ads-acc2.github.io
 0.0.0.0 rewifretaucri-5840.vercel.app
-0.0.0.0 rewindandstart.com
 0.0.0.0 rewindpiquillok.com
 0.0.0.0 rewiredinc.com
 0.0.0.0 rewital.pl
