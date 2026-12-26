@@ -1,5 +1,5 @@
 # Category: fraudulent
-# Total Unique Entries: 17,805
+# Total Unique Entries: 17,802
 0.0.0.0 001www.com
 0.0.0.0 01crypto.com
 0.0.0.0 0daygameparadise.com
@@ -8,7 +8,6 @@
 0.0.0.0 0hacks.com
 0.0.0.0 0hyzxx-rc.myshopify.com
 0.0.0.0 0pencase.com
-0.0.0.0 1-rx-shop.com
 0.0.0.0 1.pandawamovie.com
 0.0.0.0 100arcade.com
 0.0.0.0 100extensionsforgames.com
@@ -104,7 +103,6 @@
 0.0.0.0 3dsemulatorfree.com
 0.0.0.0 3dsprepaidcardcodegenerator.com
 0.0.0.0 3dsvita.com
-0.0.0.0 3racingparts.com
 0.0.0.0 3sixteenonline.org
 0.0.0.0 3xfull.com
 0.0.0.0 3xupdate.com
@@ -217,7 +215,6 @@
 0.0.0.0 addictedgamers.net
 0.0.0.0 addictingcheats.com
 0.0.0.0 addingmac.com
-0.0.0.0 addinno-kauf.de
 0.0.0.0 addition-games.com
 0.0.0.0 addition4u.com
 0.0.0.0 addmefastfreebot.com
@@ -274,7 +271,6 @@
 0.0.0.0 aerzteregistrat.de
 0.0.0.0 aetiducri.com
 0.0.0.0 aetos-deutschland.de
-0.0.0.0 aewr4rshrrn490l.shop
 0.0.0.0 aeydeschuhe.de
 0.0.0.0 affen-kaufen.com
 0.0.0.0 affen-park.de
@@ -711,6 +707,7 @@
 0.0.0.0 aplamzelte.com
 0.0.0.0 apo-order-online.com
 0.0.0.0 apollo-us.com
+0.0.0.0 apollus24.com
 0.0.0.0 apollus24.com.com
 0.0.0.0 apotekb213.com
 0.0.0.0 apotekrx.com
@@ -1258,7 +1255,6 @@
 0.0.0.0 bdxkepem.shop
 0.0.0.0 be-aetlcnshop.com
 0.0.0.0 beachitem.com
-0.0.0.0 beambright.de
 0.0.0.0 beamg.de
 0.0.0.0 beasthacks.com
 0.0.0.0 beatusbikes.com
@@ -1367,7 +1363,6 @@
 0.0.0.0 best-good-winery.com
 0.0.0.0 best-hacks.net
 0.0.0.0 best-lightingfixtures.com
-0.0.0.0 best-onlinedeal.club
 0.0.0.0 best-pdf.com
 0.0.0.0 best-pharmacy.to
 0.0.0.0 best-sauna.org
@@ -1664,7 +1659,6 @@
 0.0.0.0 bitcoin-pharmacy.com
 0.0.0.0 bitcoin-rv.com
 0.0.0.0 bitcoin-xact.fr
-0.0.0.0 bitcoineer.ai
 0.0.0.0 bitcoinera.app
 0.0.0.0 bitcoinera.com
 0.0.0.0 bitcoingenerator.org
@@ -1821,6 +1815,7 @@
 0.0.0.0 bombgamble.com
 0.0.0.0 bombhack.com
 0.0.0.0 bomiafx.com
+0.0.0.0 bonashelonza.com
 0.0.0.0 bonficegermany.myshopify.com
 0.0.0.0 bongadrop.top
 0.0.0.0 bongochat.de
@@ -1911,6 +1906,7 @@
 0.0.0.0 brainlabz.ru
 0.0.0.0 braintester.net
 0.0.0.0 bralettesstore.com
+0.0.0.0 branchenfuehrer.online
 0.0.0.0 brandclothesshop.site
 0.0.0.0 brandnewop.com
 0.0.0.0 brandschutzfachbuero-engler.de
@@ -1947,7 +1943,6 @@
 0.0.0.0 brennholz-market.com
 0.0.0.0 brennholz-pellets.com
 0.0.0.0 brennholz-quelle.de
-0.0.0.0 brennholz-sale.com
 0.0.0.0 brennholz-wieslohn.de
 0.0.0.0 brennholz-world.at
 0.0.0.0 brennholzanhanger.de
@@ -1964,7 +1959,6 @@
 0.0.0.0 brennholzhochwald-de.com
 0.0.0.0 brennholzhof-marktzeuln.de
 0.0.0.0 brennholzkamin.de
-0.0.0.0 brennholzkontorscharf.de
 0.0.0.0 brennholzmeister.de
 0.0.0.0 brennholzmuscheid.com
 0.0.0.0 brennholzrupp.de
@@ -2040,6 +2034,7 @@
 0.0.0.0 bubaloo.de
 0.0.0.0 bubenlatschen.com
 0.0.0.0 buchlaterne.de
+0.0.0.0 buchnergmbh.com
 0.0.0.0 buchverlag-scholz.de
 0.0.0.0 buddingscholarsonline.com
 0.0.0.0 buddydocument.com
@@ -2594,6 +2589,7 @@
 0.0.0.0 citrades.com
 0.0.0.0 citycardriving-crack.com
 0.0.0.0 cityclima.myshopify.com
+0.0.0.0 cityguidegewerberadar.com
 0.0.0.0 citypetexpress.com
 0.0.0.0 cityville-cash.com
 0.0.0.0 cityville2hack.com
@@ -3898,6 +3894,7 @@
 0.0.0.0 diablo3keygen.org
 0.0.0.0 diaetoxil.de
 0.0.0.0 diag-wagen.de
+0.0.0.0 dialloatelierllc.com
 0.0.0.0 diamant-eventcenter.de
 0.0.0.0 diamants-invest.com
 0.0.0.0 diamondinvests.com
@@ -4962,7 +4959,6 @@
 0.0.0.0 evoqueebikeshop.shop
 0.0.0.0 evoragaming.com
 0.0.0.0 eweibo.ru
-0.0.0.0 ewigerbund.org
 0.0.0.0 ewzmvasz.shop
 0.0.0.0 ex-exodus.info
 0.0.0.0 ex-sites.net
@@ -6813,6 +6809,7 @@
 0.0.0.0 gartenzon.de
 0.0.0.0 gartmotor.com
 0.0.0.0 gasflaschensale.com
+0.0.0.0 gasparmarkets.com
 0.0.0.0 gastigarenergie.com
 0.0.0.0 gastro-max-profi.com
 0.0.0.0 gastromore.de
@@ -6831,6 +6828,7 @@
 0.0.0.0 gcitrading.com
 0.0.0.0 gdprice.co.uk
 0.0.0.0 ge.thebloomcar.com
+0.0.0.0 gebietsradar.de
 0.0.0.0 gebraucht-sixt-car-sales.de
 0.0.0.0 gebraucht-sixt-carsales.de
 0.0.0.0 gebrauchte-haushaltsgeraete-hamburg.de
@@ -6888,7 +6886,6 @@
 0.0.0.0 genericeupills.com
 0.0.0.0 generika-original.com
 0.0.0.0 generika-profi.shop
-0.0.0.0 geneticrypto.com
 0.0.0.0 genhack.com
 0.0.0.0 genialbau.com
 0.0.0.0 geniusfunds.com
@@ -7145,6 +7142,7 @@
 0.0.0.0 glaeubigerid-portal.de
 0.0.0.0 glaeubigerid.de
 0.0.0.0 glamkit.shop
+0.0.0.0 glanzlampen.com
 0.0.0.0 glanzschuh.com
 0.0.0.0 glaserei.valyz.at
 0.0.0.0 glasermodehaus.de
@@ -7407,6 +7405,7 @@
 0.0.0.0 greeneggstore.de
 0.0.0.0 greenfro.ru
 0.0.0.0 greenhousesshop.com
+0.0.0.0 greeninpieces.shop
 0.0.0.0 greentec-handel.de
 0.0.0.0 greenthin.net
 0.0.0.0 greentrimmer.de
@@ -9121,7 +9120,6 @@
 0.0.0.0 janteshuiles.com
 0.0.0.0 janusz-reichelt.de
 0.0.0.0 japansmartmarketing.com
-0.0.0.0 jardinovano.com
 0.0.0.0 jardipest.com
 0.0.0.0 jasvud.ru
 0.0.0.0 javainstall.org
@@ -9265,7 +9263,6 @@
 0.0.0.0 juicycouturedeutschland.de
 0.0.0.0 juicyfiles.net
 0.0.0.0 juliapostunternehmensberatung.de
-0.0.0.0 julielektronik.de
 0.0.0.0 juma-finanzen.de
 0.0.0.0 jumaartshop.de
 0.0.0.0 jungbauermodellbau.de
@@ -9601,7 +9598,6 @@
 0.0.0.0 kiwidrug.com
 0.0.0.0 kiwifunk.com
 0.0.0.0 kizaro.de
-0.0.0.0 kizndderstadttrend.com
 0.0.0.0 kjbeautysalon.com
 0.0.0.0 kkz-insolvenz.de
 0.0.0.0 kkz-insolvenzrecht.de
@@ -10183,7 +10179,6 @@
 0.0.0.0 livestream2014.com
 0.0.0.0 livestreamfilms.com
 0.0.0.0 livewithoutwars.org
-0.0.0.0 liviele.com
 0.0.0.0 living-smarter24.com
 0.0.0.0 livinghome-shop.de
 0.0.0.0 livingpartsstore.com
@@ -10515,6 +10510,7 @@
 0.0.0.0 manda-marketing.de
 0.0.0.0 mandashop.de
 0.0.0.0 mandon.top
+0.0.0.0 maneatelierllc.com
 0.0.0.0 mangroupfx.com
 0.0.0.0 manigliealzavetri.com
 0.0.0.0 mannen-shopping.com
@@ -10837,7 +10833,6 @@
 0.0.0.0 metas.talentnexuspro-at.com
 0.0.0.0 metaspoonfed.com
 0.0.0.0 metat.talentnexuspro-at.com
-0.0.0.0 metatrada.com
 0.0.0.0 methodelafayfemme.fr
 0.0.0.0 metoliussale.com
 0.0.0.0 meukit.com
@@ -10884,7 +10879,6 @@
 0.0.0.0 microsoftpointsgeneratordownload.com
 0.0.0.0 microsotfsstore.com
 0.0.0.0 microuploaded.com
-0.0.0.0 midasmarkt.com
 0.0.0.0 midea-deutschland.de
 0.0.0.0 midea-europa.de
 0.0.0.0 midea-europe.de
@@ -11052,6 +11046,7 @@
 0.0.0.0 mobefind.com
 0.0.0.0 mobel-lenk.shop
 0.0.0.0 mobel-lenk.store
+0.0.0.0 mobelborse.com
 0.0.0.0 mobelimfreien.com
 0.0.0.0 mobelmagie.com
 0.0.0.0 mobelmomente.com
@@ -11582,7 +11577,6 @@
 0.0.0.0 navirexep.de
 0.0.0.0 navoria.de
 0.0.0.0 naxeb.ru
-0.0.0.0 naxinv.com
 0.0.0.0 nayaka.biz
 0.0.0.0 nazvsat.ru
 0.0.0.0 nba-center.org
@@ -11779,6 +11773,7 @@
 0.0.0.0 nkbiobxn.shop
 0.0.0.0 nkd-store.com
 0.0.0.0 nl-fashion.de
+0.0.0.0 nllifestivesale.com
 0.0.0.0 nloia.shop
 0.0.0.0 nlynelly.com
 0.0.0.0 nms-stmichael.at
@@ -11902,6 +11897,7 @@
 0.0.0.0 nutakuhackgold.com
 0.0.0.0 nutom.ru
 0.0.0.0 nutzholz.com
+0.0.0.0 nuubu.com
 0.0.0.0 nuvessafit.com
 0.0.0.0 nuwob.ru
 0.0.0.0 nuxxu.de
@@ -12246,6 +12242,7 @@
 0.0.0.0 oryokigeschirr.com
 0.0.0.0 oschuetz.de
 0.0.0.0 osgear.ws
+0.0.0.0 osiris.com.de
 0.0.0.0 osiriscards.store
 0.0.0.0 osirisfi.com
 0.0.0.0 osirisshoes.de
@@ -12319,7 +12316,6 @@
 0.0.0.0 owalaofficialstore.com
 0.0.0.0 owalasale.de
 0.0.0.0 owhacks.com
-0.0.0.0 owjswdks.shop
 0.0.0.0 owlplayz.com
 0.0.0.0 ownip.net
 0.0.0.0 ownyourregion.eu
@@ -12829,6 +12825,7 @@
 0.0.0.0 poolcleaningfortmyersfl.com
 0.0.0.0 pooldayshop.shop
 0.0.0.0 pooldealsus.com
+0.0.0.0 poolfreunde.com
 0.0.0.0 poolheaterpump.com
 0.0.0.0 poollivetourhack.net
 0.0.0.0 poollogin.com
@@ -12996,6 +12993,7 @@
 0.0.0.0 productioncheats.com
 0.0.0.0 productsrev.com
 0.0.0.0 produit-structure.com
+0.0.0.0 prof-vet.com
 0.0.0.0 profacebook.net
 0.0.0.0 profacebookhack.com
 0.0.0.0 profbhack.com
@@ -13443,6 +13441,8 @@
 0.0.0.0 regenschloss.de
 0.0.0.0 regina-hotel-vienna.h-rez.com
 0.0.0.0 regio-treuhand.de
+0.0.0.0 regional-events.de
+0.0.0.0 regional.events
 0.0.0.0 rehaubrandstore.com
 0.0.0.0 reifen-dreyer.com
 0.0.0.0 reifenaro.com
@@ -13845,6 +13845,7 @@
 0.0.0.0 safenordicsolutions.com
 0.0.0.0 safetytrade.net
 0.0.0.0 safewayus.com
+0.0.0.0 sagemaster.io
 0.0.0.0 sagewerkdumler.com
 0.0.0.0 sahibimnden.com
 0.0.0.0 saia-maschinen.com
@@ -13889,7 +13890,6 @@
 0.0.0.0 salmingslovenija.com
 0.0.0.0 salmingsuomi.com
 0.0.0.0 salomon-deutschland.de
-0.0.0.0 salomondeutschlandsale.de
 0.0.0.0 salomonoutletgermany.de
 0.0.0.0 salomonoutletireland.com
 0.0.0.0 salomonoutletstoresusa.com
@@ -13916,6 +13916,7 @@
 0.0.0.0 sanitaetshausshop.com
 0.0.0.0 santa-case.fun
 0.0.0.0 sante360plus.com
+0.0.0.0 santorinicasa.com
 0.0.0.0 sanuk-philippines.com
 0.0.0.0 sanukdublin.com
 0.0.0.0 sanuknz.com
@@ -14408,7 +14409,6 @@
 0.0.0.0 simsino-online.de
 0.0.0.0 simulator-mod.com
 0.0.0.0 simulator2013mods.com
-0.0.0.0 sinarbrand.com
 0.0.0.0 singlespeedde.com
 0.0.0.0 sinhala.de
 0.0.0.0 sissoko-keita.com
@@ -15184,6 +15184,7 @@
 0.0.0.0 stockyis.com
 0.0.0.0 stoertebekkerbeauty.shop
 0.0.0.0 stoff-heim.com
+0.0.0.0 stoicdraussen.com
 0.0.0.0 stoned-skins.fun
 0.0.0.0 stoneislandjapan.com
 0.0.0.0 stoneislandlietuva.com
@@ -15307,6 +15308,7 @@
 0.0.0.0 suloki.ru
 0.0.0.0 sultanuhren.de
 0.0.0.0 summer-island.de
+0.0.0.0 summerhill.co
 0.0.0.0 summersandalsdeals.shop
 0.0.0.0 summit.io
 0.0.0.0 summoners-war-hack.com
@@ -15399,7 +15401,6 @@
 0.0.0.0 swiftdownload.net
 0.0.0.0 swimcash.org
 0.0.0.0 swissalpha.io
-0.0.0.0 swissborg.com-prime.app
 0.0.0.0 swisscorummanagement.com
 0.0.0.0 swisslosonline.com
 0.0.0.0 swissmain.com
@@ -15643,7 +15644,6 @@
 0.0.0.0 thaisawadee.de
 0.0.0.0 thanesar.com
 0.0.0.0 the-amazing-spider-man2.info
-0.0.0.0 the-bitcoin-bank.com
 0.0.0.0 the-d2.com
 0.0.0.0 the-ethereumcode-pro.com
 0.0.0.0 the-garden-pavilions-of-sobranie-russian.eshop.t-online.de
@@ -15765,6 +15765,7 @@
 0.0.0.0 thongish.store
 0.0.0.0 thor2-movie.com
 0.0.0.0 thosee.ru
+0.0.0.0 thriftypartysuppliess.com
 0.0.0.0 thrillcase.com
 0.0.0.0 thronerushcheats.com
 0.0.0.0 thronerushcheats.net
@@ -15859,7 +15860,6 @@
 0.0.0.0 tmkunstinberkersheim.de
 0.0.0.0 tmpgames.com
 0.0.0.0 tmvox.com
-0.0.0.0 tnlinvesting.co
 0.0.0.0 tntroyal.com
 0.0.0.0 tobias-leben.de
 0.0.0.0 tobink.com
@@ -16241,6 +16241,7 @@
 0.0.0.0 tuerschlossratgeber.com
 0.0.0.0 tuinbalkon.com
 0.0.0.0 tumbl.viphacks.net
+0.0.0.0 tunamexbootss.com
 0.0.0.0 tunepart.com
 0.0.0.0 tuneuputilities2014keygen.com
 0.0.0.0 tuninglinie.de
@@ -16500,7 +16501,6 @@
 0.0.0.0 usupload.com
 0.0.0.0 uswestnews.com
 0.0.0.0 utad.site
-0.0.0.0 utilitech-anhaenger.com
 0.0.0.0 uttpforum.st
 0.0.0.0 utubechannelsforsale.com
 0.0.0.0 uuberbonus.com
@@ -16656,7 +16656,6 @@
 0.0.0.0 via-bestdeal24.com
 0.0.0.0 viagra-cialis-kamagra.sk
 0.0.0.0 viagra-en-pharmacie.com
-0.0.0.0 viagra-shop.cz
 0.0.0.0 viagraeshop.sk
 0.0.0.0 viagraobchod.cz
 0.0.0.0 viber.hack-team.org
@@ -17370,7 +17369,6 @@
 0.0.0.0 wwe2k14superstarsdlc.goblogz.net
 0.0.0.0 wwe2kbeta.com
 0.0.0.0 wwesupercardhack.xyz
-0.0.0.0 wwmode.de
 0.0.0.0 www-secure-runescape.co
 0.0.0.0 wwwhamsterkiste.de
 0.0.0.0 wwwtestsportsclubs.com
@@ -17504,7 +17502,6 @@
 0.0.0.0 xn--steamcommunlt-lse6412i.com
 0.0.0.0 xn--stemcmmunily-09a608b.com
 0.0.0.0 xn--vejazrich-u9a.com
-0.0.0.0 xnjxhhys.shop
 0.0.0.0 xnvest.com
 0.0.0.0 xo-trier.de
 0.0.0.0 xofem.ru

@@ -1,5 +1,5 @@
 # Category: phishing
-# Total Unique Entries: 387,313
+# Total Unique Entries: 387,315
 0.0.0.0 0-105.com
 0.0.0.0 0-9-8-7-6-5-4-3-2-1-0.live
 0.0.0.0 0-amazon.weebly.com
@@ -165669,6 +165669,7 @@
 0.0.0.0 e-payment5769282146.faskoniamo.com
 0.0.0.0 e-perpus.sidoarjokab.go.id
 0.0.0.0 e-photoshop.com
+0.0.0.0 e-pidtrumka.news
 0.0.0.0 e-plasticcard.com
 0.0.0.0 e-plugh4.ntw.pt
 0.0.0.0 e-podroznik.pages.dev
@@ -372202,6 +372203,7 @@
 0.0.0.0 smartsitecompany.com
 0.0.0.0 smartwebtechnologies.in
 0.0.0.0 smartypie112.github.io
+0.0.0.0 smasheditua.up.railway.app
 0.0.0.0 smautorepuestos.com
 0.0.0.0 smavak.pages.dev
 0.0.0.0 smbc-service.22721.me
