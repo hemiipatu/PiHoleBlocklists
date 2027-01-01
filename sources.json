@@ -1,0 +1,16 @@
+{
+  "AdAway":             {"maker": "AdAway",            "category": "ads",      "trust": 3, "url": "https://adaway.org/hosts.txt"},
+  "Peter Lowe":         {"maker": "Peter Lowe",        "category": "ads",      "trust": 3, "url": "https://pgl.yoyo.org/adservers/serverlist.php?hostformat=hosts&showintro=0&mimetype=plaintext"},
+  "HaGeZi Light":       {"maker": "HaGeZi",            "category": "ads",      "trust": 4, "subdomains": true, "url": "https://raw.githubusercontent.com/hagezi/dns-blocklists/main/adblock/light.txt"},
+  "StevenBlack":        {"maker": "StevenBlack",       "category": "ads",      "trust": 1, "url": "https://raw.githubusercontent.com/StevenBlack/hosts/master/hosts"},
+  "OISD":               {"maker": "OISD",              "category": "mixed",    "trust": 2, "subdomains": true, "url": "https://big.oisd.nl/domainswild"},
+  "HaGeZi TIF Mini":    {"maker": "HaGeZi",            "category": "malware",  "trust": 3, "subdomains": true, "url": "https://raw.githubusercontent.com/hagezi/dns-blocklists/main/adblock/tif.mini.txt"},
+  "HaGeZi TIF Medium":  {"maker": "HaGeZi",            "category": "malware",  "trust": 2, "subdomains": true, "url": "https://raw.githubusercontent.com/hagezi/dns-blocklists/main/adblock/tif.medium.txt"},
+  "HaGeZi TIF":         {"maker": "HaGeZi",            "category": "malware",  "trust": 1, "subdomains": true, "url": "https://raw.githubusercontent.com/hagezi/dns-blocklists/main/adblock/tif.txt"},
+  "HaGeZi Fake":        {"maker": "HaGeZi",            "category": "fraud",    "trust": 2, "subdomains": true, "url": "https://raw.githubusercontent.com/hagezi/dns-blocklists/main/adblock/fake.txt"},
+  "Phishing Database":  {"maker": "Phishing Database", "category": "phishing", "trust": 2, "url": "https://phish.co.za/latest/phishing-domains-ACTIVE.txt"},
+  "DurableNapkin":      {"maker": "DurableNapkin",     "category": "scams",    "trust": 2, "url": "https://raw.githubusercontent.com/durablenapkin/scamblocklist/master/hosts.txt"},
+  "Spam404":            {"maker": "Spam404",           "category": "fraud",    "trust": 1, "url": "https://raw.githubusercontent.com/Spam404/lists/master/main-blacklist.txt"},
+  "StevenBlack Porn":   {"maker": "StevenBlack",       "category": "adult",    "trust": 1, "url": "https://raw.githubusercontent.com/StevenBlack/hosts/master/alternates/porn/hosts"},
+  "HaGeZi NSFW":        {"maker": "HaGeZi",            "category": "adult",    "trust": 2, "subdomains": true, "url": "https://raw.githubusercontent.com/hagezi/dns-blocklists/main/adblock/nsfw.txt"}
+}

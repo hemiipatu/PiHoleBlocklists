@@ -1,0 +1,6 @@
+# Domains whose tier is set by hand: the lowest tier that blocks it, then the domain.
+# For a tracker the scoring misses, or a site that should only be blocked in a higher tier.
+# A site that should never be blocked goes in protected.txt or whitelist.txt.
+
+balanced amplitude.com
+ultimate plesk.page

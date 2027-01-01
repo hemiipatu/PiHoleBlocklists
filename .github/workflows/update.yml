@@ -1,0 +1,61 @@
+name: Build and Release the Lists
+
+on:
+  schedule:
+    - cron: '0 5 * * *'
+  push:
+    branches: [ main ]
+    paths:
+      - 'sources.json'
+      - 'whitelist.txt'
+      - 'protected.txt'
+      - 'tiers.txt'
+      - 'setup.sh'
+      - 'build.py'
+      - 'builder/**'
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+# One at a time, because each build continues from the last one's database
+concurrency:
+  group: lists
+  cancel-in-progress: false
+
+jobs:
+  build:
+    runs-on: ubuntu-latest
+    timeout-minutes: 45
+    permissions:
+      contents: write
+    env:
+      GH_TOKEN: ${{ github.token }}
+      VERSION: v2.0.${{ github.run_number }}
+
+    steps:
+      - name: Checkout Repository
+        uses: actions/checkout@v7
+        with:
+          fetch-depth: 0
+
+      - name: Set up Python
+        uses: actions/setup-python@v7
+        with:
+          python-version: '3.x'
+
+      - name: Get the Last Build's Database
+        run: bash .github/scripts/get_database.sh
+
+      - name: Build
+        env:
+          BLOCKLIST_VERSION: ${{ env.VERSION }}
+        run: python build.py
+
+      - name: Publish the Release
+        run: bash .github/scripts/publish_release.sh
+
+      # master holds one commit with the newest lists, replaced every time, so the repository doesn't grow.
+      # Other projects and older installs download from it.
+      - name: Publish the Lists on master
+        run: bash .github/scripts/publish_branch.sh
