@@ -1,4 +1,3 @@
-#!/usr/bin/env python3
 """Builds the lists: collects the sources, rates every domain, checks which still exist and writes the files."""
 import json
 import os
