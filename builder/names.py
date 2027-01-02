@@ -18,6 +18,7 @@ def extract_domains(line: str) -> list[str]:
             ipaddress.ip_address(parts[0])
             parts = parts[1:]
         except ValueError:
+            # No address in front, as in a plain list, so every part may be a name
             pass
     # "||example.com^" and "*.example.com" mean example.com and everything under it
     names = (part.removeprefix("||").removeprefix("*.").removesuffix("^") for part in parts)
